@@ -1,2 +1,4 @@
 # Wiki
 This wiki should be used to reference evidence of the team's weekly work. this page works as an index to other pages detailing deliverables and creating links to information requested in week's activities.
+
+## [MS2](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/MS2)
