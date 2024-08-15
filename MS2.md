@@ -8,7 +8,7 @@
 
 | Student|  Problem |  interview structure |
 |-------------|-------------|-------------|
-| Juan David Orduz   | Gastronomic Offer    |  [gastronomic offer 1 structure](https://github.com/user-attachments/files/16626779/Structure-go.docx)  |
+| Juan David Orduz   | Gastronomic Offer    |  [1. gastronomic offer structure](https://github.com/user-attachments/files/16626779/Structure-go.docx)  |
 
 ## 3. [Max 2 points] interview summary
 
