@@ -6,6 +6,10 @@
 
 ## 2. [Max 2 points] interview structure
 
+| Student|  Problem |  interview structure |
+|-------------|-------------|-------------|
+| Juan David Orduz   | Gastronomic Offer    |    |
+
 ## 3. [Max 2 points] interview summary
 
 | Student |  Problem  |  Summary  | Full Audio | transcript |
