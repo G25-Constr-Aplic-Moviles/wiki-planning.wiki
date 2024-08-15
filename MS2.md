@@ -19,7 +19,7 @@
 
 | Student |  Problem  |  Summary  | Full Audio | transcript |
 |-------------|-------------|-------------|-------------|-------------|
-| Juan David Orduz | university gastronomic offer | [Summary](https://github.com/user-attachments/assets/ca8fa9c7-b53a-4c9d-a8fc-2d756b2dae54)| [Full interview audio](https://github.com/user-attachments/assets/63a377a3-5de7-4bd5-ab29-517755121e85) | [Transcript interview](https://github.com/user-attachments/files/16626774/Transcript.interview.GO.docx) |
+| Juan David Orduz | university gastronomic offer | [Interview summary](https://github.com/user-attachments/assets/ca8fa9c7-b53a-4c9d-a8fc-2d756b2dae54)| [Full interview audio](https://github.com/user-attachments/assets/63a377a3-5de7-4bd5-ab29-517755121e85) | [Transcript interview](https://github.com/user-attachments/files/16626774/Transcript.interview.GO.docx) |
 | Sebastián Murcia Gómez | Turn Machine | #resumen  | [Full Interview Audio](https://on.soundcloud.com/GeYSCWwXpfDKHiCT7) | NA |
 | Juan David Martínez | Clothes in Bogota | [Interview summary](https://voca.ro/11pFprwri9p2) | [Full interview audio](https://voca.ro/1eftIyyYl1qp) | #Transcript
 | #nombre | #problema | #resumen  | #audio completo | #transcripcion |
