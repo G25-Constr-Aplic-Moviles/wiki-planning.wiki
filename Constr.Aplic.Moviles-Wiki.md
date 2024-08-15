@@ -1,0 +1,1 @@
+This wiki should be used to reference evidence of the team's weekly work. this page works as an index to other pages detailing deliverables and creating links to information requested in microsprints and sprints
