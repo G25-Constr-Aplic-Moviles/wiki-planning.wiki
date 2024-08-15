@@ -9,6 +9,7 @@
 | Student|  Problem |  interview structure |
 |-------------|-------------|-------------|
 | Juan David Orduz   | university gastronomic offer    |  [1. gastronomic offer structure](https://github.com/user-attachments/files/16626779/Structure-go.docx)  |
+| Sebastián Murcia Gómez   | Turn Machine    |  [2. Turn Machine structure](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Interview-Structure-%E2%80%90-Sebasti%C3%A1n-Murcia)  |
 
 ## 3. [Max 2 points] interview summary
 
