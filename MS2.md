@@ -8,13 +8,13 @@
 
 | Student|  Problem |  interview structure |
 |-------------|-------------|-------------|
-| Juan David Orduz   | Gastronomic Offer    |  [1. gastronomic offer structure](https://github.com/user-attachments/files/16626779/Structure-go.docx)  |
+| Juan David Orduz   | university gastronomic offer    |  [1. gastronomic offer structure](https://github.com/user-attachments/files/16626779/Structure-go.docx)  |
 
 ## 3. [Max 2 points] interview summary
 
 | Student |  Problem  |  Summary  | Full Audio | transcript |
 |-------------|-------------|-------------|-------------|-------------|
-| Juan David Orduz | University Gastronomic Offer | #resumen | [Full interview audio](https://github.com/user-attachments/assets/63a377a3-5de7-4bd5-ab29-517755121e85) | [Transcript interview](https://github.com/user-attachments/files/16626774/Transcript.interview.GO.docx) |
+| Juan David Orduz | university gastronomic offer | #resumen | [Full interview audio](https://github.com/user-attachments/assets/63a377a3-5de7-4bd5-ab29-517755121e85) | [Transcript interview](https://github.com/user-attachments/files/16626774/Transcript.interview.GO.docx) |
 | Sebastián Murcia Gómez | Turn Machine | #resumen  | [Full Interview Audio](https://on.soundcloud.com/GeYSCWwXpfDKHiCT7) | NA |
 | #nombre | #problema | #resumen  | #audio completo | #transcripcion |
 
