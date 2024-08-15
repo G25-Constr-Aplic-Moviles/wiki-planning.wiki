@@ -19,7 +19,9 @@
 |-------------|-------------|-------------|-------------|-------------|
 | Juan David Orduz | university gastronomic offer | #resumen | [Full interview audio](https://github.com/user-attachments/assets/63a377a3-5de7-4bd5-ab29-517755121e85) | [Transcript interview](https://github.com/user-attachments/files/16626774/Transcript.interview.GO.docx) |
 | Sebastián Murcia Gómez | Turn Machine | #resumen  | [Full Interview Audio](https://on.soundcloud.com/GeYSCWwXpfDKHiCT7) | NA |
+| Juan David Martínez | Clothes in Bogota | #resumen | [Full interview audio] (https://voca.ro/1eftIyyYl1qp) | #Transcript
 | #nombre | #problema | #resumen  | #audio completo | #transcripcion |
+
 
 
 ## 4. [Max 2 points] identify 4 complete situations per interview
