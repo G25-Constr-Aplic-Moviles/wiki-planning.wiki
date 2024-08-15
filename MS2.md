@@ -28,6 +28,11 @@
 
 ## 4. [Max 2 points] identify 4 complete situations per interview
 
+### Juan David Orduz - Gastronomic Offer
+| What |  How |  Why  |  Who |
+|-------------|-------------|-------------|-------------|
+| Maria Paula Gomez, a student at the University of Los Andes, is discussing her experiences and challenges related to the gastronomic offerings around the university during an interview. She is providing her thoughts on the dining options available, sharing her personal habits, and expressing her concerns and ideas about potential solutions    | She appears slightly frustrated with the current situation, especially regarding the difficulties in discovering new dining places and the lack of reliable information    | Maria Paula's behavior can be attributed to her need for convenience, reliability, and trustworthiness when it comes to dining options. Her frustration likely stems from the lack of easily accessible information about new places, leading her to rely on recommendations from friends rather than exploring on her own.   | The main person involved is Maria Paula Gomez, a student with a practical approach to her dining choices. Her profile suggests she values convenience, trust, and quality in her food options. The situation also involves other students who, like Maria Paula, may face similar challenges in discovering new places to eat.    |
+
 ## 5. [Max 2 points] deliver at least 2 Journey map
 
 ## 6. [Max 1 points] Describe  the  performed  brainstorming  process
