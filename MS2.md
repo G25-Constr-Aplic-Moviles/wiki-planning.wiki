@@ -11,6 +11,8 @@
 | Juan David Orduz   | university gastronomic offer    |  [1. gastronomic offer structure](https://github.com/user-attachments/files/16626779/Structure-go.docx)  |
 | Sebastián Murcia Gómez   | Turn Machine    |  [2. Turn Machine structure](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Interview-Structure-%E2%80%90-Sebasti%C3%A1n-Murcia)  |
 | Juan David MArtínez | Clothes in Bogota | [3. Interview structure.pdf](https://github.com/user-attachments/files/16629450/Interview.structure.pdf) |
+| Santiago Rodriguez Cruz| Turn Machine | [4. Turn machine interview2.pdf](https://github.com/user-attachments/files/16630459/Turn.machine.interview2.pdf) |
+
 
 
 
