@@ -12,7 +12,7 @@
 | Sebastián Murcia Gómez   | Turn Machine    |  [2. Turn Machine structure](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Interview-Structure-%E2%80%90-Sebasti%C3%A1n-Murcia)  |
 | Juan David MArtínez | Clothes in Bogota | [3. Interview structure.pdf](https://github.com/user-attachments/files/16629450/Interview.structure.pdf) |
 | Santiago Rodriguez Cruz| Turn Machine | [4. Turn machine interview2.pdf](https://github.com/user-attachments/files/16630459/Turn.machine.interview2.pdf) |
-
+| Santiago Antolinez   | university gastronomic offer    |[5. gastronomic offer structure](https://github.com/user-attachments/files/16631551/GastronomicOffer.pdf)|
 
 
 
@@ -25,7 +25,7 @@
 | Sebastián Murcia Gómez | Turn Machine | #resumen  | [Full Interview Audio](https://on.soundcloud.com/GeYSCWwXpfDKHiCT7) | NA |
 | Juan David Martínez | Clothes in Bogota | [Interview summary](https://voca.ro/11pFprwri9p2) | [Full interview audio](https://voca.ro/1eftIyyYl1qp) | #Transcript
 | Santiago Rodriguez Cruz | Turn Machine | #resumen  | [Full Interview Audio](https://voca.ro/1e69zLnCilWY) | #transcripcion |
-| #nombre | #problema | #resumen  | #audio completo | #transcripcion |
+| Santiago Antolinez | university gastronomic offer | #resumen  | [Full Interview Audio](https://voca.ro/12tZyDecAnzY) | #transcripcion |
 
 
 
