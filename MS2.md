@@ -75,9 +75,7 @@
 ## 5. [Max 2 points] deliver at least 2 Journey map
 ![JourneyMap1](https://github.com/user-attachments/assets/e6c7886b-eb84-4a82-b3d4-e35fd348f11a)
 
-![JourneyMap12](
-![image](https://github.com/user-attachments/assets/e56281ac-af94-4bf3-b4d2-436fb6ff7164)
-)
+![JourneyMap2](https://github.com/user-attachments/assets/e56281ac-af94-4bf3-b4d2-436fb6ff7164)
 
 ## 6. [Max 1 points] Describe  the  performed  brainstorming  process
 
