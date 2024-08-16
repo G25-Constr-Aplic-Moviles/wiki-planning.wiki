@@ -25,7 +25,7 @@
 | Sebastián Murcia Gómez | Turn Machine | #resumen  | [Full Interview Audio](https://on.soundcloud.com/GeYSCWwXpfDKHiCT7) | NA |
 | Juan David Martínez | Clothes in Bogota | [Interview summary](https://voca.ro/11pFprwri9p2) | [Full interview audio](https://voca.ro/1eftIyyYl1qp) | #Transcript
 | Santiago Rodriguez Cruz | Turn Machine | #resumen  | [Full Interview Audio](https://voca.ro/1e69zLnCilWY) | #transcripcion |
-| Santiago Antolinez | university gastronomic offer | #resumen  | [Full Interview Audio](https://voca.ro/12tZyDecAnzY) | #transcripcion |
+| Santiago Antolinez | university gastronomic offer | [Interview summary](https://vocaroo.com/1o8wwEDqAvDS)  | [Full Interview Audio](https://voca.ro/12tZyDecAnzY) | [Transcript interview](https://github.com/user-attachments/files/16631681/2024-08-14.19-14-36.txt)|
 
 
 
