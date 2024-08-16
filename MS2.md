@@ -2,7 +2,7 @@
 
 | Problem 1 |  Problem 2 |  Problem 3   |  Problem 4  |
 |-------------|-------------|-------------|-------------|
-| Los Andes parking     | Turn Machine      | Clothes in Bogota    | university gastronomic offer   |
+| Los Andes Parking     | Turn Machine      | Clothes in Bogota    | university gastronomic offer   |
 
 ## 2. [Max 2 points] interview structure
 
@@ -13,8 +13,7 @@
 | Juan David MArtínez | Clothes in Bogota | [3. Interview structure.pdf](https://github.com/user-attachments/files/16629450/Interview.structure.pdf) |
 | Santiago Rodriguez Cruz| Turn Machine | [4. Turn machine interview2.pdf](https://github.com/user-attachments/files/16630459/Turn.machine.interview2.pdf) |
 | Santiago Antolinez   | university gastronomic offer    |[5. gastronomic offer structure](https://github.com/user-attachments/files/16631551/GastronomicOffer.pdf)|
-
-
+| Daniel Reales   | Los Andes Parking    |[6. Los Andes Parking Interview Structure](https://github.com/user-attachments/files/16631551/GastronomicOffer.pdf)|
 
 
 ## 3. [Max 2 points] interview summary
