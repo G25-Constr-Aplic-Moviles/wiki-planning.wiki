@@ -56,6 +56,13 @@
 | 3   | A middle-aged woman is standing in a long queue at a pharmacy, holding a prescription. | She appears frustrated and impatient, frequently sighing and tapping her foot.              | She is likely in a hurry and has other tasks to attend to, causing her stress and anxiety.                  | The woman who wants to make such an important task less stressful.                                        |
 | 4   | A man is standing in a long queue at a SuChance outlet, holding several utility bills. | He appears bored and slightly annoyed, shifting his weight and occasionally sighing deeply. | He might be frustrated by the long wait and worried about missing deadlines for bill payments.              | A person who wants to fulfill his obligations on time. |
 
+### Santiago Rodriguez - Turn Machine
+| Insight #  | What? | How? | Why? | Who?|
+|-|-|-|-|-|
+| 1| Carlos mentions that the queue app should have many options for places to queue into | He explains that he should be allowed to queue into any type of business that can handle queues for instant service as soon as the queue is done       | Being limited by a type or class of business on this app limits its reach and puts it under other apps that offer a different solution to the same problem | Any person in  an area where there’s a high density of business of different types.|
+| 2       | An elderly man is sitting in the waiting area of a bank, holding a number ticket. | He looks a bit tired and slightly anxious, frequently glancing at the display board. | He might be worried about the time it is taking and the importance of the banking task he needs to complete. | The man who prefers to spend time with his family instead of waiting for a shift that seems to go on forever.                                      |
+| 3   | A middle-aged woman is standing in a long queue at a pharmacy, holding a prescription. | She appears frustrated and impatient, frequently sighing and tapping her foot.              | She is likely in a hurry and has other tasks to attend to, causing her stress and anxiety.                  | The woman who wants to make such an important task less stressful.                                        |
+| 4   | A man is standing in a long queue at a SuChance outlet, holding several utility bills. | He appears bored and slightly annoyed, shifting his weight and occasionally sighing deeply. | He might be frustrated by the long wait and worried about missing deadlines for bill payments.              | A person who wants to fulfill his obligations on time. |
 
 ## 5. [Max 2 points] deliver at least 2 Journey map
 ![JourneyMap1](https://github.com/user-attachments/assets/e6c7886b-eb84-4a82-b3d4-e35fd348f11a)
