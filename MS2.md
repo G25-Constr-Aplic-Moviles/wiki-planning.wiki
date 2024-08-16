@@ -13,7 +13,8 @@
 | Juan David MArtínez | Clothes in Bogota | [3. Interview structure.pdf](https://github.com/user-attachments/files/16629450/Interview.structure.pdf) |
 | Santiago Rodriguez Cruz| Turn Machine | [4. Turn machine interview2.pdf](https://github.com/user-attachments/files/16630459/Turn.machine.interview2.pdf) |
 | Santiago Antolinez   | university gastronomic offer    |[5. gastronomic offer structure](https://github.com/user-attachments/files/16631551/GastronomicOffer.pdf)|
-| Daniel Reales   | Los Andes Parking    |[6. Los Andes Parking Interview Structure](https://github.com/user-attachments/files/16631551/GastronomicOffer.pdf)|
+| Daniel Reales   | Los Andes Parking    |[6. Los Andes Parking Interview Structure](https://github.com/user-attachments/files/16642525/interview.pdf)|
+
 
 
 ## 3. [Max 2 points] interview summary
