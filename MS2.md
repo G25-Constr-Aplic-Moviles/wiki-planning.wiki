@@ -91,3 +91,5 @@ Lastly, based on the interviews (also as a recommendation from the people interv
 
 
 ## 7. [Max 1 points] video of the solution prototype
+
+[Video of the solution prototype](https://www.youtube.com/watch?v=wyM2byVGOPI)
