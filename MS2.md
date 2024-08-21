@@ -24,7 +24,7 @@
 | Juan David Orduz | university gastronomic offer | [Interview summary](https://github.com/user-attachments/assets/ca8fa9c7-b53a-4c9d-a8fc-2d756b2dae54)| [Full interview audio](https://github.com/user-attachments/assets/63a377a3-5de7-4bd5-ab29-517755121e85) | [Transcript interview](https://github.com/user-attachments/files/16626774/Transcript.interview.GO.docx) |
 | Sebastián Murcia Gómez | Turn Machine | [Interview Summary](https://on.soundcloud.com/v8PnAPkqk6pctyZX8)  | [Full Interview Audio](https://on.soundcloud.com/GeYSCWwXpfDKHiCT7) | NA |
 | Juan David Martínez | Clothes in Bogota | [Interview summary](https://voca.ro/11pFprwri9p2) | [Full interview audio](https://voca.ro/1eftIyyYl1qp) | #Transcript
-| Santiago Rodriguez Cruz | Turn Machine | #resumen  | [Full Interview Audio](https://voca.ro/1e69zLnCilWY) | [Transcript](https://github.com/user-attachments/files/16632485/audio1433208981.pdf)|
+| Santiago Rodriguez Cruz | Turn Machine | [Summary](https://voca.ro/18mle8nCcTXt)  | [Full Interview Audio](https://voca.ro/1e69zLnCilWY) | [Transcript](https://github.com/user-attachments/files/16632485/audio1433208981.pdf)|
 | Santiago Antolinez | university gastronomic offer | [Interview summary](https://vocaroo.com/1o8wwEDqAvDS)  | [Full Interview Audio](https://voca.ro/12tZyDecAnzY) | [Transcript interview](https://github.com/user-attachments/files/16631681/2024-08-14.19-14-36.txt)|
 | Daniel Reales | Los Andes Parking | [Interview summary](https://drive.google.com/file/d/14oTyOTTnCkx40b-0gQxxzrqCbxHC9br7/view?usp=sharing)  | [Full Interview Audio](https://drive.google.com/file/d/1ymR2RCaUeXPSxW8ef_CHxeIY2YkpxgEO/view?usp=sharing) | NA|
 
