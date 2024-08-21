@@ -1,6 +1,5 @@
 ## [Max 1 point] deliver  a thorough  explanation  and  evidence  of  your brainstorming  process. You  must  describe  your  process  and  list  the  ideas derived from it
 
-
 ## [Max 1 point] You must explain the decision process based on what you have learned to select one idea
 
 ### Generating Ideas (Divergent Thinking):
