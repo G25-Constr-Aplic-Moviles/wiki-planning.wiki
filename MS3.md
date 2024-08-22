@@ -47,3 +47,21 @@ A filter or tag system for identifying eco-friendly or sustainable dining option
 * **Integration with University Schedules:** A highly relevant feature that addresses the time constraints students face.
 * **Interactive Map Feature:** Visual and practical, making it easier for users to locate dining spots.
 * **Dynamic Price Alerts:** Adds value by offering financial incentives, which could drive exploration of new places.
+
+## [Max  2  points] You mustdeliver XY empathy  map
+
+* At least 5empathy maps in total for the groupsof 5 or 6
+
+### ### Empathy map #1 (by Juan David Orduz & Henry Santiago Antolinez)
+
+![Empathy Map_2024-08-22_21-25-10](https://github.com/user-attachments/assets/7301b2f8-04b1-4712-8824-ace5c4e54791)
+
+## [Max 3 points] You must identify YX personas following the guidelines explained in the  C2  workshop
+
+* At least 3 personas in total for the groups of 6
+
+### Persona Profile #1 (by Juan David Orduz & Henry Santiago Antolinez)
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/b3d96d3c-8c38-49fb-847e-8299b9d3e1cb)
+
+
+## [Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it wouldbe solved
