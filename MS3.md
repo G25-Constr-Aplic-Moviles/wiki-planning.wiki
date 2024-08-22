@@ -52,7 +52,7 @@ A filter or tag system for identifying eco-friendly or sustainable dining option
 
 * At least 5empathy maps in total for the groupsof 5 or 6
 
-### ### Empathy map #1 (by Juan David Orduz & Henry Santiago Antolinez)
+### Empathy map #1 (by Juan David Orduz & Henry Santiago Antolinez)
 
 ![Empathy Map_2024-08-22_21-25-10](https://github.com/user-attachments/assets/7301b2f8-04b1-4712-8824-ace5c4e54791)
 
