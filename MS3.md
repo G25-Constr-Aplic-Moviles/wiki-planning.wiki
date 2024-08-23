@@ -66,5 +66,8 @@ A filter or tag system for identifying eco-friendly or sustainable dining option
 ### Persona Profile #1 (by Juan David Orduz & Henry Santiago Antolinez)
 ![Diagrama sin título drawio](https://github.com/user-attachments/assets/b3d96d3c-8c38-49fb-847e-8299b9d3e1cb)
 
+### Persona Profile #2
+![david_template drawio](https://github.com/user-attachments/assets/840e4c98-f19c-49d2-9820-c411241e9448)
+
 
 ## [Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it wouldbe solved
