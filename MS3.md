@@ -50,7 +50,7 @@ A filter or tag system for identifying eco-friendly or sustainable dining option
 
 ## [Max  2  points] You mustdeliver XY empathy  map
 
-* At least 5empathy maps in total for the groupsof 5 or 6
+* At least 5 empathy maps in total for the groupsof 5 or 6
 
 ### Empathy map #1 (by Juan David Orduz & Henry Santiago Antolinez)
 
