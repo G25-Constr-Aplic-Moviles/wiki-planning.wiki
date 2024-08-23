@@ -56,6 +56,9 @@ A filter or tag system for identifying eco-friendly or sustainable dining option
 
 ![Empathy Map_2024-08-22_21-25-10](https://github.com/user-attachments/assets/7301b2f8-04b1-4712-8824-ace5c4e54791)
 
+### Empathy map #2 (by Sebastián Murcia Gómez)
+![Empathy map 2](https://github.com/user-attachments/assets/3d2fa211-6370-48b5-bb35-519e532e910d)
+
 ## [Max 3 points] You must identify YX personas following the guidelines explained in the  C2  workshop
 
 * At least 3 personas in total for the groups of 6
