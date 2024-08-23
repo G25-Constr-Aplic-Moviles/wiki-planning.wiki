@@ -74,4 +74,4 @@ A filter or tag system for identifying eco-friendly or sustainable dining option
 ![david_template drawio](https://github.com/user-attachments/assets/840e4c98-f19c-49d2-9820-c411241e9448)
 
 
-## [Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it wouldbe solved
+## [Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved
