@@ -1,5 +1,15 @@
 ## [Max 1 point] deliver  a thorough  explanation  and  evidence  of  your brainstorming  process. You  must  describe  your  process  and  list  the  ideas derived from it
 
+First, we started talking about how interviews went and what information we could gather and could be useful for a solution to develop. After, we discussed why the problems and hypotheses we stated were not quite right and which ones were more nearby to the real problem we are trying to solve.
+
+For the Turn Machine, we discovered that the problem was described was not the real problem about that. The original problem stated that we waste a lot of time doing queues to be attended in a place, so it could be helpful develop a solution that gives people turns and let them know when they would be next to be attended and, meanwhile, make the most of the time rather than waiting. However, we discovered the solution already exists it is not solving this problem, why? People wait in queues not because the queues are the problem but because employees are way too slow to attend the client’s need so that is takes forever to be attended and our solution could not solve companies’ processes problems.
+
+For Los Andes Parking, we discovered that the problem was not related to the lack of information but rather to the insufficient installed capacity vis-a-vis the demand for parking spaces. Although, as suggested in the interview, systems that allow for better planning based on occupation patterns of parking spots could be a viable solution, this does not solve the issue. It is a workaround as it just makes clear that in certain times it would be very hard to find parking. This information would be useful for someone completely new to the context of university. However it is common knowledge once you have come to university for a few times thus rendering the solution now worthy of pursuing.
+
+For clothes in Bogotá, we drafted this idea more like for a group preference because we liked University Gastronomic Offer as we are also interested into knowing which places are better to eat and to let be surprised by new dishes.
+
+Lastly, based on the interviews (also as a recommendation from the people interviewed), insights and journey maps we developed, we reassured our hypothesis about what could be a good solution to solve the problem related to getting to know different gastronomic offer near the university: a centralized app that gathers all the information about good gastronomic options near the university and where users can navigate through it to decide which plate looks better for their tastes
+
 ## [Max 1 point] You must explain the decision process based on what you have learned to select one idea
 
 ### Generating Ideas (Divergent Thinking):
