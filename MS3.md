@@ -113,7 +113,6 @@ To address the problem of limited information and accessibility regarding dining
 | **Dynamic Price Alerts**       | Alerts students about discounts, special offers, and price changes at nearby dining spots, personalized based on preferences.                                           |
 | **Integration with University Schedules** | Syncs with university class schedules to suggest dining options during free periods, offering quick bites when time is limited.                                  |
 | **Social Dining Experience**   | Students can see where friends are dining in real-time and organize group meals.                                                                                       |
-| **Sustainability Filter**      | Identifies eco-friendly dining options, appealing to environmentally conscious students.                                                                               |
 
 ### **For Restaurant Owners:**
 
