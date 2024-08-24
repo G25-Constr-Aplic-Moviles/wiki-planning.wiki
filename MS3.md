@@ -44,10 +44,6 @@ Could increase engagement and provide more diverse content.
 
 * **Loyalty Programs Integration:**
 Partner with local eateries to offer loyalty rewards through the app for frequent visitors.
-Encourages repeated visits and could help promote new or less-known places.
-
-* **Sustainability Filter:**
-A filter or tag system for identifying eco-friendly or sustainable dining options, which may appeal to the environmentally-conscious student body.
 
 ### Filtering (Convergent Thinking):
 
@@ -57,6 +53,22 @@ A filter or tag system for identifying eco-friendly or sustainable dining option
 * **Integration with University Schedules:** A highly relevant feature that addresses the time constraints students face.
 * **Interactive Map Feature:** Visual and practical, making it easier for users to locate dining spots.
 * **Dynamic Price Alerts:** Adds value by offering financial incentives, which could drive exploration of new places.
+
+### The Four Categories Method
+
+### The Four Categories Method
+
+| **Category**                       | **Feature**                                            | **Description**                                                                                                                                                                              |
+|------------------------------------|--------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1. The Rational Choice:**        | **User Reviews and Ratings**                           | Implement a system where students can leave reviews and rate restaurants based on their experiences. This feature is grounded in proven methods, helping others make informed dining choices. |
+|                                    | **Search Filters and Sorting**                         | Offer practical filters (price range, distance from campus) and sorting options (highest rated, most affordable) to help users quickly find suitable dining options.                          |
+| **2. The Most Likely to Delight:** | **Interactive Campus Map with Dining Spots**           | Create an interactive map of the campus and surrounding area, highlighting dining spots with details like menu highlights, student discounts, and peak hours.                                 |
+|                                    | **Meal Deals and Promotions Section**                  | Add a dedicated section showcasing current deals, discounts, and promotions from nearby restaurants, personalized based on user preferences.                                                  |
+| **3. The Darling:**                | **Gamified Loyalty Program**                           | Introduce a gamified loyalty program where students can earn points for trying new places, leaving reviews, or completing challenges. Points could be redeemed for discounts or special offers.|
+| **4. The Long Shot:**              | **AI-Powered Dining Recommendations**                  | Develop an AI-driven recommendation engine that learns from user preferences, behavior, and feedback to suggest dining options.                                                               |
+
+Develop an AI-driven recommendation engine that learns from user preferences, behavior, and feedback to suggest dining options.
+
 
 ## [Max  2  points] You mustdeliver XY empathy  map
 
@@ -88,3 +100,44 @@ A filter or tag system for identifying eco-friendly or sustainable dining option
 
 
 ## [Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved
+
+To address the problem of limited information and accessibility regarding dining options around a university, the proposed mobile app application will focus on 2 main profiles: students and restaurant owners. The solution will include the following features
+
+### **For Students:**
+
+| **Feature**                   | **Description**                                                                                                                                                        |
+|-------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Search and Filter Options**  | Students can search for dining options using filters like price, cuisine type, location, and hygiene ratings. Results can be sorted by highest-rated, most affordable, etc. |
+| **Interactive Map**     | Real-time map showing dining spots around the university, including pop-up locations. Integrates GPS to display walking time and distance to each location.              |
+| **User Reviews and Ratings**   | Allows students to leave reviews and rate restaurants. Users can upload photos and leave detailed comments.                                                             |
+| **Dynamic Price Alerts**       | Alerts students about discounts, special offers, and price changes at nearby dining spots, personalized based on preferences.                                           |
+| **Integration with University Schedules** | Syncs with university class schedules to suggest dining options during free periods, offering quick bites when time is limited.                                  |
+| **Social Dining Experience**   | Students can see where friends are dining in real-time and organize group meals.                                                                                       |
+| **Sustainability Filter**      | Identifies eco-friendly dining options, appealing to environmentally conscious students.                                                                               |
+
+### **For Restaurant Owners:**
+
+| **Feature**                  | **Description**                                                                                                                                 |
+|------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Restaurant Profile Management** | Owners can create and manage profiles, update menus, prices, and special offers. Upload images and descriptions to attract customers.                               |
+| **Deal and Promotion Management** | Easily adjust prices and promotions in real-time. Promote special events or menu items through the app.                                       |
+| **Customer Interaction**      | Engage with customers by responding to reviews and comments. Access data on customer preferences, peak hours, and more.                           |
+
+Smart features and context-aware capabilities are crucial over the project. Smart features like predictive ordering and real-time popularity alerts not only enhance convenience by anticipating users needs but also reduce waiting times and help them make informed decisions. On the other hand, context-aware features, such as location-based suggestions, time-sensitive offers, and schedule-aware recommendations, elevate the relevance and effectiveness of the app by adapting to the user’s current situation. Here we list some of those features and context aware capabilities
+
+### **Smart Features:**
+
+| **Feature**                     | **Description**                                                                                                                                                           |
+|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Predictive Ordering**         | Predicts when a student might want to order food based on routine and prompts pre-ordering during peak times.                                                             |
+| **Real-Time Popularity Alerts** | Alerts students when a dining spot is popular or has shorter wait times, helping them make decisions on where to eat.                                                     |
+
+### **Context-Aware Features:**
+
+| **Feature**                      | **Description**                                                                                                                                                   | **Context Awareness**                                                                                                                    |
+|----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| **Location-Based Suggestions**   | Provides dining suggestions based on the student’s current location, highlighting nearby options and offering walking directions.                                  | Adjusts suggestions dynamically depending on the student's location on campus.                                                          |
+| **Time-Sensitive Offers**        | Delivers special offers and discounts available for a limited time, encouraging students to take advantage of deals when they’re nearby.                           | Triggers offers based on the student’s current location and time of day, ensuring relevance.                                            |
+| **Schedule-Aware Recommendations** | Syncs with the student’s class schedule to recommend dining options that fit within their available free time, adjusting for quick or relaxed meals accordingly. | Recommends options based on how much free time the student has and their location, dynamically changing with their schedule.             |
+
+This mobile application is designed to enhance the dining experience for university students by providing a comprehensive platform that bridges the gap between students and restaurant owners. For students, the app offers a range of features such as detailed search filters, real-time interactive maps, user-generated reviews, and personalized dining suggestions that sync with their university schedules. It also includes dynamic price alerts, social dining options, to encourage exploration of new dining spots. On the other hand, restaurant owners can manage their profiles, update menus, and interact with customers directly through the app. They can also participate in the app’s loyalty program, manage deals and promotions in real-time, and display official hygiene ratings to build trust
