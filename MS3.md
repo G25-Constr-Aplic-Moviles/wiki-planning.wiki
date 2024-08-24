@@ -67,8 +67,6 @@ Partner with local eateries to offer loyalty rewards through the app for frequen
 | **3. The Darling:**                | **Gamified Loyalty Program**                           | Introduce a gamified loyalty program where students can earn points for trying new places, leaving reviews, or completing challenges. Points could be redeemed for discounts or special offers.|
 | **4. The Long Shot:**              | **AI-Powered Dining Recommendations**                  | Develop an AI-driven recommendation engine that learns from user preferences, behavior, and feedback to suggest dining options.                                                               |
 
-Develop an AI-driven recommendation engine that learns from user preferences, behavior, and feedback to suggest dining options.
-
 
 ## [Max  2  points] You mustdeliver XY empathy  map
 
