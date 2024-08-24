@@ -85,6 +85,9 @@ Partner with local eateries to offer loyalty rewards through the app for frequen
 ### Empathy map #4 (by Santiago Rodriguez Cruz)
 ![Empathy map](https://github.com/user-attachments/assets/81acf719-f03f-4f90-bc39-4374629ebb62)
 
+### Empathy map # 5 (by Daniel Reales)
+![Empathy map](https://github.com/user-attachments/assets/113552bb-f5fc-48fb-9128-07cdb41db317)
+
 
 ## [Max 3 points] You must identify YX personas following the guidelines explained in the  C2  workshop
 
