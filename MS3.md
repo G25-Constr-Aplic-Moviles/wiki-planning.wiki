@@ -99,6 +99,8 @@ Partner with local eateries to offer loyalty rewards through the app for frequen
 ### Persona Profile #2
 ![david_template drawio](https://github.com/user-attachments/assets/840e4c98-f19c-49d2-9820-c411241e9448)
 
+### Persona Profile #3
+![Diagrama sin título drawio (2)](https://github.com/user-attachments/assets/eaed3008-269d-4cb8-a8e9-81e2d6b78ead)
 
 ## [Max 3 points] You must provide a description of the solution for the problem that you have selected. You must explain in a general way how it would be solved
 
