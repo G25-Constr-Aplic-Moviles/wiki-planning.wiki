@@ -17,4 +17,4 @@
  
 •Type 5: 1 question
 
-## [Max  1  points] You  must  provide a  VD  Map.  It  must  display  all the 10business  questions  (previously  defined).  The data  sources  used must  be obtainable through the designed solution or must be publicly available.
+## [Max  1  points] You  must  provide a  VD  Map.  It  must  display  all the 10 business  questions  (previously  defined).  The data  sources  used must  be obtainable through the designed solution or must be publicly available.
