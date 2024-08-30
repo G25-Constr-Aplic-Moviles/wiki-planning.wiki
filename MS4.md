@@ -39,12 +39,12 @@ The proposed mobile app addresses these challenges by providing a platform that 
 |-------------|-----------------|--------------|
 | Jeremy wants to support small, lesser-known food establishments around the university but struggles to find them due to the dominance of popular spots in current platforms. This limits his ability to try diverse culinary experiences. | Jeremy relies on crowded spots as indicators of popularity or occasionally stumbles upon new places by chance, but these methods don’t guarantee he’ll find the unique, small establishments he’s looking for. | A specialized app that highlights small and unique food spots with potential, promoting diversity in Jeremy’s food choices and supporting local businesses, offering a better and more fulfilling dining experience than his current routine. |
 
-### PAS 5 (By Henry Santiago Antolinez)
+### PAS 5 (Henry Santiago Antolinez)
 | **Problem** | **Alternative** | **Solution** |
 |-------------|-----------------|--------------|
 | Sofia is frustrated by the lack of healthy dining options that fit her dietary preferences near campus. | She usually sticks to the few options she knows, which limits her variety and sometimes leads to unhealthy choices when she's pressed for time. | An app that curates healthy dining options around campus, with menu details and health ratings, allowing Sofia to quickly find meals that match her dietary goals without sacrificing time or variety. |
 
-### PAS 6 (By Henry SAntiago Antolinez)
+### PAS 6 (Henry Santiago Antolinez)
 | **Problem** | **Alternative** | **Solution** |
 |-------------|-----------------|--------------|
 | Carlos finds it challenging to discover dining options that offer group discounts when he's out with friends. | He usually searches online or asks around, but this is time-consuming and often leads to missing out on good deals. | A mobile app that aggregates dining spots offering group discounts and special deals, helping Carlos and his friends easily find and choose the best places to dine together, maximizing savings and convenience. |
