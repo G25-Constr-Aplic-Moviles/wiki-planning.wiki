@@ -27,13 +27,13 @@ The proposed mobile app addresses these challenges by providing a platform that 
 |-------------|-----------------|--------------|
 | He does not want to pay a lot of money to get food | He goes to the same places where he knows cheaper menu prices | An app that contains all menu prices and can be sorted from the cheapest to the most expensive |
 
-### PAS 3
+### PAS 3 :Santiago Rodriguez Cruz
 
 | **Problem** | **Alternative** | **Solution** |
 |-------------|-----------------|--------------|
 | Jeremy wants to explore new food options around the university but doesn’t know where to find reliable information on what's available. This makes him feel frustrated and stuck in a routine of eating at the same places. | Currently, Jeremy relies on word-of-mouth from friends and occasionally uses social media or restaurant review apps, but these methods are time-consuming and often yield inconsistent results. | A dedicated app that centralizes all nearby food options, offering detailed reviews, menus, and deals, making it easy for Jeremy to discover new places without the hassle. |
 
-### PAS 4
+### PAS 4 :Santiago Rodriguez Cruz
 
 | **Problem** | **Alternative** | **Solution** |
 |-------------|-----------------|--------------|
