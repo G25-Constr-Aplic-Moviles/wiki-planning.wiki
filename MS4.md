@@ -87,5 +87,7 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 
 
 ## [Max  1  points] You  must  provide a  VD  Map.  It  must  display  all the 10 business  questions  (previously  defined).  The data  sources  used must  be obtainable through the designed solution or must be publicly available.
-![VD-Map-G25](https://github.com/user-attachments/assets/47d290cc-d033-4d49-96e2-d251cd1660a0)
+
+
+![VD-Map-G25f](https://github.com/user-attachments/assets/cbc7922c-8a2f-4ef2-806c-3888cf5c7acb)
 
