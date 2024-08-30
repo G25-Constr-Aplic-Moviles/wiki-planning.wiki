@@ -102,18 +102,19 @@
 ## [Max 3 points] You  have  to provide a Context  Canvas for  the  selected problem
 
 ## [Max 3 points] You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:
-•Type 1: 1 question
 
-•Type 2: 4 questions
+Aquí tienes el formato en markdown con las preguntas de negocio organizadas por tipo:
 
-What characteristics do the restaurants most frequently chosen by users have?
+### Business Questions by Type
 
-Which are the restaurants that are chosen the most according to how much people join its queue?
+| **Type** | **Number of Questions** | **Questions** |
+|----------|-------------------------|---------------|
+| **Type 1** | 1 | |
+| **Type 2** | 4 | - What characteristics do the restaurants most frequently chosen by users have?<br> - Which are the restaurants that are chosen the most according to how much people join its queue? |
+| **Type 3** | 3 | |
+| **Type 4** | 1 | |
+| **Type 5** | 1 | |
 
-•Type 3: 3 questions
- 
-•Type 4: 1 question
- 
-•Type 5: 1 question
+Este formato te permitirá agregar más preguntas a medida que las desarrolles.
 
 ## [Max  1  points] You  must  provide a  VD  Map.  It  must  display  all the 10 business  questions  (previously  defined).  The data  sources  used must  be obtainable through the designed solution or must be publicly available.
