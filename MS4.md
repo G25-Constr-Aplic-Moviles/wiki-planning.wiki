@@ -47,58 +47,15 @@ The proposed mobile app addresses these challenges by providing a platform that 
 | Carlos finds it challenging to discover dining options that offer group discounts when he's out with friends. | He usually searches online or asks around, but this is time-consuming and often leads to missing out on good deals. | A mobile app that aggregates dining spots offering group discounts and special deals, helping Carlos and his friends easily find and choose the best places to dine together, maximizing savings and convenience. |
 
 
-7.
+### PAS 7 (Juan David Orduz)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| The restaurant owner near the university struggle to effectively reach the student population, manage their online presence, and compete with larger chains or food delivery services. They lack a targeted platform to promote their offerings and gather valuable customer insights. | Restaurant owners typically rely on generic social media marketing, third-party food delivery apps, or in-store promotions to attract customers. However, these methods often don't reach the specific student demographic effectively or allow for real-time interaction and feedback | A mobile app that allows restaurant owners to create and manage profiles, update menus, run promotions, and engage directly with students. The app provides tools for real-time interaction, customer feedback, and data analytics, helping owners better understand and cater to the student market. |
 
-**P**roblem:
-
-**A**lternative:
-
-**S**olution:
-
-
-8.
-
-**P**roblem:
-
-**A**lternative:
-
-**S**olution:
-
-
-9.
-
-**P**roblem:
-
-**A**lternative:
-
-**S**olution:
-
-
-10.
-
-**P**roblem:
-
-**A**lternative:
-
-**S**olution:
-
-
-11.
-
-**P**roblem:
-
-**A**lternative:
-
-**S**olution:
-
-
-12.
-
-**P**roblem:
-
-**A**lternative:
-
-**S**olution:
+### PAS 8 (Juan David Orduz)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Laura often struggles to find dining options that offer vegetarian or vegan meals near the university, leading her to compromise on her dietary preferences or settle for less satisfying meals| Currently, Laura either goes to the few places she knows that have vegetarian or vegan options or spends time searching online for restaurants that might offer these choices. This process is often frustrating and time-consuming, and she sometimes ends up eating at places that don’t fully meet her needs | A mobile app that specializes in highlighting dining spots near the university . The app would include detailed menu options, user reviews, and the ability to filter by dietary preferences, making it easier for Laura to discover and enjoy meals that align with her lifestyle. |
 
 ## [Max 3 points] You  have  to provide a Context  Canvas for  the  selected problem
 
