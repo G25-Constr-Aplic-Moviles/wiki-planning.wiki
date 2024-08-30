@@ -103,10 +103,6 @@
 
 ## [Max 3 points] You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:
 
-Aquí tienes el formato en markdown con las preguntas de negocio organizadas por tipo:
-
-### Business Questions by Type
-
 | **Type** | **Number of Questions** | **Questions** |
 |----------|-------------------------|---------------|
 | **Type 1** | 1 | |
@@ -115,6 +111,5 @@ Aquí tienes el formato en markdown con las preguntas de negocio organizadas por
 | **Type 4** | 1 | |
 | **Type 5** | 1 | |
 
-Este formato te permitirá agregar más preguntas a medida que las desarrolles.
 
 ## [Max  1  points] You  must  provide a  VD  Map.  It  must  display  all the 10 business  questions  (previously  defined).  The data  sources  used must  be obtainable through the designed solution or must be publicly available.
