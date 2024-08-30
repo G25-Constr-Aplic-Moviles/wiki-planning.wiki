@@ -60,6 +60,16 @@ The proposed mobile app addresses these challenges by providing a platform that 
 |-------------|-----------------|--------------|
 | Laura often struggles to find dining options that offer vegetarian or vegan meals near the university, leading her to compromise on her dietary preferences or settle for less satisfying meals| Currently, Laura either goes to the few places she knows that have vegetarian or vegan options or spends time searching online for restaurants that might offer these choices. This process is often frustrating and time-consuming, and she sometimes ends up eating at places that don’t fully meet her needs | A mobile app that specializes in highlighting dining spots near the university . The app would include detailed menu options, user reviews, and the ability to filter by dietary preferences, making it easier for Laura to discover and enjoy meals that align with her lifestyle. |
 
+### PAS 9 (Sebastián Murcia Gómez)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Javier wants to find restaurants that offer international food options near the university, but doesn't know where to start.| Javier visits the same old restaurants or searches on social media, which takes a lot of time. | An app that recommends restaurants with international food options, with reviews and ratings from other users, helping Javier discover new culinary experiences. |
+
+### PAS 10 (Sebastián Murcia Gómez)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Juan needs to find places that offer inexpensive menus for students, but he doesn't know where to look.| Juan relies on recommendations from friends or internet searches, but this doesn't always provide him with affordable options. | An app that highlights restaurants with affordable menus for students, with up-to-date prices and reviews from other students. |
+
 ## [Max 3 points] You  have  to provide a Context  Canvas for  the  selected problem
 
 ![contextcanvas drawio](https://github.com/user-attachments/assets/82aa96cc-97e2-4b13-affc-516aad901271)
