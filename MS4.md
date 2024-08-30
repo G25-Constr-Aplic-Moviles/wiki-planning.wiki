@@ -24,20 +24,20 @@
 
 3.
 
-**P**roblem:
+**P**roblem:Jeremy wants to explore new food options around the university but doesn’t know where to find reliable information on what's available. This makes him feel frustrated and stuck in a routine of eating at the same places.
 
-**A**lternative:
+**A**lternative:Currently, Jeremy relies on word-of-mouth from friends and occasionally uses social media or restaurant review apps, but these methods are time-consuming and often yield inconsistent results.
 
-**S**olution:
+**S**olution:A dedicated app that centralizes all nearby food options, offering detailed reviews, menus, and deals, making it easy for Jeremy to discover new places without the hassle.
 
 
 4.
 
-**P**roblem:
+**P**roblem:Jeremy wants to support small, lesser-known food establishments around the university but struggles to find them due to the dominance of popular spots in current platforms. This limits his ability to try diverse culinary experiences.
 
-**A**lternative:
+**A**lternative:Jeremy relies on crowded spots as indicators of popularity or occasionally stumbles upon new places by chance, but these methods don’t guarantee he’ll find the unique, small establishments he’s looking for.
 
-**S**olution:
+**S**olution:A specialized app that highlights small and unique food spots with potential, promoting diversity in Jeremy’s food choices and supporting local businesses, offering a better and more fulfilling dining experience than his current routine.
 
 
 5.
