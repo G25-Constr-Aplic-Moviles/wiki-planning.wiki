@@ -82,7 +82,7 @@ The proposed mobile app addresses these challenges by providing a platform that 
 | **Type 1** | 1 | - What is the average response time for loading the map view showing nearby restaurants |
 | **Type 2** | 4 | - What characteristics do the restaurants most frequently chosen by users have?<br> - Which are the restaurants that are chosen the most according to how much people join its queue?<br> - How often does a user visit the same restaurant within a week?<br> - Are there any users currently near a restaurant that offers discounts?|
 | **Type 3** | 3 | - What percentage of users take advantage of in-app promotions or discounts? <br> - How frequently do users access the "Nearby Restaurants" feature? <br> - How many users interact with the app's built-in menu viewer for restaurants? |
-| **Type 4** | 1 | - What is the most sought-after food in a time slot (1pm to 3pm)? <br> - What are the top ten highest rated restaurants? |
+| **Type 4** | 1 | - What are the top ten highest rated restaurants? |
 | **Type 5** | 1 | How often do the restaurant owners read the reviews put by the users? (Type 3, Type 4) | 
 
 
