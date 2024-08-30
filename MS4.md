@@ -117,6 +117,8 @@
 •Type 1: 1 question
 
 •Type 2: 4 questions
+•	What characteristics do the restaurants most frequently chosen by users have?
+•	Which are the restaurants that are chosen the most according to how much people join its queue?
 
 •Type 3: 3 questions
  
