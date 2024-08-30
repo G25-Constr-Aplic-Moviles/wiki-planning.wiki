@@ -4,41 +4,29 @@
 
 ## [Max 2 points] You have to include a Problems-Alternative-Solutions(PAS) diagram in your report. It must have at least 12 PAS
 
-1.
+### PAS 1
 
-**P**roblem: He is bored going to the same old places
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| He is bored going to the same old places | When he sees a place that seems nice and is relatively new, he goes in to discover the place | A system of recommendation that shows new places and takes into account places that have already been visited |
 
-**A**lternative: When he sees a place that seems nice and is relatively new, he goes in to discover the place
+### PAS 2
 
-**S**Solution: A system of recommendation that show new places and takes into account places that has been already visited 
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| He does not want to pay a lot of money to get food | He goes to the same places where he knows cheaper menu prices | An app that contains all menu prices and can be sorted from the cheapest to the most expensive |
 
+### PAS 3
 
-2.
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Jeremy wants to explore new food options around the university but doesn’t know where to find reliable information on what's available. This makes him feel frustrated and stuck in a routine of eating at the same places. | Currently, Jeremy relies on word-of-mouth from friends and occasionally uses social media or restaurant review apps, but these methods are time-consuming and often yield inconsistent results. | A dedicated app that centralizes all nearby food options, offering detailed reviews, menus, and deals, making it easy for Jeremy to discover new places without the hassle. |
 
-**P**roblem: He does not want to pay a lot of money to get food
+### PAS 4
 
-**A**lternative: He goes to the same places where he knows cheaper menu prices
-
-**S**olution: An app that contains all menu prices and can be sorted from the cheapest to the most expensive
-
-
-3.
-
-**P**roblem:Jeremy wants to explore new food options around the university but doesn’t know where to find reliable information on what's available. This makes him feel frustrated and stuck in a routine of eating at the same places.
-
-**A**lternative:Currently, Jeremy relies on word-of-mouth from friends and occasionally uses social media or restaurant review apps, but these methods are time-consuming and often yield inconsistent results.
-
-**S**olution:A dedicated app that centralizes all nearby food options, offering detailed reviews, menus, and deals, making it easy for Jeremy to discover new places without the hassle.
-
-
-4.
-
-**P**roblem:Jeremy wants to support small, lesser-known food establishments around the university but struggles to find them due to the dominance of popular spots in current platforms. This limits his ability to try diverse culinary experiences.
-
-**A**lternative:Jeremy relies on crowded spots as indicators of popularity or occasionally stumbles upon new places by chance, but these methods don’t guarantee he’ll find the unique, small establishments he’s looking for.
-
-**S**olution:A specialized app that highlights small and unique food spots with potential, promoting diversity in Jeremy’s food choices and supporting local businesses, offering a better and more fulfilling dining experience than his current routine.
-
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Jeremy wants to support small, lesser-known food establishments around the university but struggles to find them due to the dominance of popular spots in current platforms. This limits his ability to try diverse culinary experiences. | Jeremy relies on crowded spots as indicators of popularity or occasionally stumbles upon new places by chance, but these methods don’t guarantee he’ll find the unique, small establishments he’s looking for. | A specialized app that highlights small and unique food spots with potential, promoting diversity in Jeremy’s food choices and supporting local businesses, offering a better and more fulfilling dining experience than his current routine. |
 
 5.
 
