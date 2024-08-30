@@ -6,20 +6,20 @@
 
 1.
 
-**P**roblem:
+**P**roblem: He is bored going to the same old places
 
-**A**lternative:
+**A**lternative: When he sees a place that seems nice and is relatively new, he goes in to discover the place
 
-**S**Solution:
+**S**Solution: A system of recommendation that show new places and takes into account places that has been already visited 
 
 
 2.
 
-**P**roblem:
+**P**roblem: He does not want to pay a lot of money to get food
 
-**A**lternative:
+**A**lternative: He goes to the same places where he knows cheaper menu prices
 
-**S**olution:
+**S**olution: An app that contains all menu prices and can be sorted from the cheapest to the most expensive
 
 
 3.
