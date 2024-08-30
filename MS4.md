@@ -113,7 +113,7 @@ The proposed mobile app addresses these challenges by providing a platform that 
 | **Type 2** | 4 | - What characteristics do the restaurants most frequently chosen by users have?<br> - Which are the restaurants that are chosen the most according to how much people join its queue?<br> - How often does a user visit the same restaurant within a week?<br> - Are there any users currently near a restaurant that offers discounts?|
 | **Type 3** | 3 | |
 | **Type 4** | 1 | |
-| **Type 5** | 1 | | How often do the restaurant owners read the reviews put by the users? (Type 3, Type 4)
+| **Type 5** | 1 | How often do the restaurant owners read the reviews put by the users? (Type 3, Type 4) | 
 
 
 ## [Max  1  points] You  must  provide a  VD  Map.  It  must  display  all the 10 business  questions  (previously  defined).  The data  sources  used must  be obtainable through the designed solution or must be publicly available.
