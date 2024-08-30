@@ -1,5 +1,13 @@
 ## [Max 0 points] You have to write two short descriptions, one for the problem selected and the other for the proposed solution
 
+### Problem Description:
+University students often face challenges in finding suitable dining options around campus due to limited information and accessibility. The lack of a centralized platform to explore dining spots, combined with the inefficiency of discovering new places and navigating through the available options, leads to a suboptimal dining experience. On the other hand, restaurant owners struggle to effectively reach the student population, manage their visibility, and promote their offerings. Without a dedicated platform, they miss out on opportunities to engage with potential customers and optimize their services based on student preferences and schedules.
+
+### Proposed Solution:
+The proposed mobile app addresses these challenges by providing a platform that connects students with nearby dining options. The app offers features like detailed search filters, an interactive real-time map, user-generated reviews, dynamic price alerts, and social dining experiences. For restaurant owners, the app provides tools to manage their profiles, update menus, interact with customers, and promote special offers. By integrating smart features and context-aware capabilities, such as location-based suggestions and schedule-aware recommendations, the app enhances the dining experience by making it more personalized, efficient, and enjoyable.
+
+
+
 ## [Max 1 points] You  have  to  add 1 extra persona (It must be analytics persona) for the problem. Ananalytic personais different from a perspective user
 
 ## [Max 2 points] You have to include a Problems-Alternative-Solutions(PAS) diagram in your report. It must have at least 12 PAS
