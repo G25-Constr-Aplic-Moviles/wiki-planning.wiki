@@ -10,6 +10,9 @@ The proposed mobile app addresses these challenges by providing a platform that 
 
 ## [Max 1 points] You  have  to  add 1 extra persona (It must be analytics persona) for the problem. Ananalytic persona is different from a perspective user
 
+![Analitycs-persona](https://github.com/user-attachments/assets/1ef8c195-64fc-4676-b57b-29d33030763e)
+
+
 ## [Max 2 points] You have to include a Problems-Alternative-Solutions(PAS) diagram in your report. It must have at least 12 PAS
 
 ### PAS 1: Juan David Martínez Moreno
