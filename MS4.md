@@ -4,13 +4,13 @@
 
 ## [Max 2 points] You have to include a Problems-Alternative-Solutions(PAS) diagram in your report. It must have at least 12 PAS
 
-### PAS 1
+### PAS 1: Juan David Martínez Moreno
 
 | **Problem** | **Alternative** | **Solution** |
 |-------------|-----------------|--------------|
 | He is bored going to the same old places | When he sees a place that seems nice and is relatively new, he goes in to discover the place | A system of recommendation that shows new places and takes into account places that have already been visited |
 
-### PAS 2
+### PAS 2: Juan David Martínez Moreno
 
 | **Problem** | **Alternative** | **Solution** |
 |-------------|-----------------|--------------|
