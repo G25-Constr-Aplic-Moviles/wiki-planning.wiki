@@ -101,6 +101,9 @@
 
 ## [Max 3 points] You  have  to provide a Context  Canvas for  the  selected problem
 
+![contextcanvas drawio](https://github.com/user-attachments/assets/82aa96cc-97e2-4b13-affc-516aad901271)
+
+
 ## [Max 3 points] You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:
 
 | **Type** | **Number of Questions** | **Questions** |
