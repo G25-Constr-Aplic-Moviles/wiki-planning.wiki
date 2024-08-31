@@ -73,12 +73,12 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 ### PAS 11 (Daniel Reales)
 | **Problem** | **Alternative** | **Solution** |
 |-------------|-----------------|--------------|
-| Juan Jose needs to let know students (potential customers of his restaurant) of flash offers and new products introduced in his restaurant Vivo| Juan Jose relies on social media marketing via IG posts | An app that highlights restaurants with affordable menus for students, with up-to-date prices and reviews from other students. |
+| Juan Jose needs to let know students (potential customers of his restaurant) of flash offers and new products introduced in his restaurant Vivo| Juan Jose relies on social media marketing via IG posts or physical delivery of marketing flyers | An app that can target Juan Jose's desired population and offer push notifications when a relevant event in the restaurant happens (new food or restaurant offer). |
 
 ### PAS 12 (Daniel Reales)
 | **Problem** | **Alternative** | **Solution** |
 |-------------|-----------------|--------------|
-| Juan needs to find places that offer inexpensive menus for students, but he doesn't know where to look.| Juan relies on recommendations from friends or internet searches, but this doesn't always provide him with affordable options. | An app that highlights restaurants with affordable menus for students, with up-to-date prices and reviews from other students. |
+| Juan Jose needs to keep track of the perceived quality of his food offerings in Vivo.| Juan Jose relies on hearsay but can't trace or quantify the perceived quality of his food offerings. | An app that allows Juan Jose's customers to express their thoughts for him to be able to act upon it. |
 
 ## [Max 3 points] You  have  to provide a Context  Canvas for  the  selected problem
 
