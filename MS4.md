@@ -70,6 +70,16 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 |-------------|-----------------|--------------|
 | Juan needs to find places that offer inexpensive menus for students, but he doesn't know where to look.| Juan relies on recommendations from friends or internet searches, but this doesn't always provide him with affordable options. | An app that highlights restaurants with affordable menus for students, with up-to-date prices and reviews from other students. |
 
+### PAS 11 (Daniel Reales)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Juan Jose needs to let know students (potential customers of his restaurant) of flash offers and new products introduced in his restaurant Vivo| Juan Jose relies on social media marketing via IG posts | An app that highlights restaurants with affordable menus for students, with up-to-date prices and reviews from other students. |
+
+### PAS 12 (Daniel Reales)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Juan needs to find places that offer inexpensive menus for students, but he doesn't know where to look.| Juan relies on recommendations from friends or internet searches, but this doesn't always provide him with affordable options. | An app that highlights restaurants with affordable menus for students, with up-to-date prices and reviews from other students. |
+
 ## [Max 3 points] You  have  to provide a Context  Canvas for  the  selected problem
 
 ![contextcanvas drawio](https://github.com/user-attachments/assets/82aa96cc-97e2-4b13-affc-516aad901271)
