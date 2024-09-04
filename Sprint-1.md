@@ -35,7 +35,8 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 ![Diagrama sin título drawio (2)](https://github.com/user-attachments/assets/eaed3008-269d-4cb8-a8e9-81e2d6b78ead)
 
 ## Analytics personas:
-![Diagrama sin título drawio](https://github.com/user-attachments/assets/a73efe23-0359-4337-b8d1-ec1d6e466f6d)
+### Analytics Persona Profile #1
+![Analitycs-persona](https://github.com/user-attachments/assets/1ef8c195-64fc-4676-b57b-29d33030763e)
 
 # [Max  5 points] Describe 4 empathy  maps for  your  problem.  You  must include  an  answer  for  the  Thinks,  Sees,  Feels  and  Does  sections  relating each  answer  to  the  problems  that  were  chose. 
 
