@@ -9,9 +9,12 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 ## **Revenue model:**
 1. **Freemium Model:** The app is free to download and use, with basic features available to all users. Premium features, such as advanced search filters, ad-free experience, or access to exclusive deals and discounts, are offered through a subscription model or in-app purchases.
 
-2. **Advertising:** Restaurants can pay to promote their dining spots within the app, increasing their visibility to students. Ads can be displayed based on user location, preferences, and past behaviors.
+2. **In-app Advertising:**
+ * Banner Ads: Displayed at the top or bottom of the screen, promoting nearby restaurants or special deals.
+ * Interstitial Ads: Full-screen ads appearing between content, showcasing special promotions or new restaurant openings.
+ * Native Ads: Ads integrated seamlessly into the app's feed, resembling user-generated content to enhance user engagement.
 
-3. **Commission on Transactions:** The app takes a commission fee from restaurants for reservations or orders made through the app. This incentivizes restaurants to partner with the app to increase their customer base.
+3. **Commission for Services:** The app takes a commission fee from restaurants for reservations or orders made through the app. This incentivizes restaurants to partner with the app to increase their customer base.
 
 ## **Value proposal:**
 The app provides a centralized, user-friendly platform that simplifies the process of finding suitable dining options for university students. By integrating features like detailed search filters, real-time maps, user reviews, and personalized recommendations based on location and schedule, the app enhances the dining experience by making it more convenient, efficient, and tailored to individual preferences. For restaurant owners, the app offers tools to effectively manage their presence, engage with customers, and promote their offerings, driving increased foot traffic and sales.
