@@ -8,4 +8,6 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 
 ## **Revenue model:**
 
-## **value proposa:**
+## **value proposal:**
+
+## [Max  5  points] Describe  your  problem  with 12PAS  structure
