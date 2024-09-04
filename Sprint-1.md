@@ -30,8 +30,9 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 # [Max  5 points] Describe 4 empathy  maps for  your  problem.  You  must include  an  answer  for  the  Thinks,  Sees,  Feels  and  Does  sections  relating each  answer  to  the  problems  that  were  chose. 
 
 ### Empathy map #1 (by Juan David Orduz & Henry Santiago Antolinez)
+![Empathy Map_2024-09-04_18-48-39](https://github.com/user-attachments/assets/91491d6c-48e3-4ab3-8589-f1e60617f23f)
 
-![Empathy Map_2024-08-22_21-25-10](https://github.com/user-attachments/assets/7301b2f8-04b1-4712-8824-ace5c4e54791)
+
 
 ### Empathy map #2 (by Sebastián Murcia Gómez)
 ![Empathy map 2](https://github.com/user-attachments/assets/3d2fa211-6370-48b5-bb35-519e532e910d)
