@@ -14,4 +14,4 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 
 # [Max 5 points] Provide  a Context  Canvas for  your  solution.  The  context canvas must include all the content specified on MS3-O1 template
 
-# [Max 5 points] Describe XZ personasfor your problem. (At least 3 prospectivepersonas and an Analyticspersonas in totalfor the group of 6)
+# [Max 5 points] Describe XZ personasfor your problem. (At least 3 prospective personas and an Analytics personas in total for the group of 6)
