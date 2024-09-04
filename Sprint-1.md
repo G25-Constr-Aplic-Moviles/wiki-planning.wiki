@@ -24,7 +24,17 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 # [Max 5 points] Provide  a Context  Canvas for  your  solution.  The  context canvas must include all the content specified on MS3-O1 template
 
 # [Max 5 points] Describe 3 prospective personas and and 3 Analytics personas for your problem.
+## Prospective personas:
+### Persona Profile #1 (by Juan David Orduz & Henry Santiago Antolinez)
+![Diagrama sin título drawio](https://github.com/user-attachments/assets/b3d96d3c-8c38-49fb-847e-8299b9d3e1cb)
 
+### Persona Profile #2
+![david_template drawio](https://github.com/user-attachments/assets/840e4c98-f19c-49d2-9820-c411241e9448)
+
+### Persona Profile #3
+![Diagrama sin título drawio (2)](https://github.com/user-attachments/assets/eaed3008-269d-4cb8-a8e9-81e2d6b78ead)
+
+## Analytics personas:
 ![Diagrama sin título drawio](https://github.com/user-attachments/assets/a73efe23-0359-4337-b8d1-ec1d6e466f6d)
 
 # [Max  5 points] Describe 4 empathy  maps for  your  problem.  You  must include  an  answer  for  the  Thinks,  Sees,  Feels  and  Does  sections  relating each  answer  to  the  problems  that  were  chose. 
