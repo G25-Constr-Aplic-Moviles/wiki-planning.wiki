@@ -10,6 +10,8 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 
 ## **Value proposal:**
 
-# [Max  5  points] Describe  your  problem  with 12PAS  structure
+# [Max 5 points] Describe  your  problem  with 12PAS  structure
 
-# [Max  5  points]Provide  a Context  Canvas for  your  solution.  The  context canvas must include all the content specified on MS3-O1 template
+# [Max 5 points] Provide  a Context  Canvas for  your  solution.  The  context canvas must include all the content specified on MS3-O1 template
+
+# [Max 5 points] Describe XZ personasfor your problem. (At least 3 prospectivepersonas and an Analyticspersonas in totalfor the group of 6)
