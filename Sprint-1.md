@@ -26,3 +26,5 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 # [Max 5 points] Describe XZ personas for your problem. (At least 3 prospective personas and an Analytics personas in total for the group of 6)
 
 ![Diagrama sin título drawio](https://github.com/user-attachments/assets/a73efe23-0359-4337-b8d1-ec1d6e466f6d)
+
+# [Max  5 points] Describe 4 empathy  maps for  your  problem.  You  must include  an  answer  for  the  Thinks,  Sees,  Feels  and  Does  sections  relating each  answer  to  the  problems  that  were  chose. 
