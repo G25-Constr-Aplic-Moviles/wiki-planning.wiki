@@ -7,6 +7,11 @@ University students often face challenges in finding suitable dining options aro
 The proposed mobile app addresses these challenges by providing a comprehensive platform that connects students with nearby dining options. The app offers features like detailed search filters, an interactive real-time map, user-generated reviews, dynamic price alerts, and social dining experiences. For restaurant owners, the app provides tools to manage their profiles, update menus, interact with customers, and promote special offers. By integrating smart features and context-aware capabilities, such as location-based suggestions and schedule-aware recommendations, the app enhances the dining experience by making it more personalized, efficient, and enjoyable.
 
 ## **Revenue model:**
+1. **Freemium Model:** The app is free to download and use, with basic features available to all users. Premium features, such as advanced search filters, ad-free experience, or access to exclusive deals and discounts, are offered through a subscription model or in-app purchases.
+
+2. **Advertising:** Restaurants can pay to promote their dining spots within the app, increasing their visibility to students. Ads can be displayed based on user location, preferences, and past behaviors.
+
+3. **Commission on Transactions:** The app takes a commission fee from restaurants for reservations or orders made through the app. This incentivizes restaurants to partner with the app to increase their customer base.
 
 ## **Value proposal:**
 
