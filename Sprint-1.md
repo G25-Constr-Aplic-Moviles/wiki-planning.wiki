@@ -32,8 +32,6 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 ### Empathy map #1 (by Juan David Orduz & Henry Santiago Antolinez)
 ![Empathy Map_2024-09-04_18-48-39](https://github.com/user-attachments/assets/91491d6c-48e3-4ab3-8589-f1e60617f23f)
 
-
-
 ### Empathy map #2 (by Sebastián Murcia Gómez)
 ![Empathy map 2](https://github.com/user-attachments/assets/3d2fa211-6370-48b5-bb35-519e532e910d)
 
@@ -45,3 +43,9 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 
 ### Empathy map # 5 (by Daniel Reales)
 ![Empathy map](https://github.com/user-attachments/assets/113552bb-f5fc-48fb-9128-07cdb41db317)
+
+# [Max  10  points] Provide a VD-Map for  your  solution.  The  VD-Map  must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available.
+
+# [Max  5  points] Provide 12 functional  scenariosfor  your  solution.  Thesescenariosare  described  using  the  book’s  framework.
+
+# [Max  5  points] Provide 12 quality  scenarios for  your  solution.  These scenarios are described with the book’s framework in mind.
