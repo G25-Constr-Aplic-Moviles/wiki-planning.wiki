@@ -14,6 +14,7 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 3. **Commission on Transactions:** The app takes a commission fee from restaurants for reservations or orders made through the app. This incentivizes restaurants to partner with the app to increase their customer base.
 
 ## **Value proposal:**
+The app provides a centralized, user-friendly platform that simplifies the process of finding suitable dining options for university students. By integrating features like detailed search filters, real-time maps, user reviews, and personalized recommendations based on location and schedule, the app enhances the dining experience by making it more convenient, efficient, and tailored to individual preferences. For restaurant owners, the app offers tools to effectively manage their presence, engage with customers, and promote their offerings, driving increased foot traffic and sales.
 
 # [Max 5 points] Describe  your  problem  with 12PAS  structure
 
