@@ -108,7 +108,7 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 ![Empathy Map_2024-09-04_18-48-39](https://github.com/user-attachments/assets/91491d6c-48e3-4ab3-8589-f1e60617f23f)
 
 ### Empathy map #2 (by Sebastián Murcia Gómez)
-![Empathy map 2](https://github.com/user-attachments/assets/3d2fa211-6370-48b5-bb35-519e532e910d)
+![Empathy map 2](https://github.com/user-attachments/assets/27152dc6-d758-4e68-85da-ce4b4b65d172)
 
 ### Empathy map #3 (by Juan David Martínez)
 ![Empathy map](https://github.com/user-attachments/assets/3002ba93-2cb1-41d4-8b21-591fa2cade23)
