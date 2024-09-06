@@ -114,7 +114,8 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 ![Empathy map](https://github.com/user-attachments/assets/3002ba93-2cb1-41d4-8b21-591fa2cade23)
 
 ### Empathy map #4 (by Santiago Rodriguez Cruz)
-![Empathy map](https://github.com/user-attachments/assets/81acf719-f03f-4f90-bc39-4374629ebb62)
+![Empathy Map](https://github.com/user-attachments/assets/c7c6e45b-66a8-40ee-b98b-d7a17c049197)
+
 
 # [Max 10 points] Provide a total of 14 business questions using the following restrictions
 ### Type 1: App's Telemetry
