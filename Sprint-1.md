@@ -159,6 +159,9 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 
 # [Max  10  points] Provide a VD-Map for  your  solution.  The  VD-Map  must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available.
 
+![VD-Map-G25 drawio](https://github.com/user-attachments/assets/1b41d339-1d22-47a0-a93a-7c3ba566bbf6)
+
+
 # [Max  5  points] Provide 12 functional  scenarios for  your  solution.  These scenariosare  described  using  the  book’s  framework.
 
 ### Functional scenario 1 (Henry Santiago Antolinez):
