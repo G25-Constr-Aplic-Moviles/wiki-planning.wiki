@@ -185,6 +185,12 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **System Response** | The app sends an invitation with a shared location to their selected friends. |
 | **Execution Context** | The user plans a group meal and wants a convenient coordination feature. |
 
+### Functional scenario 5 (Santiago Rodriguez Cruz):
+| **User Action** | The user taps on the plus sign button on the product detail page of a specific restaurant. |
+|-----------------|-----------------------------------------------------------------------------------|
+| **System Response** | The app redirects the user to a screen with a text box to write about their experience and a button to submit it. |
+| **Execution Context** | The user wants to share their experience with a specific product so that others can use it as a reference when visiting the restaurant. |
+
 
 # [Max  5  points] Provide 12 quality  scenarios for  your  solution.  These scenarios are described with the book’s framework in mind.
 
