@@ -88,6 +88,11 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 
 # [Max 5 points] Provide  a Context  Canvas for  your  solution.  The  context canvas must include all the content specified on MS3-O1 template
 
+For a better visualization, left click and open in a new tab or click on the following [link](https://app.diagrams.net/#G1kwl1yD_bcgFA6Lr8lvmsjypzlVOVf3jP#%7B%22pageId%22%3A%222fe18623-542f-d003-d1d0-6d74b0816c63%22%7D) to go to the diagram page.
+
+![contextCanvas drawio](https://github.com/user-attachments/assets/360b7f03-ab98-4127-bfec-709a53ca3290)
+
+
 # [Max 5 points] Describe 3 prospective personas and an Analytics persona for your problem.
 ## Prospective personas:
 ### Persona Profile #1 (by Juan David Orduz & Henry Santiago Antolinez)
