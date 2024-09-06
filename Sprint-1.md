@@ -121,6 +121,46 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 ![Empathy map](https://github.com/user-attachments/assets/113552bb-f5fc-48fb-9128-07cdb41db317)
 
 # [Max 10 points] Provide a total of 14 business questions using the following restrictions
+### Type 1: App's Telemetry
+
+| **Question** | **Justification** |
+|--------------|-------------------|
+| What is the average response time for loading the map view showing nearby restaurants? | This question evaluates the app's performance and stability by monitoring loading times, which helps optimize speed and enhance user experience. |
+| What is the average loading time for the "Nearby Restaurants" feature? | This question helps monitor the app's performance by analyzing how long it takes to load the "Nearby Restaurants" feature. This is essential for identifying potential performance issues and improving the user experience. |
+| How often does the app crash when accessing restaurant details? | This question tracks app stability, specifically when users access restaurant information, which helps identify and address performance issues, enhancing reliability. |
+
+### Type 2: Direct User Experience Improvement
+
+| **Question** | **Justification** |
+|--------------|-------------------|
+| What characteristics do the restaurants most frequently chosen by users have? | This question helps personalize restaurant recommendations by understanding user preferences, enhancing the overall dining experience. |
+| How often the user efficiently finds restaurants according to specific time constraints, types, and pricing? | This question measures how effectively users find restaurants that match their criteria, leading to better search optimization and user satisfaction. |
+| How often does a user visit the same restaurant within a week? | This question tracks user habits and suggests new dining options, improving the user’s discovery experience. |
+| Are there any users currently near a restaurant that offers discounts? | This question allows for real-time notifications about discounts, improving user interaction with the app and enhancing the dining experience. |
+
+### Type 3: Features Analysis
+
+| **Question** | **Justification** |
+|--------------|-------------------|
+| What percentage of users take advantage of in-app promotions or discounts? | This question provides data on the effectiveness of in-app promotions, helping decide whether to maintain, update, or remove these features. |
+| How frequently do users access the "Nearby Restaurants" feature? | This question evaluates the popularity of the feature, aiding in decisions about improvements or promotions. |
+| How many users interact with the app's built-in menu viewer for restaurants? | Provides insight into the usability of the menu viewer, aiding in decisions about improving or redesigning the feature if necessary. |
+
+### Type 4: Benefits from Data
+
+| **Question** | **Justification** |
+|--------------|-------------------|
+| What are the top ten highest rated restaurants? | This question identifies restaurants with high user engagement, offering potential partnership opportunities that generate profit or marketing benefits. |
+| Which restaurants receive the most user-generated reviews over a month? | Helps identify high-engagement restaurants for potential collaborations or targeted marketing, leveraging user data for business advantage. |
+
+### Type 5: Mixed Type Questions
+
+| **Question** | **Justification** |
+|--------------|-------------------|
+| How often do the restaurant owners read the reviews put by the users? | Combines feature analysis (Type 3) and data benefits (Type 4), as it helps improve restaurant-owner interaction while generating data for business advantage. |
+| How frequently do users search for restaurants with specific dietary preferences, and how do restaurants offering those options perform? | Combines Type 2 (improving user experience) and Type 4 (benefits from data), using internal and external sources to enhance user experience and identify potential business opportunities with specific restaurants. |
+
+
 
 # [Max  10  points] Provide a VD-Map for  your  solution.  The  VD-Map  must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available.
 
