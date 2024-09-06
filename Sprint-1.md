@@ -296,13 +296,13 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **Changes in Context** | The user denies the permission. |
 | **System Reaction** | The mobile app notifies the user with a pop-up that if he changes its mind, the permission can be enabled in settings. |
 
-### Quality  scenario 9 (Daniel Reales):
-| **Scenario Name** | Location permission denied |
-|-------------------|------------------------|
-| **Quality Attributes** | Confidentiality, interoperability |
-| **App Status and Context** | The mobile app is asking the user for permission to use their location. |
-| **Changes in Context** | The user denies the permission. |
-| **System Reaction** | The mobile app notifies the user with a pop-up that if he changes its mind, the permission can be enabled in settings. |
+### Quality scenario 9 (Daniel Reales):
+| Scenario Name            | Restaurant data not found due to server issue                       |
+|--------------------------|--------------------------------------------------|
+| **Quality Attributes**    | Fault tolerance                    |
+| **App Status and Context**| The app is trying to fetch restaurant data based on the user’s location. |
+| **Changes in Context**    | The app fails to retrieve restaurant data due to an API failure or server issue. |
+| **System Reaction**       | The app notifies the user that restaurant data is currently unavailable and suggests trying again later, while logging the error for developers to investigate. |
 
 ### Quality  scenario 10 (Daniel Reales):
 | **Scenario Name** | Location permission denied |
