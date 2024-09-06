@@ -120,6 +120,8 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 ### Empathy map # 5 (by Daniel Reales)
 ![Empathy map](https://github.com/user-attachments/assets/113552bb-f5fc-48fb-9128-07cdb41db317)
 
+# [Max 10 points] Provide a total of 14 business questions using the following restrictions
+
 # [Max  10  points] Provide a VD-Map for  your  solution.  The  VD-Map  must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available.
 
 # [Max  5  points] Provide 12 functional  scenariosfor  your  solution.  Thesescenariosare  described  using  the  book’s  framework.
