@@ -97,7 +97,6 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 ![david_template drawio](https://github.com/user-attachments/assets/840e4c98-f19c-49d2-9820-c411241e9448)
 
 ### Persona Profile #3
-![Diagrama sin título drawio (2)](https://github.com/user-attachments/assets/eaed3008-269d-4cb8-a8e9-81e2d6b78ead)
 
 ## Analytics personas:
 ### Analytics Persona Profile #1
