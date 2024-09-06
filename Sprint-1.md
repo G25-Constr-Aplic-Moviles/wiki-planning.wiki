@@ -248,3 +248,21 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **Changes in Context** | The user loses internet connection |
 | **System Reaction** | a notification is given to the user that the experience will be posted as soon as internet connection is restored .Behind the curtains the experience is saved locally and is queued for update as soon as internet connection is restored. |
 
+### Quality  scenario 7 (Juan David Martínez Moreno):
+| **Scenario Name** | Change between different network types |
+|-------------------|------------------------|
+| **Quality Attributes** | Eventual connectivity, resilience |
+| **App Status and Context** | The user is navigating through the list of restaurants and deciding which one choose in a 4G network. |
+| **Changes in Context** | The user changes from 4G network to a 3G network when selecting a restaurant. |
+| **System Reaction** | Besides the network change, it has to retrieve the restaurants. It does not matter if it takes a little longer than usual. |
+
+### Quality  scenario 8 (Juan David Martínez Moreno):
+| **Scenario Name** | Location permission denied |
+|-------------------|------------------------|
+| **Quality Attributes** | Confidentiality, interoperability |
+| **App Status and Context** | The mobile app is asking the user for permission to use their location. |
+| **Changes in Context** | The user denies the permission. |
+| **System Reaction** | The mobile app notifies the user with a pop-up that if he changes its mind, the permission can be enabled in settings. |
+
+
+
