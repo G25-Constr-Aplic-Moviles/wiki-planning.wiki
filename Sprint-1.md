@@ -296,5 +296,21 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **Changes in Context** | The user denies the permission. |
 | **System Reaction** | The mobile app notifies the user with a pop-up that if he changes its mind, the permission can be enabled in settings. |
 
+### Quality  scenario 9 (Daniel Reales):
+| **Scenario Name** | Location permission denied |
+|-------------------|------------------------|
+| **Quality Attributes** | Confidentiality, interoperability |
+| **App Status and Context** | The mobile app is asking the user for permission to use their location. |
+| **Changes in Context** | The user denies the permission. |
+| **System Reaction** | The mobile app notifies the user with a pop-up that if he changes its mind, the permission can be enabled in settings. |
+
+### Quality  scenario 10 (Daniel Reales):
+| **Scenario Name** | Location permission denied |
+|-------------------|------------------------|
+| **Quality Attributes** | Confidentiality, interoperability |
+| **App Status and Context** | The mobile app is asking the user for permission to use their location. |
+| **Changes in Context** | The user denies the permission. |
+| **System Reaction** | The mobile app notifies the user with a pop-up that if he changes its mind, the permission can be enabled in settings. |
+
 
 
