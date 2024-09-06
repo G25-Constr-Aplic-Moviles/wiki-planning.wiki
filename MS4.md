@@ -85,15 +85,15 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 ![contextcanvas drawio](https://github.com/user-attachments/assets/82aa96cc-97e2-4b13-affc-516aad901271)
 
 
-## [Max 3 points] You have to deliver 10 business questions. It must have at least the specified number of questions per type as follows:
+## [Max 3 points] You have to deliver 10 business questions:
 
 | **Type** | **Number of Questions** | **Questions** |
 |----------|-------------------------|---------------|
-| **Type 1** | 1 | - What is the average response time for loading the map view showing nearby restaurants |
+| **Type 1** | 2 | - What is the average response time for loading the map view showing nearby restaurants |
 | **Type 2** | 4 | - What characteristics do the restaurants most frequently chosen by users have?<br> - How often the user efficiently finds restaurants according to specific time constraints,types and pricing?<br> - How often does a user visit the same restaurant within a week?<br> - Are there any users currently near a restaurant that offers discounts?|
-| **Type 3** | 3 | - What percentage of users take advantage of in-app promotions or discounts? <br> - How frequently do users access the "Nearby Restaurants" feature? <br> - How many users interact with the app's built-in menu viewer for restaurants? |
-| **Type 4** | 1 | - What are the top ten highest rated restaurants? |
-| **Type 5** | 1 | How often do the restaurant owners read the reviews put by the users? (Type 3, Type 4) | 
+| **Type 3** | 4 | - What percentage of users take advantage of in-app promotions or discounts? <br> - How frequently do users access the "Nearby Restaurants" feature? <br> - How many users interact with the app's built-in menu viewer for restaurants? |
+| **Type 4** | 2 | - What are the top ten highest rated restaurants? |
+| **Type 5** | 2 | How often do the restaurant owners read the reviews put by the users? (Type 3, Type 4) | 
 
 
 ## [Max  1  points] You  must  provide a  VD  Map.  It  must  display  all the 10 business  questions  (previously  defined).  The data  sources  used must  be obtainable through the designed solution or must be publicly available.
