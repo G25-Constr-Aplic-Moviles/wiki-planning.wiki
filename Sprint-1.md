@@ -159,6 +159,6 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 
 # [Max  10  points] Provide a VD-Map for  your  solution.  The  VD-Map  must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available.
 
-# [Max  5  points] Provide 12 functional  scenariosfor  your  solution.  Thesescenariosare  described  using  the  book’s  framework.
+# [Max  5  points] Provide 12 functional  scenariosfor  your  solution.  These scenariosare  described  using  the  book’s  framework.
 
 # [Max  5  points] Provide 12 quality  scenarios for  your  solution.  These scenarios are described with the book’s framework in mind.
