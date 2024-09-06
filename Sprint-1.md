@@ -305,12 +305,11 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **System Reaction**       | The app notifies the user that restaurant data is currently unavailable and suggests trying again later, while logging the error for developers to investigate. |
 
 ### Quality  scenario 10 (Daniel Reales):
-| **Scenario Name** | Location permission denied |
-|-------------------|------------------------|
-| **Quality Attributes** | Confidentiality, interoperability |
-| **App Status and Context** | The mobile app is asking the user for permission to use their location. |
-| **Changes in Context** | The user denies the permission. |
-| **System Reaction** | The mobile app notifies the user with a pop-up that if he changes its mind, the permission can be enabled in settings. |
-
+| Scenario Name            | User disables push notifications                  |
+|--------------------------|--------------------------------------------------|
+| **Quality Attributes**    | Usability                   |
+| **App Status and Context**| The app regularly sends push notifications about restaurant deals and updates. |
+| **Changes in Context**    | The user disables push notifications.            |
+| **System Reaction**       | The app stops sending notifications and informs the user that notifications can be re-enabled in settings if they wish to receive updates in the future. |
 
 
