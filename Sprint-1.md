@@ -159,6 +159,64 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 
 # [Max  10  points] Provide a VD-Map for  your  solution.  The  VD-Map  must display all 14 business questions, and the data sources used on it must be obtainable through the designed solution or are publicly available.
 
-# [Max  5  points] Provide 12 functional  scenariosfor  your  solution.  These scenariosare  described  using  the  book’s  framework.
+# [Max  5  points] Provide 12 functional  scenarios for  your  solution.  These scenariosare  described  using  the  book’s  framework.
+
+### Functional scenario 1 (Henry Santiago Antolinez):
+| **User Action** | The user opens the app during lunch break to quickly find nearby vegan dining options. |
+|-----------------|---------------------------------------------------------------------------------------|
+| **System Response** | The app displays nearby restaurants offering vegan meals, sorted by distance and price. |
+| **Execution Context** | The user has a limited amount of time and needs to filter options based on dietary preference. |
+
+### Functional scenario 2 (Henry Santiago Antolinez):
+| **User Action** | The user schedules a notification for daily meal discounts between 12 PM and 2 PM. |
+|-----------------|------------------------------------------------------------------------------------|
+| **System Response** | The app sends a notification at 12 PM, showing all restaurants offering discounts nearby. |
+| **Execution Context** | The user is at the university during lunchtime and prefers discounted options. |
+
+### Functional scenario 3 (Juan David Orduz):
+| **User Action** | The user reviews their dining history to find a restaurant they visited last week. |
+|-----------------|-----------------------------------------------------------------------------------|
+| **System Response** | The app shows the list of past visited restaurants sorted by date. |
+| **Execution Context** | The user wants to repeat a previous dining experience but cannot recall the restaurant name. |
+
+### Functional scenario 4 (Juan David Orduz):
+| **User Action** | The user invites friends to join them for lunch using the "group dining" feature. |
+|-----------------|-----------------------------------------------------------------------------------|
+| **System Response** | The app sends an invitation with a shared location to their selected friends. |
+| **Execution Context** | The user plans a group meal and wants a convenient coordination feature. |
+
 
 # [Max  5  points] Provide 12 quality  scenarios for  your  solution.  These scenarios are described with the book’s framework in mind.
+
+### Quality  scenario 1 (Henry Santiago Antolinez):
+| **Scenario Name** | High traffic during lunch hours |
+|-------------------|--------------------------------|
+| **Quality Attributes** | Performance, scalability |
+| **App Status and Context** | The app is showing numerous dining options to multiple users during lunch hours. |
+| **Changes in Context** | Many users access the app simultaneously, querying the database for restaurants. |
+| **System Reaction** | The app dynamically scales server resources to handle increased requests without slowing down. |
+
+### Quality  scenario 2 (Henry Santiago Antolinez):
+| **Scenario Name** | Poor internet connection while searching for restaurants |
+|-------------------|----------------------------------------------------------|
+| **Quality Attributes** | Eventual connectivity, resilience |
+| **App Status and Context** | The user is browsing nearby dining options in a low signal area. |
+| **Changes in Context** | The user loses connection temporarily. |
+| **System Reaction** | The app stores the search request locally and retries the query when the connection improves. |
+
+### Quality  scenario 3 (Juan David Orduz):
+| **Scenario Name** | Battery drain during continuous use |
+|-------------------|-------------------------------------|
+| **Quality Attributes** | Performance, battery consumption |
+| **App Status and Context** | The user is browsing the map for over 15 minutes. |
+| **Changes in Context** | Battery drops to critical levels while the app is still running. |
+| **System Reaction** | The app reduces its background processes and switches to low-power mode by lowering the map resolution. |
+
+### Quality  scenario 4 (Juan David Orduz):
+| **Scenario Name** | Low screen brightness |
+|-------------------|------------------------|
+| **Quality Attributes** | Accessibility, usability |
+| **App Status and Context** | The user is browsing dining options under bright outdoor conditions with low screen brightness. |
+| **Changes in Context** | The user struggles to see the screen clearly due to ambient light. |
+| **System Reaction** | The app detects the low brightness setting and prompts the user to increase brightness or switch to dark mode. |
+
