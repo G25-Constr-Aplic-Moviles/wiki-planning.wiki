@@ -214,6 +214,19 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **System Response** | The app marks as visited the restaurant to that user. |
 | **Execution Context** | The user wants to save the restaurant in case he wants to repeat if he liked the restaurant or mark it if he does not want to go again.  |
 
+### Functional scenario 9 (Daniel Reales):
+| **User Action** | The user filters restaurants that only offer dishes within a certain price range. |
+|-----------------|-----------------------------------------------------------------------------------|
+| **System Response** | The app updates the list of displayed restaurants in the home screen to only show restaurants that fit the selected budget. |
+| **Execution Context** | The user wants to find restaurants that fit his budget.  |
+
+### Functional scenario 10 (Daniel Reales):
+| **User Action** | The user marks when he has visited a restaurant in the section restaurant. |
+|-----------------|-----------------------------------------------------------------------------------|
+| **System Response** | The app marks as visited the restaurant to that user. |
+| **Execution Context** | The user wants to save the restaurant in case he wants to repeat if he liked the restaurant or mark it if he does not want to go again.  |
+
+
 
 # [Max  5  points] Provide 12 quality  scenarios for  your  solution.  These scenarios are described with the book’s framework in mind.
 
