@@ -163,6 +163,8 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 
 ![VD-Map-G25 drawio](https://github.com/user-attachments/assets/1b41d339-1d22-47a0-a93a-7c3ba566bbf6)
 
+(Right-click the image and click on "Open image in new tab" for better resolution) 
+
 
 # [Max  5  points] Provide 12 functional  scenarios for  your  solution.  These scenariosare  described  using  the  book’s  framework.
 
