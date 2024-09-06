@@ -197,6 +197,19 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **System Response** | The app redirects the user to a screen  where the shortest route to the restaurant is shown relative to the current location of the user |
 | **Execution Context** |The user wants to get quickly to his chosen restaurant. |
 
+### Functional scenario 7 (Juan David Martínez Moreno):
+| **User Action** | The user taps on “Ver Todas” in restaurant’s reviews section. |
+|-----------------|-----------------------------------------------------------------------------------|
+| **System Response** | The app redirects the user to a new page with all the restaurant’s reviews. |
+| **Execution Context** | The user wants to see all the reviews of the restaurant has planned to go to. |
+
+
+### Functional scenario 8 (Juan David Martínez Moreno):
+| **User Action** | The user marks when he has visited a restaurant in the section restaurant. |
+|-----------------|-----------------------------------------------------------------------------------|
+| **System Response** | The app marks as visited the restaurant to that user. |
+| **Execution Context** | The user wants to save the restaurant in case he wants to repeat if he liked the restaurant or mark it if he does not want to go again.  |
+
 
 # [Max  5  points] Provide 12 quality  scenarios for  your  solution.  These scenarios are described with the book’s framework in mind.
 
