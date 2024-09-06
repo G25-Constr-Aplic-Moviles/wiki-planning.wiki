@@ -19,7 +19,72 @@ The proposed mobile app addresses these challenges by providing a comprehensive 
 ## **Value proposal:**
 The app provides a centralized, user-friendly platform that simplifies the process of finding suitable dining options for university students. By integrating features like detailed search filters, real-time maps, user reviews, and personalized recommendations based on location and schedule, the app enhances the dining experience by making it more convenient, efficient, and tailored to individual preferences. For restaurant owners, the app offers tools to effectively manage their presence, engage with customers, and promote their offerings, driving increased foot traffic and sales.
 
-# [Max 5 points] Describe  your  problem  with 12PAS  structure
+# [Max 5 points] Describe your problem  with 12 PAS  structure
+
+### PAS 1: Juan David Martínez Moreno
+
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| He is bored going to the same old places | When he sees a place that seems nice and is relatively new, he goes in to discover the place | A system of recommendation that shows new places and takes into account places that have already been visited |
+
+### PAS 2: Juan David Martínez Moreno
+
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| He does not want to pay a lot of money to get food | He goes to the same places where he knows cheaper menu prices | An app that contains all menu prices and can be sorted from the cheapest to the most expensive |
+
+### PAS 3 :Santiago Rodriguez Cruz
+
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Jeremy wants to explore new food options around the university but doesn’t know where to find reliable information on what's available. This makes him feel frustrated and stuck in a routine of eating at the same places. | Currently, Jeremy relies on word-of-mouth from friends and occasionally uses social media or restaurant review apps, but these methods are time-consuming and often yield inconsistent results. | A dedicated app that centralizes all nearby food options, offering detailed reviews, menus, and deals, making it easy for Jeremy to discover new places without the hassle. |
+
+### PAS 4 :Santiago Rodriguez Cruz
+
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Jeremy wants to support small, lesser-known food establishments around the university but struggles to find them due to the dominance of popular spots in current platforms. This limits his ability to try diverse culinary experiences. | Jeremy relies on crowded spots as indicators of popularity or occasionally stumbles upon new places by chance, but these methods don’t guarantee he’ll find the unique, small establishments he’s looking for. | A specialized app that highlights small and unique food spots with potential, promoting diversity in Jeremy’s food choices and supporting local businesses, offering a better and more fulfilling dining experience than his current routine. |
+
+### PAS 5 (Henry Santiago Antolinez)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Sofia is frustrated by the lack of healthy dining options that fit her dietary preferences near campus. | She usually sticks to the few options she knows, which limits her variety and sometimes leads to unhealthy choices when she's pressed for time. | An app that curates healthy dining options around campus, with menu details and health ratings, allowing Sofia to quickly find meals that match her dietary goals without sacrificing time or variety. |
+
+### PAS 6 (Henry Santiago Antolinez)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Carlos finds it challenging to discover dining options that offer group discounts when he's out with friends. | He usually searches online or asks around, but this is time-consuming and often leads to missing out on good deals. | A mobile app that aggregates dining spots offering group discounts and special deals, helping Carlos and his friends easily find and choose the best places to dine together, maximizing savings and convenience. |
+
+
+### PAS 7 (Juan David Orduz)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Ana often finds it difficult to plan her meals in advance due to unpredictable changes in her schedule, leading to last-minute, less healthy choices. | Ana sometimes checks multiple sources for dining options, including social media and restaurant websites, to find suitable places on the fly, which can be time-consuming and inefficien |  A mobile app that integrates with Ana's schedule and provides real-time recommendations for dining options based on her current location, meal preferences, and available time slots. The app can offer pre-scheduled meal plans, quick meal suggestions, and even highlight places that accommodate last-minute dining needs, helping Ana make informed decisions and stick to healthier eating habits. |
+
+### PAS 8 (Juan David Orduz)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Laura often struggles to find dining options that offer vegetarian or vegan meals near the university, leading her to compromise on her dietary preferences or settle for less satisfying meals| Currently, Laura either goes to the few places she knows that have vegetarian or vegan options or spends time searching online for restaurants that might offer these choices. This process is often frustrating and time-consuming, and she sometimes ends up eating at places that don’t fully meet her needs | A mobile app that specializes in highlighting dining spots near the university . The app would include detailed menu options, user reviews, and the ability to filter by dietary preferences, making it easier for Laura to discover and enjoy meals that align with her lifestyle. |
+
+### PAS 9 (Sebastián Murcia Gómez)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Javier wants to find restaurants that offer international food options near the university, but doesn't know where to start.| Javier visits the same old restaurants or searches on social media, which takes a lot of time. | An app that recommends restaurants with international food options, with reviews and ratings from other users, helping Javier discover new culinary experiences. |
+
+### PAS 10 (Sebastián Murcia Gómez)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Juan needs to find places that offer inexpensive menus for students, but he doesn't know where to look.| Juan relies on recommendations from friends or internet searches, but this doesn't always provide him with affordable options. | An app that highlights restaurants with affordable menus for students, with up-to-date prices and reviews from other students. |
+
+### PAS 11 (Daniel Reales)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Juan Jose needs to let know students (potential customers of his restaurant) of flash offers and new products introduced in his restaurant Vivo| Juan Jose relies on social media marketing via IG posts or physical delivery of marketing flyers | An app that can target Juan Jose's desired population and offer push notifications when a relevant event in the restaurant happens (new food or restaurant offer). |
+
+### PAS 12 (Daniel Reales)
+| **Problem** | **Alternative** | **Solution** |
+|-------------|-----------------|--------------|
+| Juan Jose needs to keep track of the perceived quality of his food offerings in Vivo.| Juan Jose relies on hearsay but can't trace or quantify the perceived quality of his food offerings. | An app that allows Juan Jose's customers to express their thoughts for him to be able to act upon it. |
 
 # [Max 5 points] Provide  a Context  Canvas for  your  solution.  The  context canvas must include all the content specified on MS3-O1 template
 
