@@ -240,3 +240,11 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **Changes in Context** | The user deviates from the route  for no particular reason |
 | **System Reaction** | The fastest route to the restaurant is recalculated  and  updated relative to the user location. |
 
+### Quality  scenario 6 (Santiago Rodriguez Cruz):
+| **Scenario Name** | Loss of internet connection while posting an experience |
+|-------------------|------------------------|
+| **Quality Attributes** | Reliability,Availability |
+| **App Status and Context** | The user is about to post/is posting  an experience for  a certain restaurant or product. |
+| **Changes in Context** | The user loses internet connection |
+| **System Reaction** | a notification is given to the user that the experience will be posted as soon as internet connection is restored .Behind the curtains the experience is saved locally and is queued for update as soon as internet connection is restored. |
+
