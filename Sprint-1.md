@@ -152,7 +152,7 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 
 | **Question** | **Justification** |
 |--------------|-------------------|
-| How often do the restaurant owners read the reviews put by the users? | Combines feature analysis (Type 3) and data benefits (Type 4), as it helps improve restaurant-owner interaction while generating data for business advantage. |
+| How often do the students read the reviews put by the users? | Combines feature analysis (Type 3) and data benefits (Type 4), as it helps improve restaurant-owner interaction while generating data for business advantage. |
 | How frequently do users search for restaurants with specific dietary preferences, and how do restaurants offering those options perform? | Combines Type 2 (improving user experience) and Type 4 (benefits from data), using internal and external sources to enhance user experience and identify potential business opportunities with specific restaurants. |
 
 
