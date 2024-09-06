@@ -191,6 +191,12 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **System Response** | The app redirects the user to a screen with a text box to write about their experience and a button to submit it. |
 | **Execution Context** | The user wants to share their experience with a specific product so that others can use it as a reference when visiting the restaurant. |
 
+### Functional scenario 6 (Santiago Rodriguez Cruz):
+| **User Action** | The user taps on the map section of  a specific restaurant. |
+|-----------------|-----------------------------------------------------------------------------------|
+| **System Response** | The app redirects the user to a screen  where the shortest route to the restaurant is shown relative to the current location of the user |
+| **Execution Context** |The user wants to get quickly to his chosen restaurant. |
+
 
 # [Max  5  points] Provide 12 quality  scenarios for  your  solution.  These scenarios are described with the book’s framework in mind.
 
