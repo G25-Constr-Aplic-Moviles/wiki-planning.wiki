@@ -96,7 +96,8 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 ### Persona Profile #2
 ![david_template drawio](https://github.com/user-attachments/assets/840e4c98-f19c-49d2-9820-c411241e9448)
 
-### Persona Profile #3
+### Persona Profile #3 (by Daniel Reales)
+![persona_3](https://github.com/user-attachments/assets/412ad0ee-7ff6-46fc-973b-931d12277897)
 
 ## Analytics persona:
 ![Analitycs-persona](https://github.com/user-attachments/assets/1ef8c195-64fc-4676-b57b-29d33030763e)
