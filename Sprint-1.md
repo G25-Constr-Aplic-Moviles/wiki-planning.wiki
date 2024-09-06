@@ -232,3 +232,11 @@ The app provides a centralized, user-friendly platform that simplifies the proce
 | **Changes in Context** | The user struggles to see the screen clearly due to ambient light. |
 | **System Reaction** | The app detects the low brightness setting and prompts the user to increase brightness or switch to dark mode. |
 
+### Quality  scenario 5 (Santiago Rodriguez Cruz):
+| **Scenario Name** | Change of shortest route to the restaurant |
+|-------------------|------------------------|
+| **Quality Attributes** | Reliability,Availability |
+| **App Status and Context** | The user is currently following the route given by the map to the restaurant |
+| **Changes in Context** | The user deviates from the route  for no particular reason |
+| **System Reaction** | The fastest route to the restaurant is recalculated  and  updated relative to the user location. |
+
