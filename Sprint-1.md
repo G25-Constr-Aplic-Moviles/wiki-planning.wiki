@@ -338,7 +338,7 @@ For a better visualization, left click and open in a new tab or click on the fol
 | **Changes in Context** | A new app update is released while the user is browsing. |
 | **System Reaction** | The app notifies the user of the available update and allows them to choose between updating immediately or postponing the update until they finish their current session. |
 
-### Quality scenario 12 (Lucía Fernández):
+### Quality scenario 12 (Sebastián Murcia):
 | **Scenario Name** | Multi-language support for notifications |
 |-------------------|-----------------------------------------|
 | **Quality Attributes** | Usability, localization |
