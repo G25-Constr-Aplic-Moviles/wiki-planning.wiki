@@ -234,6 +234,19 @@ For a better visualization, left click and open in a new tab or click on the fol
 | **System Response** | The app updates the list of displayed restaurants in the home screen to only show restaurants that fit the selected walking distance measurement. |
 | **Execution Context** | The user wants to save time by only reviewing restaurants that are most nearby.  |
 
+### Functional scenario 11 (Sebastián Murcia):
+| **User Action** | The user sets a reminder for a reservation at a specific restaurant. |
+|-----------------|---------------------------------------------------------------------|
+| **System Response** | The app sends a notification 30 minutes before the reservation time, reminding the user of their upcoming reservation. |
+| **Execution Context** | The user wants to ensure they don't forget their reservation and arrive on time. |
+
+### Functional scenario 12 (Sebastián Murcia):
+| **User Action** | The user searches for restaurants that offer outdoor seating. |
+|-----------------|----------------------------------------------------------------|
+| **System Response** | The app filters and displays a list of restaurants with outdoor seating options, sorted by distance and user ratings. |
+| **Execution Context** | The user prefers dining outdoors and wants to find suitable options nearby. |
+
+
 
 # [Max  5  points] Provide 12 quality  scenarios for  your  solution.  These scenarios are described with the book’s framework in mind.
 
@@ -317,4 +330,19 @@ For a better visualization, left click and open in a new tab or click on the fol
 | **Changes in Context**    | The user disables push notifications.            |
 | **System Reaction**       | The app stops sending notifications and informs the user that notifications can be re-enabled in settings if they wish to receive updates in the future. |
 
+### Quality scenario 11 (Sebastián Murcia):
+| **Scenario Name** | App update during usage |
+|-------------------|-------------------------|
+| **Quality Attributes** | Reliability, availability |
+| **App Status and Context** | The user is actively using the app to browse restaurant options. |
+| **Changes in Context** | A new app update is released while the user is browsing. |
+| **System Reaction** | The app notifies the user of the available update and allows them to choose between updating immediately or postponing the update until they finish their current session. |
+
+### Quality scenario 12 (Lucía Fernández):
+| **Scenario Name** | Multi-language support for notifications |
+|-------------------|-----------------------------------------|
+| **Quality Attributes** | Usability, localization |
+| **App Status and Context** | The user receives notifications from the app in the default language. |
+| **Changes in Context** | The user changes the app language setting to their preferred language. |
+| **System Reaction** | The app updates all notifications to be sent in the user's preferred language, ensuring clear communication. |
 
