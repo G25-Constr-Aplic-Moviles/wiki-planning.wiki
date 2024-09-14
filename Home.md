@@ -8,3 +8,5 @@ This wiki should be used to reference evidence of the team's weekly work. this p
 ## [MS4](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/MS4)
 
 ## [Sprint 1](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Sprint-1)
+
+## [MS6](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/MS6)
