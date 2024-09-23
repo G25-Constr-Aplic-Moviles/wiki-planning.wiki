@@ -40,6 +40,13 @@ The use of icons (like the location pin and the profile icon) is consistent with
 |------|----------|--------|
 | ![logo](https://github.com/user-attachments/assets/f99173d6-2e27-42a5-b35b-17be422b8f8e) | ![location](https://github.com/user-attachments/assets/1e869113-edef-42e3-82f4-5a68571cdcbc) | ![filter](https://github.com/user-attachments/assets/6124a62c-6a2f-49c5-9209-eda0d0df0fba) |
 
+### Navigational Patterns:
+* Top **Navigation Bar**:
+The back button on the restaurant details page allows users to easily return to the previous screen, following a familiar mobile navigation pattern.
+The nearby restaurants button at the top allows users to explore their options based on location, a key function for restaurant apps.
+* **Scrolling Patterns:**
+On the listing page, users can scroll through a vertical list of restaurants, which is a natural and expected pattern for users exploring options. The detail page likely supports vertical scrolling as well, allowing users to see more details about the restaurant, its menu, and location without leaving the screen.
+
 
 ### Figma views (12)
 
