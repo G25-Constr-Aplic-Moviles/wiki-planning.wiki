@@ -11,4 +11,6 @@
 
 ## [Max 5 points] At this point you have identified basic value proposition of your solution. Now, you have to complement it taking into account the following questions, How do the smart features help me to generate value?, How do the CAS features help me to generate value?
 
-## [Max 20 points] At this point you have definedall the important aspects of UI/UX (e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) icons; (iv) images and illustrations(v) UI prototype; (vi) navigational patterns.). Now you mustapply theseaspects and concepts toyour prototype.You mustdesignand show us theseaspects in 2*6 views (mockups). 12 is the number of members of your
+## [Max 20 points] At this point you have definedall the important aspects of UI/UX (e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) icons; (iv) images and illustrations(v) UI prototype; (vi) navigational patterns.). Now you must apply these aspects and concepts to your prototype. You mustdesign and show us these aspects in 2*6 views (mockups). 12 is the number of members of your
+
+[Vistas en figma](https://www.figma.com/design/klxcHfKc0zC6irnSndPIWG/MS2-Prototype?node-id=0-1&t=yNUUbPb0uyI7shC6-1)
