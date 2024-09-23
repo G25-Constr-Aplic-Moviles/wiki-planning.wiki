@@ -56,6 +56,6 @@ These are the main views of GastroAndes app, here we list at least the 12 views 
 
 ### Kotlin views
 
-In order to advance in Sprint 2 we defined some views (can see it in the issues and milestones of the kotlin project)
+In order to advance in Sprint 2 we defined some views (can see it in the issues of the kotlin project)
 
 [Kotlin repository](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app)
