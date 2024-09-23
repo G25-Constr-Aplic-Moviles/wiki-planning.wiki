@@ -23,4 +23,32 @@ The **Nearby Restaurants** feature utilizes GPS data to provide real-time, locat
 
 ## [Max 20 points] At this point you have defined all the important aspects of UI/UX (e.g., (i) colour palette and its rationale; (ii) Fonts; (iii) icons; (iv) images and illustrations(v) UI prototype; (vi) navigational patterns.). Now you must apply these aspects and concepts to your prototype. You mustdesign and show us these aspects in 2*6 views (mockups). 12 is the number of members of your
 
-[Vistas en figma](https://www.figma.com/design/klxcHfKc0zC6irnSndPIWG/MS2-Prototype?node-id=0-1&t=yNUUbPb0uyI7shC6-1)
+### 1. Color Palette:
+* Primary Color (Red): The bright red used across the login page and throughout the app establishes a bold and energetic feel. Red typically conveys passion and excitement, which can be great for a food-related app where excitement around dining and discovering new restaurants is key.
+
+* Contrasting Colors (White & Black): The background behind the form fields is white, providing a clean, minimalist look that ensures legibility. Black is used for text to create strong contrast, enhancing readability against the white background.
+
+* Accent Colors (Yellow & Gray): These could be further integrated for calls-to-action (like buttons) or for visual emphasis.
+
+![Captura](https://github.com/user-attachments/assets/6334d50b-95a3-426b-a474-970b814b330d)
+
+### 2. Icons and Images:
+* **Icons**:
+The use of icons (like the location pin and the profile icon) is consistent with modern mobile design patterns. These icons are simple, intuitive, and self-explanatory, which enhances usability.
+
+| Logo | Location | Filter |
+|------|----------|--------|
+| ![logo](https://github.com/user-attachments/assets/f99173d6-2e27-42a5-b35b-17be422b8f8e) | ![location](https://github.com/user-attachments/assets/1e869113-edef-42e3-82f4-5a68571cdcbc) | ![filter](https://github.com/user-attachments/assets/6124a62c-6a2f-49c5-9209-eda0d0df0fba) |
+
+
+### Figma views (12)
+
+These are the main views of GastroAndes app, here we list at least the 12 views with navigability
+
+[Figma views](https://www.figma.com/design/klxcHfKc0zC6irnSndPIWG/MS2-Prototype?node-id=0-1&t=yNUUbPb0uyI7shC6-1)
+
+### Kotlin views
+
+In order to advance in Sprint 2 we defined some views (can see it in the issues and milestones of the kotlin project)
+
+[Kotlin repository](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app)
