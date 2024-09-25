@@ -23,3 +23,11 @@
 | **What**  | Tracks events or user actions asynchronously in the Analytics Microservice. |
 | **why**  | Enables decoupled event handling, allowing the Analytics Microservice to respond to events like user visits or restaurant interactions. |
 | **direct implementation**  | - When a user register that he visit a restaurant, an event is triggered and observed by the Analytics Microservice to update recommendations.
+
+## 4. Singleton Pattern
+
+| **Pattern** |singleton pattern |
+|-------------|-----------------|
+| **What**  | Ensures that only one instance of a particular class (e.g., Auth0 handler) is created across the application |
+| **why**  | Prevents redundant object creation and ensures that global services have a single, consistent instance throughout the app |
+| **direct implementation**  |- Only one instance of the Auth0Handler will be created to manage user authentication |
