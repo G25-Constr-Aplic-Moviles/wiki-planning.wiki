@@ -8,3 +8,10 @@
 | **why**  | Provides flexibility for development and deployment, allowing independent scaling and isolated failure handling. |
 | **direct implementation**  | User Microservice handles user authentication and profile management, also the restaurant Microservice manages restaurant data |
 
+## 2. Repository pattern
+
+| **Pattern** |Microservices Architecture |
+|-------------|-----------------|
+| **What**  | Abstracts data access logic, providing a layer between the business logic and the database. |
+| **why**  | Keeps the business logic clean and independent of how data is retrieved, improving maintainability and testability. |
+| **direct implementation**  | - The UserRepository abstracts how user data is stored and retrieved, also the RestaurantRepository handles restaurant data.|
