@@ -31,3 +31,12 @@
 | **What**  | Ensures that only one instance of a particular class (e.g., Auth0 handler) is created across the application |
 | **why**  | Prevents redundant object creation and ensures that global services have a single, consistent instance throughout the app |
 | **direct implementation**  |- Only one instance of the Auth0Handler will be created to manage user authentication |
+
+## 5. Facade Pattern
+
+| **Pattern** | Facade pattern |
+|-------------|-----------------|
+| **What**  | Provides a simplified interface to interact with complex subsystems like backend microservices |
+| **why**  | Simplifies the interaction between mobile apps and the backend, allowing the apps to interact with multiple services through one entry point (API Gateway). |
+| **direct implementation**  |- The mobile apps send requests to the API Gateway, which forwards the request to the appropriate microservice (e.g., User, Restaurant, Analytics) |
+
