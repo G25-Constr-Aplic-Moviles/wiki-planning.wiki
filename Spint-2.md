@@ -1,5 +1,9 @@
 # [Max 15 points] Architectural design
 
+In our system (GastroAndes), we require a combination of architectural and design patterns, including Microservices Architecture, Repository, Observer, Singleton, Facade, and MVVM, to create a scalable, maintainable, and flexible infrastructure. These patterns help ensure clear separation of concerns, enhance modularity, and streamline communication between components. By organizing the system this way, we improve the times of development, testing, and scalability, while also enabling efficient event handling, data management, and user interaction through well-structured services and interfaces.
+
+To understand the architectural design, first, we will explain each of the patterns that we will use and a direct implementation in GastroAndes
+
 ## 1. Microservices Architecture
 
 | **Pattern** |Microservices Architecture |
