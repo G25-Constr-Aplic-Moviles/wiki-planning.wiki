@@ -40,3 +40,10 @@
 | **why**  | Simplifies the interaction between mobile apps and the backend, allowing the apps to interact with multiple services through one entry point (API Gateway). |
 | **direct implementation**  |- The mobile apps send requests to the API Gateway, which forwards the request to the appropriate microservice (e.g., User, Restaurant, Analytics) |
 
+## 6. MVVM (Model-view-viewmodel)
+
+| **Pattern** | Facade pattern |
+|-------------|-----------------|
+| **What**  | Separates the UI (View) from the business logic (ViewModel) and data (Model), improving the separation of concerns |
+| **why**  | Makes the app easier to maintain and test by decoupling UI logic from the business logic and data sources |
+| **direct implementation**  | - The ViewModel retrieves restaurant data from the RestaurantRepository and displays it in the View |
