@@ -2,11 +2,11 @@
 
 For the data pipeline, because of faster development purposes and as we are developing our first version of our app we decided to use a batch data pipeline. This will allow us to control the quality and integrity of the data we will use analysis.
 
-*Data Source:* We will use Firebase as our main data base system to storage the raw data (and formated data).
-*Ingestion and integration:* Following the previous layer we will use Firebase Rest API.  
-*Storage Layer:* Once raw data is processed, we will storage again in Firebase (NoSQL) as this provides us non-reltional document form storage.
-*Processing/Computation:* Python scripts (Pandas) will be our main tool for processing and computing data.
-*Presentation layer:* Tableau will show all the graphics needed.
+- **Data Source:** We will use Firebase as our main data base system to storage the raw data (and formated data).
+- **Ingestion and integration:** Following the previous layer we will use Firebase Rest API.  
+- **Storage Layer:** Once raw data is processed, we will storage again in Firebase (NoSQL) as this provides us non-reltional document form storage.
+- **Processing/Computation:** Python scripts (Pandas) will be our main tool for processing and computing data.
+- **Presentation layer:** Tableau will show all the graphics needed.
 
 ![datapipeline drawio](https://github.com/user-attachments/assets/33b0080f-8dd6-4b20-8feb-046b8985f699)
 
