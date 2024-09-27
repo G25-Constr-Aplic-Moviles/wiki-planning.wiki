@@ -63,3 +63,12 @@ To understand the architectural design, first, we will explain each of the patte
 | **What**  | Separates the UI (View) from the business logic (ViewModel) and data (Model), improving the separation of concerns |
 | **why**  | Makes the app easier to maintain and test by decoupling UI logic from the business logic and data sources |
 | **direct implementation**  | - The ViewModel retrieves restaurant data from the RestaurantRepository and displays it in the View |
+| Representation | ![Visión de arquitectura - Página 15](https://github.com/user-attachments/assets/fdd50fd5-e949-4065-8b39-23f560d1cf4b) |
+
+The diagram illustrates the architecture of the MVVM (Model-View-ViewModel) pattern to display the details of a restaurant. The View (RestaurantDetailView) represents the user interface, responsible for showing relevant information and receiving user interactions, such as button clicks. This View communicates with the ViewModel (RestaurantDetailViewModel) through a process called Data Binding, which allows the interface to automatically update when the data changes in the ViewModel.
+
+The ViewModel acts as an intermediary between the View and the Model, managing the presentation logic and serving as a data bridge. In this case, the ViewModel exposes two properties: restaurant and menuItems, which contain the details of the restaurant and its menu, respectively. These data are obtained from the Model, where the entities RestaurantModel and MenuItemModel are stored, managing the data logic. The ViewModel retrieves these data through methods like fetchRestaurantDetails() and fetchMenuItems().
+
+Finally, the data handled by the Model is accessed by the ViewModel, allowing the View to efficiently and reactively display the information without having a direct relationship with the data. In this way, the diagram clearly shows the separation of responsibilities in each component of the MVVM architecture, ensuring a clear and decoupled data flow.
+
+this is an specific example for one of the views. it is expected to do the same with all the views for the sprint
