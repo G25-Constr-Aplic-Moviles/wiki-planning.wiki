@@ -54,6 +54,10 @@ These are the main views of GastroAndes app, here we list at least the 12 views 
 
 [Figma views](https://www.figma.com/design/klxcHfKc0zC6irnSndPIWG/MS2-Prototype?node-id=0-1&t=yNUUbPb0uyI7shC6-1)
 
+https://www.figma.com/design/klxcHfKc0zC6irnSndPIWG/MS2-Prototype?node-id=0-1&node-type=canvas&t=HB1GEosNeyyfpIB5-0
+
+new link: https://www.figma.com/design/klxcHfKc0zC6irnSndPIWG/MS2-Prototype?node-id=0-1&node-type=canvas&t=HB1GEosNeyyfpIB5-0
+
 ### Kotlin views
 
 In order to advance in Sprint 2 we defined some views (can see it in the issues of the kotlin project)
