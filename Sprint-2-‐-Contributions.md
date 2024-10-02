@@ -8,3 +8,10 @@
 - **Wiki**: Architectural  design  (AD) / Explanation of each of the patterns to be used in the applications (microservices, repository, Observer, Singleton, Facade, MVVM)
 - **Restaurant MicroService** : Creation and correct function of the restaurant microservice
 - **Deployment** Deployment on cloud for the restaurant microservice
+
+## Juan David Martínez Moreno - Contributions
+
+-**View #4 (Restaurant)** on Flutter app.
+-**View #5 (Dish 1 and dish 2)** on Flutter app.
+-**View #6 (Full menu)** on Flutter app.
+-**Wiki** Analytics pipeline (AP)
