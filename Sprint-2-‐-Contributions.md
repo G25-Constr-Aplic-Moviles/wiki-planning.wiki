@@ -11,7 +11,7 @@
 
 ## Juan David Martínez Moreno - Contributions
 
--**View #4 (Restaurant)** on Flutter app.
--**View #5 (Dish 1 and dish 2)** on Flutter app.
--**View #6 (Full menu)** on Flutter app.
--**Wiki** Analytics pipeline (AP)
+- **View #4 (Restaurant)** on Flutter app.
+- **View #5 (Dish 1 and dish 2)** on Flutter app.
+- **View #6 (Full menu)** on Flutter app.
+- **Wiki** Analytics pipeline (AP)
