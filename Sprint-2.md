@@ -41,6 +41,33 @@ To understand the architectural design, first, we will explain each of the patte
 | **Direct Implementation** | - When the restaurant list is updated, the `RestaurantListViewModel` notifies the UI through `LiveData`, allowing the view to refresh automatically with the new data. |
 | Representation |![Visión de arquitectura - moviles secuencia (1)](https://github.com/user-attachments/assets/33655d0c-c0b4-4f38-a445-c780a345cd53) |
 
+### Step-by-Step Explanation of the Sequence Diagram
+
+* User Interaction:  
+    The User initiates the process by performing an action, such as tapping a button to fetch restaurant data.  
+    This action is represented by the message `Fetch Data`, indicating that the user wants to see the restaurant list.
+
+* View Receives Action:  
+    The View component receives the user action and is responsible for displaying the UI.  
+    It calls the `fetchRestaurantList()` method on the ViewModel to request the restaurant data.
+
+* ViewModel Processes Request:  
+    The ViewModel receives the `fetchRestaurantList()` call. This is where the business logic resides, and it orchestrates the data fetching.  
+    The ViewModel then calls the `GetRestaurantes()` method on the Data layer (e.g., a repository or API service) to retrieve the restaurant list.
+
+* Data Layer Fetches Data:  
+    The Data layer processes the request and retrieves the necessary data (the list of restaurants).  
+    Once the data is fetched successfully, it returns the list back to the ViewModel.
+
+* ViewModel Updates LiveData:  
+    The ViewModel updates the LiveData (the observable data holder) with the fetched restaurant list.  
+    This step is usually implicit in the sequence but is crucial for notifying observers (like the UI).
+
+* View Updates UI:  
+    The View observes the ViewModel for changes in the LiveData. When the restaurant list is updated, it triggers the `Update UI` action.  
+    This means the UI will refresh to display the newly fetched list of restaurants to the user.
+
+
 ## 4. Singleton Pattern
 
 | **Pattern** |singleton pattern |
