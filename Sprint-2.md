@@ -23,7 +23,13 @@ To understand the architectural design, first, we will explain each of the patte
 | **What**  | Each service (User, Restaurant, Analytics) operates independently, focusing on a specific functionality |
 | **why**  | Provides flexibility for development and deployment, allowing independent scaling and isolated failure handling. |
 | **direct implementation**  | User Microservice handles user authentication and profile management, also the restaurant Microservice manages restaurant data |
-| Representation |  ![Visión de arquitectura - Página 14](https://github.com/user-attachments/assets/d18e3c53-29b6-4415-8f33-16d6740a1235) |
+| Representation |![Visión de arquitectura - Página 14](https://github.com/user-attachments/assets/d18e3c53-29b6-4415-8f33-16d6740a1235) |
+
+The mobile app, built with Kotlin & Flutter, interacts with services like restaurant management, user history, and analytics via HTTP/HTTPS requests. Authentication is managed through Auth0. Each service connects to its respective Firebase database, ensuring separation of concerns and scalability.
+
+Key services include the Restaurant-service (manages restaurant data), User-service (handles user profiles and information), History-service (tracks user interactions), and Analytics-service (provides data analysis). The services are hosted on different platforms like Heroku, Firebase, and Docker.
+
+The system includes an Analytics front end for visualizing data insights, separate from the mobile app. Overall, the architecture ensures modularity, scalability, and secure interactions between the mobile app, backend services, and databases
 
 ## 2. Repository pattern
 
