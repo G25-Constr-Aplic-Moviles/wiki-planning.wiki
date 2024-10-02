@@ -53,7 +53,7 @@ To understand the architectural design, first, we will explain each of the patte
 
 * ViewModel Processes Request:  
     The ViewModel receives the `fetchRestaurantList()` call. This is where the business logic resides, and it orchestrates the data fetching.  
-    The ViewModel then calls the `GetRestaurantes()` method on the Data layer (e.g., a repository or API service) to retrieve the restaurant list.
+    The ViewModel then calls the `GetRestaurantes()` method on the Data layer (API service) to retrieve the restaurant list.
 
 * Data Layer Fetches Data:  
     The Data layer processes the request and retrieves the necessary data (the list of restaurants).  
