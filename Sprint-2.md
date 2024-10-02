@@ -39,7 +39,7 @@ To understand the architectural design, first, we will explain each of the patte
 | **What**    | Manages state changes and notifies observers in the application when data changes, facilitating reactive programming. |
 | **Why**     | Allows for decoupled communication between components, enabling the UI to automatically update in response to changes in the underlying data model, such as restaurant listings or user preferences. |
 | **Direct Implementation** | - When the restaurant list is updated, the `RestaurantListViewModel` notifies the UI through `LiveData`, allowing the view to refresh automatically with the new data. |
-| Representation |![Visión de arquitectura - moviles secuencia](https://github.com/user-attachments/assets/7f45d009-a843-4ac4-b266-a1669cc26cc9)  |
+| Representation |![Visión de arquitectura - moviles secuencia (1)](https://github.com/user-attachments/assets/33655d0c-c0b4-4f38-a445-c780a345cd53) |
 
 ## 4. Singleton Pattern
 
