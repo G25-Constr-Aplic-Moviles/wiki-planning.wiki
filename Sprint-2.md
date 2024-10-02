@@ -23,6 +23,7 @@ To understand the architectural design, first, we will explain each of the patte
 | **What**  | Each service (User, Restaurant, Analytics) operates independently, focusing on a specific functionality |
 | **why**  | Provides flexibility for development and deployment, allowing independent scaling and isolated failure handling. |
 | **direct implementation**  | User Microservice handles user authentication and profile management, also the restaurant Microservice manages restaurant data |
+| Representation |  ![Visión de arquitectura - Página 14](https://github.com/user-attachments/assets/d18e3c53-29b6-4415-8f33-16d6740a1235) |
 
 ## 2. Repository pattern
 
@@ -33,12 +34,12 @@ To understand the architectural design, first, we will explain each of the patte
 | **direct implementation**  | - The UserRepository abstracts how user data is stored and retrieved, also the RestaurantRepository handles restaurant data.|
 
 ## 3. Observer pattern
-
-| **Pattern** |observer pattern |
-|-------------|-----------------|
-| **What**  | Tracks events or user actions asynchronously in the Analytics Microservice. |
-| **why**  | Enables decoupled event handling, allowing the Analytics Microservice to respond to events like user visits or restaurant interactions. |
-| **direct implementation**  | - When a user register that he visit a restaurant, an event is triggered and observed by the Analytics Microservice to update recommendations.
+| **Pattern** | Observer Pattern |
+|-------------|------------------|
+| **What**    | Manages state changes and notifies observers in the application when data changes, facilitating reactive programming. |
+| **Why**     | Allows for decoupled communication between components, enabling the UI to automatically update in response to changes in the underlying data model, such as restaurant listings or user preferences. |
+| **Direct Implementation** | - When the restaurant list is updated, the `RestaurantListViewModel` notifies the UI through `LiveData`, allowing the view to refresh automatically with the new data. |
+| Representation |![Visión de arquitectura - moviles secuencia](https://github.com/user-attachments/assets/7f45d009-a843-4ac4-b266-a1669cc26cc9)  |
 
 ## 4. Singleton Pattern
 
