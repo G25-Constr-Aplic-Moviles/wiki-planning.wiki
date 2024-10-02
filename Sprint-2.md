@@ -72,3 +72,12 @@ The ViewModel acts as an intermediary between the View and the Model, managing t
 Finally, the data handled by the Model is accessed by the ViewModel, allowing the View to efficiently and reactively display the information without having a direct relationship with the data. In this way, the diagram clearly shows the separation of responsibilities in each component of the MVVM architecture, ensuring a clear and decoupled data flow.
 
 this is an specific example for one of the views. it is expected to do the same with all the views for the sprint
+
+## 6. Factory (Kotlin App)
+
+| **Pattern** | Facade pattern |
+|-------------|-----------------|
+| **What**  |  |
+| **why**  |  |
+| **direct implementation**  ||
+| Representation | |
