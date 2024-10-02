@@ -73,11 +73,5 @@ Finally, the data handled by the Model is accessed by the ViewModel, allowing th
 
 this is an specific example for one of the views. it is expected to do the same with all the views for the sprint
 
-## 6. Factory (Kotlin App)
 
-| **Pattern** | Facade pattern |
-|-------------|-----------------|
-| **What**  |  |
-| **why**  |  |
-| **direct implementation**  ||
-| Representation | |
+
