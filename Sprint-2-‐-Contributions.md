@@ -1,1 +1,10 @@
--
+## Juan David Orduz Pinilla - Contributions
+
+- **View #2 (Register)** on Kotlin app. Link: [Vista 2](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/register_v2.xml)
+- **View #3 (Restaurant list)** on Kotlin app. Link: [Vista 3](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/restaurantes_v3.xml)
+- **view #12 (Experiences)** on Kotlin app. Link: [Vista 12](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/experiencias_v12.xml)
+- **View 8 (Nearby restaurants)** on Kotlin app. Link: [Vista 8](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/nearby_restaurants_v8.xml)
+- **Feature**: Implementing Nearby Restaurants Feature in Kotlin App.  merge link: [Nearby restaurants feature](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/pull/18)
+- **Wiki**: Architectural  design  (AD) / Explanation of each of the patterns to be used in the applications (microservices, repository, Observer, Singleton, Facade, MVVM)
+- **Restaurant MicroService** : Creation and correct function of the restaurant microservice
+- **Deployment** Deployment on cloud for the restaurant microservice
