@@ -160,6 +160,8 @@ all services are on the cloud, theres no need to run it local
 
 # Ethics component
 
+https://www.youtube.com/watch?v=nN0K5wa3xgA
+
 # Contributions
 
 https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Sprint-2-‐-Contributions
