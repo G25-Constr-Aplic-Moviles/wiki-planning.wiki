@@ -20,12 +20,12 @@
 
 ## Daniel Reales - Contributions
 
-- **View #6 (Detail of the restaurant menu)** on Kotlin app. Link: [View 6](www.google.com)
-- **View #7 (History of visited restaurants)** on Kotlin app. Link [View 7](www.google.com)
-- **View #9 (Detail of reviews for a restaurant)** on Kotlin app. Link [View 9](www.google.com)
-- **View #10 (Shortest path to a restaurant using a map)** on Kotlin app. Link [View 10](www.google.com)
+- **View #6 (Detail of the restaurant menu)** on Kotlin app. Link: [View 6](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/main/app/src/main/res/layout/restaurant_menu_detail.xml)
+- **View #7 (History of visited restaurants)** on Kotlin app. Link [View 7](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/main/app/src/main/res/layout/activity_history.xml)
+- **View #9 (Detail of reviews for a restaurant)** on Kotlin app. Link [View 9](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/main/app/src/main/res/layout/restaurant_review.xml)
+- **View #10 (Shortest path to a restaurant using a map)** on Kotlin app. Link [View 10](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/main/app/src/main/res/layout/restaurant_map_directions.xml)
 
-## Daniel Reales - Contributions
+## Henry Santiago Antolinez - Contributions
 
 - **View #1 (Log in)** on kotlin app. Link: [View 1](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/login_v1.xml)
 - **View #4 (Restaurant Detail)** on kotlin app. Link: [View 4](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/restaurante_v4.xml)
