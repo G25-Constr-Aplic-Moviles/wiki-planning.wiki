@@ -91,6 +91,9 @@ The system includes an Analytics front end for visualizing data insights, separa
 | **What**  | Ensures that only one instance of a particular class (e.g., Auth0 handler) is created across the application |
 | **why**  | Prevents redundant object creation and ensures that global services have a single, consistent instance throughout the app |
 | **direct implementation**  |- Only one instance of the Auth0Handler will be created to manage user authentication |
+| Representation | ![Visión de arquitectura - Singleton](https://github.com/user-attachments/assets/80ba045e-9a95-4ac5-a71b-84903fda1f10) |
+
+The SessionManager is implemented as a Singleton to ensure that there is only one instance responsible for managing the authentication token and other session data throughout the entire application. This is crucial because session data, such as the authentication token, needs to be consistently accessible from any part of the app without the risk of different instances holding conflicting versions of the token. By using the Singleton pattern, we ensure that SessionManager maintains a single source of truth, providing a centralized and efficient way to handle credentials and shared data. This also minimizes system resource usage by avoiding unnecessary multiple instances.
 
 ## 5. Facade Pattern
 
