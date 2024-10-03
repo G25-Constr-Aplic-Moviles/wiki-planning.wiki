@@ -44,3 +44,10 @@
 - **Integration: users-service and login**
 - **Integration: users-service and register**
 
+## Santiago Rodriguez Cruz
+- **V8:Nearby Restaurants**
+- **V10:Shortest Route to Restaurant**
+- **Facade Pattern for Restaurant in flutter app**
+- **V7: History**
+- **Add Review View**
+
