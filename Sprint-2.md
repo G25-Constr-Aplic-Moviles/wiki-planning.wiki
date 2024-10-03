@@ -48,6 +48,9 @@ The system includes an Analytics front end for visualizing data insights, separa
 | **What**  | Abstracts data access logic, providing a layer between the business logic and the database. |
 | **why**  | Keeps the business logic clean and independent of how data is retrieved, improving maintainability and testability. |
 | **direct implementation**  | - The UserRepository abstracts how user data is stored and retrieved, also the RestaurantRepository handles restaurant data.|
+| Representation | ![Visión de arquitectura - Página 18](https://github.com/user-attachments/assets/0d69751f-fb29-48ae-a0ef-e68d77684baa) |
+
+The diagram illustrates the Repository Pattern implemented in the application's architecture. In this pattern, the ApiService acts as the repository, centralizing all data operations related to fetching and posting data from various sources, such as a remote API. The ViewModel interacts with the ApiService to request or send data, like restaurant lists or user analytics, without needing to understand the internal details of how the data is retrieved or where it comes from. This abstraction allows for a cleaner separation of concerns, where the ViewModel focuses on preparing data for the UI, while the ApiService handles all the networking logic. The repository communicates with entities such as Restaurante, User, and Analytics, managing their respective data flows. This pattern makes the code more modular, maintainable, and testable by isolating the data access logic from the business logic.
 
 ## 3. Observer pattern
 | **Pattern** | Observer Pattern |
