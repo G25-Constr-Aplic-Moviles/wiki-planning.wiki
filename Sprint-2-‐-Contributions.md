@@ -24,3 +24,15 @@
 - **View #7 (History of visited restaurants)** on Kotlin app. Link [View 7](www.google.com)
 - **View #9 (Detail of reviews for a restaurant)** on Kotlin app. Link [View 9](www.google.com)
 - **View #10 (Shortest path to a restaurant using a map)** on Kotlin app. Link [View 10](www.google.com)
+
+## Daniel Reales - Contributions
+
+- **View #1 (Log in)** on kotlin app. Link: [View 1](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/login_v1.xml)
+- **View #4 (Restaurant Detail)** on kotlin app. Link: [View 4](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/restaurante_v4.xml)
+- **View #5 (Dish Detail)** on Kotlin app. Link: [View 5](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/plato_v5.xml)
+- **View #11 (Add review)** on kotlin app. Link: [View 11](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/blob/develop/app/src/main/res/layout/resenas_v11.xml)
+- **Feature User Authentication** answering the bussines question associated to it. Link [last commit](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app/commit/c34f0f63cff1b879eff82eaedba92926ad87d636)
+- **Integration between Restaurant MicroService and the Kotlin App**
+- **Integration between User Microservice and Kotlin App**
+- **Implementation of patterns** like MVVM, Observer and Singleton on the kotlin app
+
