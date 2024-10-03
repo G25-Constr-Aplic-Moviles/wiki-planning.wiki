@@ -20,5 +20,5 @@
 
 - **View #6 (Detail of the restaurant menu)** on Kotlin app. Link: [View 6](www.google.com)
 - **View #7 (History of visited restaurants)** on Kotlin app. Link [View 7](www.google.com)
-- **View #9 (Detail of reviews for a restaurant)** on Kotlin app. Link [View 8](www.google.com)
+- **View #9 (Detail of reviews for a restaurant)** on Kotlin app. Link [View 9](www.google.com)
 - **View #10 (Shortest path to a restaurant using a map)** on Kotlin app. Link [View 10](www.google.com)
