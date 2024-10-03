@@ -36,3 +36,11 @@
 - **Integration between User Microservice and Kotlin App**
 - **Implementation of patterns** like MVVM, Observer and Singleton on the kotlin app
 
+## Sebastián Murcia Gómez
+- **Develop and deploy users-service and its postgres database**
+- **v1: View Login**
+- **v2: View Register**
+- **V9: Restaurant List**
+- **Integration: users-service and login**
+- **Integration: users-service and register**
+
