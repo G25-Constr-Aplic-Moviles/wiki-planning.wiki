@@ -106,6 +106,18 @@ The SessionManager is implemented as a Singleton to ensure that there is only on
 | **why**  | Simplifies the interaction between mobile apps and the backend, allowing the apps to interact with multiple services through one entry point (API Gateway). |
 | **direct implementation**  |- The mobile apps send requests to the API Gateway, which forwards the request to the appropriate microservice (e.g., User, Restaurant, Analytics) |
 
+The ApiService class is providing access routes to three different microservices, this is considered as facade. This is because we are grouping interactions with multiple subsystems (in this case, the different microservices) under a single simplified interface, which makes it easier to access those services without clients (other components of the application) needing to know the details of each microservice.
+
+* Justification as a Facade:
+
+Instead of having different parts of your application interact directly with the three microservices individually, ApiService provides a unique and centralized interface that handles all interactions with those services.
+
+This simplifies the work for the rest of the application, as they don’t need to know how to access each microservice or manage their different implementations.
+
+* Hiding complexity:
+
+Clients don’t need to worry about the details of how each microservice handles requests or responses (for example, authentication, data formats, or specific routes). ApiService abstracts this and offers a unified interface that exposes the methods clients need.
+
 ## 6. MVVM (Model-view-viewmodel)
 
 | **Pattern** | Facade pattern |
