@@ -5,7 +5,7 @@
 | Nearby Restaurants               | Shows nearby restaurants using the phone's GPS                | Phone sensor, External service, Context-aware  | Type 1: What is the average loading time for the "Nearby Restaurants" feature? <br>Type 3: How often do users access the "Nearby Restaurants" feature? |
 | History                          | Allows the user to see the history of visited restaurants      | Answers Type 2 questions                       | Type 2: How often does the user visit the same restaurant within a week? |
 | Personalized Recommendations     | Suggests restaurants based on visit history                   | Smart feature                                  | Type 2: What characteristics do the most frequently chosen restaurants have? |
-| User Authentication              | Registration and login via Auth0                              | Authentication                                | How long does it take for a user to be required to authenticate to the application? |
+| User Authentication              | Registration and login via Auth0                              | Authentication                                | Type 3: How long does it take for a user to be required to authenticate to the application? |
 
 
 # [Max 5 points] Analytics  pipeline (AP)
