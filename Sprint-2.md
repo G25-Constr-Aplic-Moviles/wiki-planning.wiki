@@ -147,10 +147,15 @@ this is an specific example for one of the views. it is expected to do the same 
 # Links to repositories
 
 [Flutter app](https://github.com/G25-Constr-Aplic-Moviles/flutter-app)
+
 [Kotlin app](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app)
+
 [analytics service](https://github.com/G25-Constr-Aplic-Moviles/analytics-service)
+
 [user service](https://github.com/G25-Constr-Aplic-Moviles/user-service) 
+
 [Restaurant service](https://github.com/G25-Constr-Aplic-Moviles/restaurant-service)
+
 all services are on the cloud, theres no need to run it local
 
 # Ethics component
