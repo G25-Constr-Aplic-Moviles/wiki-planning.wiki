@@ -8,6 +8,8 @@
 - **Wiki**: Architectural  design  (AD) / Explanation of each of the patterns to be used in the applications (microservices, repository, Observer, Singleton, Facade, MVVM)
 - **Restaurant MicroService** : Creation and correct function of the restaurant microservice
 - **Deployment** Deployment on cloud for the restaurant microservice
+- **Analytics microservice** : Creation and correct function of the analytics microservice
+- **Deployment** Deployment on cloud for the analytics microservice
 
 ## Juan David Martínez Moreno - Contributions
 
