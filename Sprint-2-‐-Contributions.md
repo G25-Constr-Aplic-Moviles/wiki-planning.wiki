@@ -15,3 +15,10 @@
 - **View #5 (Dish 1 and dish 2)** on Flutter app.
 - **View #6 (Full menu)** on Flutter app.
 - **Wiki** Analytics pipeline (AP)
+
+## Daniel Reales - Contributions
+
+- **View #6 (Detail of the restaurant menu)** on Kotlin app. Link: [View 6](www.google.com)
+- **View #7 (History of visited restaurants)** on Kotlin app. Link [View 7](www.google.com)
+- **View #9 (Detail of reviews for a restaurant)** on Kotlin app. Link [View 8](www.google.com)
+- **View #10 (Shortest path to a restaurant using a map)** on Kotlin app. Link [View 10](www.google.com)
