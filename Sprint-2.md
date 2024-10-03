@@ -144,6 +144,15 @@ this is an specific example for one of the views. it is expected to do the same 
 | Personalized Recommendations     | Provides restaurant suggestions based on the user's visit history and preferences | Smart feature | Users want personalized restaurant suggestions based on their preferences and previous visits. |
 | User Authentication              | Allows users to register, log in, and access the app through secure authentication (Auth0) | Authentication  | Users must authenticate to access certain features in the app, like saving restaurant preferences or leaving reviews. |
 
+# Links to repositories
+
+[Flutter app](https://github.com/G25-Constr-Aplic-Moviles/flutter-app)
+[Kotlin app](https://github.com/G25-Constr-Aplic-Moviles/kotlin-app)
+[analytics service](https://github.com/G25-Constr-Aplic-Moviles/analytics-service)
+[user service](https://github.com/G25-Constr-Aplic-Moviles/user-service) 
+[Restaurant service](https://github.com/G25-Constr-Aplic-Moviles/restaurant-service)
+all services are on the cloud, theres no need to run it local
+
 # Ethics component
 
 # Contributions
