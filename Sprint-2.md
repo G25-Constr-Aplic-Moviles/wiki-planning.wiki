@@ -1,3 +1,13 @@
+# Features to implement in sprint 2
+
+| **Functionality**                | **Description**                                               | **Category**                                   | **Business Questions (Solved)**                                                                                                      |
+|----------------------------------|---------------------------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| Nearby Restaurants               | Shows nearby restaurants using the phone's GPS                | Phone sensor, External service, Context-aware  | Type 1: What is the average loading time for the "Nearby Restaurants" feature? <br>Type 3: How often do users access the "Nearby Restaurants" feature? |
+| History                          | Allows the user to see the history of visited restaurants      | Answers Type 2 questions                       | Type 2: How often does the user visit the same restaurant within a week? |
+| Personalized Recommendations     | Suggests restaurants based on visit history                   | Smart feature                                  | Type 2: What characteristics do the most frequently chosen restaurants have? |
+| User Authentication              | Registration and login via Auth0                              | Authentication                                | How long does it take for a user to be required to authenticate to the application? |
+
+
 # [Max 5 points] Analytics  pipeline (AP)
 
 For the data pipeline, because of faster development purposes and as we are developing our first version of our app we decided to use a batch data pipeline. This will allow us to control the quality and integrity of the data we will use analysis.
