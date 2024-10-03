@@ -135,5 +135,12 @@ Finally, the data handled by the Model is accessed by the ViewModel, allowing th
 
 this is an specific example for one of the views. it is expected to do the same with all the views for the sprint
 
+| **Feature Name**                | **Description**                                               | **Context**                                   | **Use Case**                                                                                                      |
+|----------------------------------|---------------------------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| Nearby Restaurants               | Allows users to find nearby restaurants using their phone's GPS                | Phone sensor, External service, Context-aware  | Users want to quickly find restaurants near their current location using the "Nearby Restaurants" feature.  |
+| Restaurant Visit History         | Displays a list of restaurants that the user has previously visited              | Answers Type 2 questions  | Users want to review restaurants they have visited in the past, categorized by date. |
+| Personalized Recommendations     | Provides restaurant suggestions based on the user's visit history and preferences | Smart feature | Users want personalized restaurant suggestions based on their preferences and previous visits. |
+| User Authentication              | Allows users to register, log in, and access the app through secure authentication (Auth0) | Authentication  | Users must authenticate to access certain features in the app, like saving restaurant preferences or leaving reviews. |
+
 
 
