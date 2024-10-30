@@ -27,13 +27,13 @@
 
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
-### 2. Futtler
+### 2. Flutter
 
 ## d. Specify what is your local storage strategy(ies)
 
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
-### 2. Futtler
+### 2. Flutter
 
 ## e. Specify what is your multi-threading strategy(ies)
 
@@ -61,10 +61,10 @@ The checkUserAuthentication() function in the code employs a multithreading stra
 
 If the request is successful, it switches to the main thread (withContext(Dispatchers.Main)) to show a "User authenticated" message using Toast.
 
-### 2. Futtler
+### 2. Flutter
 
 ## f. Specify what is your caching strategy(ies)
 
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
-### 2. Futtler
+### 2. Flutter
