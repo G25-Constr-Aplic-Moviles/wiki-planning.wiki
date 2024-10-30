@@ -48,7 +48,7 @@ The checkUserAuthentication() function in the code employs a multithreading stra
   * **withContext(Dispatchers.Main):** After receiving a response, the coroutine switches to Dispatchers.Main to safely update the user interface. This allows for redirecting the user without freezing the UI.
 
 |![image](https://github.com/user-attachments/assets/2567deea-491d-428c-bbb0-12fb97aa82c1)|
-|-------------|
+|-----------|
 |This code snippet is the function called checkUserAuthentication() that verifies if a user is authenticated based on a stored token|
 
 **Main steps that explain the multithreading strategy:**
