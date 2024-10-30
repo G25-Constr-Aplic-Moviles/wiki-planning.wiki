@@ -61,6 +61,18 @@ The checkUserAuthentication() function in the code employs a multithreading stra
 
 If the request is successful, it switches to the main thread (withContext(Dispatchers.Main)) to show a "User authenticated" message using Toast.
 
+#### ApiService
+
+The ApiService interface in the code employs a multithreading strategy by using suspend functions in Kotlin, specifically designed for coroutine-based concurrency. These functions handle network requests asynchronously, preventing the main (UI) thread from being blocked. This strategy enhances user experience by ensuring the app remains responsive during network operations.
+
+Suspend Functions: The suspend keyword in Kotlin allows functions to pause and resume without blocking threads. When called within a coroutine, suspend functions execute asynchronously, optimizing performance for tasks such as network requests.
+
+Non-Blocking and Concurrency-Friendly: Each suspend function can perform long-running tasks (like network requests) without blocking the thread, making it an efficient way to handle concurrency in the app.
+
+|![image](https://github.com/user-attachments/assets/a0a47219-3ada-4045-ab9b-922a54c10687)|
+|-----------|
+|This code snippet shows the ApiService interface, where various suspend functions define asynchronous network requests|
+
 ### 2. Flutter
 
 ## f. Specify what is your caching strategy(ies)
