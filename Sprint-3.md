@@ -25,24 +25,46 @@
 
 ## c. Specify what is your eventual connectivity strategy(ies)
 
-### 1. Kotlin
+### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
 ### 2. Futtler
 
 ## d. Specify what is your local storage strategy(ies)
 
-### 1. Kotlin
+### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
 ### 2. Futtler
 
 ## e. Specify what is your multi-threading strategy(ies)
 
-### 1. Kotlin
+### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
+
+#### **user authentication:** 
+
+The checkUserAuthentication() function in the code employs a multithreading strategy by using coroutines in Kotlin, specifically with CoroutineScope and the Dispatchers.IO. This function checks if there’s a valid authentication token by making a network request in the background. This prevents blocking the main (UI) thread, enhancing user experience by avoiding delays and ensuring the app remains responsive.
+
+   * **CoroutineScope and Dispatchers.IO:** Dispatchers.IO is used to run the network operation on an input/output thread, optimized for tasks such as network requests. CoroutineScope launches a new coroutine to handle the task asynchronously.
+
+  * **withContext(Dispatchers.Main):** After receiving a response, the coroutine switches to Dispatchers.Main to safely update the user interface. This allows for redirecting the user without freezing the UI.
+
+|![image](https://github.com/user-attachments/assets/2567deea-491d-428c-bbb0-12fb97aa82c1)|
+|-------------|
+|This code snippet is the function called checkUserAuthentication() that verifies if a user is authenticated based on a stored token|
+
+**Main steps that explain the multithreading strategy:**
+ 
+   * Token Check: It retrieves the authentication token using SessionManager.getAuthToken().
+
+   * Token Validation in Background: If a token exists, a coroutine (CoroutineScope(Dispatchers.IO).launch) is started to handle the network request in a background thread, avoiding blocking the UI.
+
+   * Network Request: Within the coroutine, it attempts to fetch the user information from an API (RetrofitInstance.usersApi.getUserInfo) using the token.
+
+If the request is successful, it switches to the main thread (withContext(Dispatchers.Main)) to show a "User authenticated" message using Toast.
 
 ### 2. Futtler
 
 ## f. Specify what is your caching strategy(ies)
 
-### 1. Kotlin
+### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
 ### 2. Futtler
