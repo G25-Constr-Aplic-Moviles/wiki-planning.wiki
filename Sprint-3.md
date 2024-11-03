@@ -16,7 +16,7 @@
 
 | Business question |  type of question | Student |
 |-------------|-------------|-------------|
-|      |   | Juan David Orduz         | 
+| How often do the students read the reviews put by the users? |  Type 3 | Juan David Orduz         | 
 |      |   | Henry Santiago Antolinez | 
 |      |   | Sebastián Murcia Gómez   | 
 |      |   | Santiago Rodriguez Cruz  | 
