@@ -19,7 +19,7 @@
 | How often do the students read the reviews put by the users? |  Type 3 | Juan David Orduz         | 
 |      |   | Henry Santiago Antolinez | 
 |      |   | Sebastián Murcia Gómez   | 
-|      |   | Santiago Rodriguez Cruz  | 
+|  How often do users use the "Route to a restaurant" feature?    | Type 3  | Santiago Rodriguez Cruz  | 
 |      |   | Juan David Martínez      | 
 
 
