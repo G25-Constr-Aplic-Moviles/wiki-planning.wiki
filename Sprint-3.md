@@ -27,9 +27,9 @@
 
 ## c. Specify what is your eventual connectivity strategy(ies)
 
-[Detailed explanation of each ECn](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Kotlin)
-
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
+
+[Detailed explanation of each ECn for kotlin](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Kotlin)
 
 ### 2. Flutter
 
