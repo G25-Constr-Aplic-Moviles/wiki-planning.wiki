@@ -1,6 +1,6 @@
 # [Max 15 points] Design solutions with eventual connectivity strategies and argue your  choices.  You must describe  which  eventual  connectivity  scenarios  are  you going  to  manage.  Moreover,  you  should  describe  your  eventual  connectivity scenarios and show how the app behaves on them
 
-## Scenario #1 No Internet During Login Attempt (Juan David Orduz)
+## Scenario #1 No Internet During Login Attempt Generic Message (GM)  (Juan David Orduz)
 
 Scenario:
 The user attempts to log in without an internet connection.
@@ -16,8 +16,13 @@ To ensure a smooth experience, the app implements several checks before initiati
 
 This approach reduces user frustration by addressing common connectivity issues in advance and preventing generic error messages when there’s no connection.
 
+![Imagen de WhatsApp 2024-11-04 a las 10 52 44_6b39d3bd](https://github.com/user-attachments/assets/9752cb52-8024-43c0-b32a-4bff8f17475b)
+
+
 Here are the key code snippets that make this functionality work :
 
 ![image](https://github.com/user-attachments/assets/79eaac73-0fe8-4b00-b163-44c75693e249)
 
 The isNetworkAvailable() function checks network connectivity, and the Toast message communicates the connectivity issue to the user
+
+To resolve the issue of a Generic Message (GM) in the app, the error handling is designed to provide specific, actionable feedback to users when connectivity issues occur. Instead of a single, ambiguous error, the app distinguishes between different error types, such as no internet connection, server unavailability, or slow network. For instance, if there’s no connection, the app displays, “No hay conexión a Internet. Intenta más tarde,” which clearly explains the issue, offers a solution, and suggests next steps.
