@@ -9,7 +9,7 @@
 * **Nearby restaurants (context aware)**: Allow the user to see the nearby restaurants (less than a kilometer range) and his actual location
 * **Restaurant detail**: See the detail of a restaurant and allow the user to mark it as visited
 * **User history**: Allow the user to see the restaurant he has visited whitin a date range and restaurant filter
-* **Personalized recommendations**: Allow the user to see specific restaurants that he might like based on historic preferences
+* **Personalized recommendations**: Allow the user to see specific restaurants that he might like based on historic preferences ( Flutter )
 * **Token persistance:** Token persistence so the user don't have to log in every time you enter the application
 * **Create reviews:** Allow the user to create reviews on specific restaurants (Kotlin)
 * **See user reviews:** Allow the user to read the reviews other users have done on specific restaurants (Kotlin)
