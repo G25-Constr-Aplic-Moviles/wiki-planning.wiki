@@ -11,6 +11,8 @@
 * **User history**: Allow the user to see the restaurant he has visited whitin a date range and restaurant filter
 * **Personalized recommendations**: Allow the user to see specific restaurants that he might like based on historic preferences
 * **Token persistance:** Token persistence so the user don't have to log in every time you enter the application
+* **Create reviews:** Allow the user to create reviews on specific restaurants
+* **See user reviews:** Allow the user to read the reviews other users have done on specific restaurants
 
 ## b. Specify what are your BQs for this sprint
 
