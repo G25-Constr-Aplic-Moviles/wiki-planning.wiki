@@ -85,6 +85,29 @@ Non-Blocking and Concurrency-Friendly: Each suspend function can perform long-ru
 
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
+#### Implementing LRU Cache for Restaurant Data in GastroAndes App
+
+Ensuring quick access to data while minimizing network requests is crucial in gastroAndes. One effective strategy to achieve this is using an LRU (Least Recently Used) cache. This cache mechanism stores data and evicts the least recently accessed items when it reaches its capacity, ensuring that frequently accessed data is readily available.
+
+Why LRU Cache?
+The LRU cache helps improve the user experience by:
+
+  * Minimizing network usage: Reduces the need to fetch data from the server repeatedly.
+  * Enhancing offline support: Allows users to view cached data when the internet is not available.
+  * Improving load times: Accessing data from local memory is faster than making network calls.
+
+Implementation in RestaurantListViewModel:
+
+In the RestaurantListViewModel, we check for network connectivity. If connected, we fetch the restaurant list from the server. If not, we attempt to load the data from the cache.
+
+![image](https://github.com/user-attachments/assets/0ac9e066-8abf-41f2-8cf9-2d1d58beddad)
+
+The RestaurantCache class is responsible for managing the LRU cache. It stores and retrieves restaurant data.
+
+![image](https://github.com/user-attachments/assets/cc08a6a4-8e21-43c9-8f71-d81a7e39bac7)
+
+In general terms The GastroAndes app improves performance and user experience by using an LRU cache for restaurant data. The app first checks for an internet connection; if unavailable, it loads data from the cache and displays it. If connected, it fetches data from the server and stores it in the cache for future offline access. This strategy reduces server load, minimizes network requests, and ensures faster data retrieval. Future enhancements could include implementing cache expiry mechanisms for updated information and fine-tuning the cache size to align with app requirements. This integration provides a better experience, allowing users to access data even with limited connectivity.
+
 ### 2. Flutter
 
 #### restaurant location cache
