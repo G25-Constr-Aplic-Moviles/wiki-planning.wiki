@@ -31,3 +31,14 @@ This is  the main part where we check for the EC scenario. We first do the onlin
 
 This is the structure of the alert itself, on OK the user is redirected to the restaurant list page
 
+## Scenario #2: The user attempts to mark as visited a restaurant but its dispositive is not connected to internet
+
+![image](https://github.com/user-attachments/assets/79d2d384-3030-455f-83fe-18a80992cca9)
+
+
+
+## Scenario #3: The user attempts to mark as visited a restaurant but the server is not working
+
+![image](https://github.com/user-attachments/assets/f8052228-b5e8-4905-8d46-0997851a016c)
+
+
