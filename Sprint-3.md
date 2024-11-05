@@ -113,6 +113,34 @@ The token stored in SharedPreferences enables automatic login without requiring 
 
 ### 2. Flutter
 
+### Shared preferences to store user authentication information
+Users in the system have three key fields that are essential for the authentication and authorization process: the ID, the token, and its expiration date. These parameters are used during the login process and for retrieving data such as restaurants and visit history, among others. Therefore, it is crucial to store this information when the user logs into the application. For this purpose, the `TokenManager` class is provided as shown below:
+
+![TKManager1](https://github.com/user-attachments/assets/671cb238-adbe-4634-810d-657820b83567)
+![TKManager2](https://github.com/user-attachments/assets/997fe809-a3ea-4884-83e0-a63334cc8b45)
+
+### Main Components:
+#### Singleton Pattern:
+- **_instance**: A static instance of `TokenManager`.
+- **factory constructor**: Returns the single instance of `TokenManager`.
+- **_internal constructor**: Private constructor used to initialize the single instance.
+
+#### Methods to Retrieve Data:
+- **get token**: Returns the token stored in `SharedPreferences`.
+- **get userId**: Returns the user ID stored in `SharedPreferences`.
+- **get expireAt**: Returns the token's expiration date as a `DateTime` object.
+
+#### Method to Set Data:
+- **setToken**: Stores the token, user ID, and expiration date in `SharedPreferences`.
+
+#### Method to Clear Data:
+- **clear**: Removes the token, user ID, and expiration date from `SharedPreferences`.
+
+The reason for using Shared Preferences is its simplicity and efficiency. It is currently used to autologin when the user has logged in before and the token has not yet expired. It is also passed as a parameter for services such as history, as shown below.
+
+![history](https://github.com/user-attachments/assets/7409c4fb-0a14-4203-b139-a70046fafe9e)
+
+
 ## e. Specify what is your multi-threading strategy(ies)
 
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
