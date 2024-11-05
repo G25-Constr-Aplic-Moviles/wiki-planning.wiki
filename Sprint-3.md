@@ -84,3 +84,13 @@ Non-Blocking and Concurrency-Friendly: Each suspend function can perform long-ru
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
 ### 2. Flutter
+
+#### restaurant location cache
+
+The idea is to cache nearby restaurant data so that it can be displayed even if the user loses internet connection at some point. We save the last 20 nearby restaurants and use them when there is no connection available.
+![image](https://github.com/user-attachments/assets/abccfa66-6d58-45c3-a880-8b096a96e370)
+![image](https://github.com/user-attachments/assets/57efe318-6175-43a6-8d17-a89fc280312d)
+
+Implementation
+
+The way its done is by using a **online first then offline permanent cache strategy**. If possible,we fetch the location from the restaurant service as usual and we store it locally in a json file along the process of loading the markers themselves. Then,for any connectivity issues we have as fallback the cached marker data so it doesnt interrupt functionality.The benefits of doing online first is that we can guarentee updated data in our cached info.
