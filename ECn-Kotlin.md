@@ -8,11 +8,11 @@ The user attempts to log in without an internet connection.
 Strategy:
 To ensure a smooth experience, the app implements several checks before initiating the login process:
 
-  * 1 Validation of Email and Password: The app requires that both the email and password fields are filled out correctly. If either field is empty, the user receives a prompt to fill in both fields. Additionally, the email format is validated to ensure it’s a valid address.
+  * 1. Validation of Email and Password: The app requires that both the email and password fields are filled out correctly. If either field is empty, the user receives a prompt to fill in both fields. Additionally, the email format is validated to ensure it’s a valid address.
 
-   * 2 Internet Connectivity Check: After confirming the fields are complete and valid, the app checks for internet connectivity. This step prevents unnecessary login attempts when the device is offline.
+   * 2. Internet Connectivity Check: After confirming the fields are complete and valid, the app checks for internet connectivity. This step prevents unnecessary login attempts when the device is offline.
 
-   * 3 User Notification: If no connection is detected at this stage, the app shows a specific message: “No hay conexión a Internet. Intenta más tarde.” This message is clear and helps users understand that the login failure is due to connectivity issues rather than incorrect credentials.
+   * 3. User Notification: If no connection is detected at this stage, the app shows a specific message: “No hay conexión a Internet. Intenta más tarde.” This message is clear and helps users understand that the login failure is due to connectivity issues rather than incorrect credentials.
 
 This approach reduces user frustration by addressing common connectivity issues in advance and preventing generic error messages when there’s no connection.
 
@@ -26,3 +26,25 @@ Here are the key code snippets that make this functionality work :
 The isNetworkAvailable() function checks network connectivity, and the Toast message communicates the connectivity issue to the user
 
 To resolve the issue of a Generic Message (GM) in the app, the error handling is designed to provide specific, actionable feedback to users when connectivity issues occur. Instead of a single, ambiguous error, the app distinguishes between different error types, such as no internet connection, server unavailability, or slow network. For instance, if there’s no connection, the app displays, “No hay conexión a Internet. Intenta más tarde,” which clearly explains the issue, offers a solution, and suggests next steps.
+
+## Scenario #2 No Internet During Review Submission Generic Message (GM) (Henry Santiago Antolinez)
+Scenario:
+The user attempts to submit a restaurant review without an internet connection.
+
+Strategy:
+To provide a seamless user experience, the app performs a series of checks before initiating the review submission:
+
+  * 1. Input Validation: The app verifies that the review text is not empty and that a star rating has been selected. If the review text is blank, the app prompts the user to enter content. Similarly, if no rating has been chosen, a message asks the user to select a rating.
+
+  * 2. Internet Connectivity Check: After confirming the input fields are valid, the app checks for network availability to avoid sending data when the device is offline.
+
+  * 3. User Notification: If no internet connection is detected, the app displays a specific message: “No hay conexión a Internet. Intenta más tarde.” This provides clear feedback, helping users understand that the submission failed due to connectivity issues, not due to any input problem.
+
+![image](https://github.com/user-attachments/assets/576ef146-26b2-43ee-952c-4c0a4f5ea22f)
+
+Code Explanation:
+The core of this functionality is implemented through a connectivity check function isNetworkAvailable() and a series of validation steps within the addReview() method.
+
+![image](https://github.com/user-attachments/assets/329b3472-3db9-4c8d-82c2-c50d499d5ab7)
+
+This approach helps reduce user frustration by providing immediate and specific feedback for connectivity issues, distinguishing between user input errors and network problems.
