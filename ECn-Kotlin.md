@@ -94,3 +94,8 @@ Strategy: To ensure a smooth experience and reduce user confusion when attemptin
    * 2. User Notification: If no internet connection is detected, the app displays a clear and specific message: “Por favor, verifica tu conexión a Internet e inténtalo nuevamente más tarde” This feedback ensures the user understands that the issue is due to connectivity and not a problem with the app or its data.
 
    * 3. Error Prevention: By halting the process early if there is no connection, the app avoids crashing or displaying an incomplete or empty map, enhancing the user experience and preventing confusion.
+
+![image](https://github.com/user-attachments/assets/75d5f8a1-6def-4792-878f-12ddc03eae0f)
+
+The following snippet from RestaurantListActivity.kt demonstrates how network availability is checked before attempting to load reviews:
+![image](https://github.com/user-attachments/assets/fdcd74bc-591b-4529-a62c-0090f78f7750)
