@@ -33,6 +33,8 @@
 
 ### 2. Flutter
 
+[Detailed Explanation of ECns for Flutter](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Flutter)
+
 ## d. Specify what is your local storage strategy(ies)
 
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
