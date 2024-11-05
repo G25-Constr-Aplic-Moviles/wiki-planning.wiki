@@ -18,12 +18,16 @@ Check Data in Cache:
 
 If the cache contains data (i.e. if the user had previously loaded the data while online), the app displays that data on the screen.
 If the cache is empty (because the user had never opened the screen while online), the app displays an error message notifying that there is no connection and redirects the user back to the restaurant list.
+
 ![image](https://github.com/user-attachments/assets/3e826caa-ed96-47df-96ba-e7c1865cd6a6)
 
 Code Snippets:
 
 ![image](https://github.com/user-attachments/assets/9dc1b703-57f2-4cbc-b05b-43986b8b9511)
+
 This is  the main part where we check for the EC scenario. We first do the online approach,then we fallback to the cache and finally we show the user error
+
 ![image](https://github.com/user-attachments/assets/86a5ffe8-5dbb-4197-bf39-651c0a70081a)
+
 This is the structure of the alert itself, on OK the user is redirected to the restaurant list page
 
