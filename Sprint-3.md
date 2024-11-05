@@ -1,4 +1,6 @@
-# List all the functionalities and design details that you implemented for this sprint, in the WIKI.
+# DISCLAIMER:
+
+Now we are a group of 5 members, our partner Daniel Reales is not a group member anymore. All members of the group accepted the decision and also we discuss it with him and teacher camilo
 
 ## a. List all the features that you will deliver in this sprint (including those that you already had in Sprint 2)
 
