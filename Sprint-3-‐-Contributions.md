@@ -10,6 +10,18 @@
 * review service created
 * review service deployed
 * BQ answered on dashboard
+
+# Santiago Antolinez
+* Read review feature
+* Register EC Scenario
+* Nearby Restaurants EC Scenario
+* Restaurant Detail EC Scenario
+* Coroutines for fetching restaurant info
+* Suspend functions over apiservice
+* Local Storage Strategy for Authentication token
+* Cache Strategy for Restaurants List
+* BQ answered on dashboard (What are the top 5 highest rated restaurants?)
+
 # Juan Martinez
 # Santiago Rodriguez
 
