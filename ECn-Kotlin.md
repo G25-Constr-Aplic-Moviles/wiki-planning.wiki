@@ -83,3 +83,14 @@ The following snippet from ReviewActivity.kt demonstrates how network availabili
 
 ![image](https://github.com/user-attachments/assets/2c769f34-29ee-4329-ad5c-7a4f8502a6bd)
 
+
+## Scenario #5 No Internet During Attempt to Access Nearby Restaurants Feature  (Santiago Antolinez)
+Scenario: The user attempts to acces the nearby restaurants feature when their device is not connected to the internet.
+
+Strategy: To ensure a smooth experience and reduce user confusion when attempting to access the nearby restaurants feature offline, the app takes a comprehensive approach to handle connectivity issues:
+
+   * 1. Internet Connectivity Check: Before making any network requests to fetch the nearby restaurants view, the app verifies whether the device has an active internet connection. This preemptive step helps prevent unnecessary attempts to load data when offline.
+
+   * 2. User Notification: If no internet connection is detected, the app displays a clear and specific message: “Por favor, verifica tu conexión a Internet e inténtalo nuevamente más tarde” This feedback ensures the user understands that the issue is due to connectivity and not a problem with the app or its data.
+
+   * 3. Error Prevention: By halting the process early if there is no connection, the app avoids crashing or displaying an incomplete or empty map, enhancing the user experience and preventing confusion.
