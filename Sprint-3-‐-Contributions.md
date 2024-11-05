@@ -1,3 +1,15 @@
+# Juan Orduz
+* Create review feature
+* Read review feature
+* Login EC Scenario
+* History EC Scenario
+* Create review EC Scenario
+* read review EC Scenario
+* coroutines for fetching restaurant info
+* suspend functions over apiservice
+* review service created
+* review service deployed
+* BQ answered on dashboard
 # Juan Martinez
 # Santiago Rodriguez
 
