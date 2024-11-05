@@ -97,6 +97,24 @@ Strategy: To ensure a smooth experience and reduce user confusion when attemptin
 
 ![image](https://github.com/user-attachments/assets/75d5f8a1-6def-4792-878f-12ddc03eae0f)
 
-The following snippet from RestaurantListActivity.kt demonstrates how network availability is checked before attempting to load reviews:
+The following snippet from RestaurantListActivity.kt demonstrates how network availability is checked before attempting to load the view:
 
 ![image](https://github.com/user-attachments/assets/fdcd74bc-591b-4529-a62c-0090f78f7750)
+
+## Scenario #6 No Internet During Attempt to Access to a Restaurant´s Detail  (Santiago Antolinez)
+Scenario: The user attempts to acces to a restaurant´s detail when their device is not connected to the internet.
+
+Strategy: To ensure a smooth experience and reduce user confusion when attempting to access to a restaurant´s detail being offline, the app takes a comprehensive approach to handle connectivity issues:
+
+   * 1. Internet Connectivity Check: Before making any network requests to fetch a restaurant´s detail view, the app verifies whether the device has an active internet connection. This preemptive step helps prevent unnecessary attempts to load data when offline.
+
+   * 2. User Notification: If no internet connection is detected, the app displays a clear and specific message: “Por favor, verifica tu conexión a Internet e inténtalo nuevamente más tarde” This feedback ensures the user understands that the issue is due to connectivity and not a problem with the app or its data.
+
+   * 3. Error Prevention: By halting the process early if there is no connection, the app avoids displaying incomplete or empty restaurant´s information, enhancing the user experience and preventing confusion.
+
+![image](https://github.com/user-attachments/assets/7f788cad-4cc5-4ac7-b1c8-f6016f171701)
+
+The following snippet from RestaurantAdapter.kt demonstrates how network availability is checked before attempting to load the view:
+
+![image](https://github.com/user-attachments/assets/2127d306-7e08-46f3-bdd4-c3240889b27c)
+
