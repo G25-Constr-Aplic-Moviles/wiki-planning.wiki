@@ -22,7 +22,7 @@
 |What are the top 5 highest rated restaurants?   |  Type 4 | Henry Santiago Antolinez | 
 |      |   | Sebastián Murcia Gómez   | 
 |  How often do users use the "Route to a restaurant" feature?    | Type 3  | Santiago Rodriguez Cruz  | 
-| What is the most visited restaurant by all the users during a day? | Type 4 | Juan David Martínez | 
+| What is the most visited restaurant by all the users? | Type 4 | Juan David Martínez | 
 
 
 ## c. Specify what is your eventual connectivity strategy(ies)
