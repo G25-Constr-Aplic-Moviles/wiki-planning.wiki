@@ -31,7 +31,7 @@
 * Restaurant menu 
 * Api_service for the microservices
 * Smart feature personalized restaurant recommendations 
-* Show in dashboard top restaurants visited by all the users
+* Show in dashboard top restaurants visited by all the users (BQ answered for this sprint)
 * Concurrency strategies for the api_service
 * Add button to mark as visited a restaurant
 * ECS for the mark as visited in restaurant when there is no internet
