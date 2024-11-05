@@ -118,3 +118,26 @@ The following snippet from RestaurantAdapter.kt demonstrates how network availab
 
 ![image](https://github.com/user-attachments/assets/2127d306-7e08-46f3-bdd4-c3240889b27c)
 
+## Scenario #7 No Internet During Register Attempt Generic Message (GM)  (Santiago Antolinez)
+
+Scenario:
+The user attempts to register without an internet connection.
+
+Strategy:
+To ensure a smooth experience, the app implements several checks before initiating the register process:
+
+  * 1. Validation of Names, Email and Password: The app requires that both names (first name and last name), the email and the password fields are filled out correctly. If any of those fields is empty or doesn´t follow valid standards the user receives a prompt to fill missing fields or correct the incorrect ones.
+
+   * 2. Internet Connectivity Check: After confirming the fields are complete and valid, the app checks for internet connectivity. This step prevents unnecessary register attempts when the device is offline.
+
+   * 3. User Notification: If no connection is detected at this stage, the app shows a specific message: “Por favor, verifica tu conexión a Internet e inténtalo nuevamente más tarde” This message is clear and helps users understand that the register failure is due to connectivity issues rather than incorrect credentials.
+
+This approach reduces user frustration by addressing common connectivity issues in advance and preventing generic error messages when there’s no connection.
+
+![image](https://github.com/user-attachments/assets/e536f4e8-0bdf-477c-8d90-67ff099833a3)
+
+Here are the key code snippets that make this functionality work :
+
+![image](https://github.com/user-attachments/assets/117bee8c-0915-41ac-9126-19acb28dbf98)
+
+To address the issue of a Generic Message (GM) in the app's registration feature, error handling is configured to provide specific, actionable feedback to users during connectivity issues. Instead of displaying a single, vague error message, the app identifies various error types, such as no internet connection, server unavailability, or slow network. For example, if there’s no connection, the app shows “Por favor, verifica tu conexión a Internet e inténtalo nuevamente más tarde”, clearly explaining the issue, offering guidance, and suggesting next steps for users attempting to register.
