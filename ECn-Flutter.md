@@ -31,14 +31,31 @@ This is  the main part where we check for the EC scenario. We first do the onlin
 
 This is the structure of the alert itself, on OK the user is redirected to the restaurant list page
 
-## Scenario #2: The user attempts to mark as visited a restaurant but its dispositive is not connected to internet
+## Scenario #2: The user attempts to mark as visited a restaurant but its device is not connected to internet (Juan David Martínez)
+
+This scenario occurs when an user tries to mark the restaurant as visited but the device is not connected to internet.
+In this case, we pop up a notification to the user indicating that the request could not be done due to lack of internet connection
 
 ![image](https://github.com/user-attachments/assets/79d2d384-3030-455f-83fe-18a80992cca9)
+
+We check this by a function that tells us if there is connection or not.
+
+![image](https://github.com/user-attachments/assets/024d50ea-4956-4971-8992-b0dbab6fa53c)
+
+Finally, once the application is reconnected to internet the request is sent and is marked as visited
 
 
 
 ## Scenario #3: The user attempts to mark as visited a restaurant but the server is not working
+This scenario occurs when an user tries to mark the restaurant but the server is not working.
+In this case, we pop up a notification to the user indicating that the request could not be done because the server is not working.
 
 ![image](https://github.com/user-attachments/assets/f8052228-b5e8-4905-8d46-0997851a016c)
+
+We do this confirmation by the response code that the request can give us. If it is not 200, so the server is not working.
+
+![image](https://github.com/user-attachments/assets/aa3a5725-e971-4e3c-a0e6-ea88b923d3c0)
+
+In this case, once the server is up again the request will be because the request has been sent and it needs to be executed again.
 
 
