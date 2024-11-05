@@ -27,7 +27,7 @@ The isNetworkAvailable() function checks network connectivity, and the Toast mes
 
 To resolve the issue of a Generic Message (GM) in the app, the error handling is designed to provide specific, actionable feedback to users when connectivity issues occur. Instead of a single, ambiguous error, the app distinguishes between different error types, such as no internet connection, server unavailability, or slow network. For instance, if there’s no connection, the app displays, “No hay conexión a Internet. Intenta más tarde,” which clearly explains the issue, offers a solution, and suggests next steps.
 
-## Scenario #2 No Internet During Review Submission Generic Message (GM) (Henry Santiago Antolinez)
+## Scenario #2 No Internet During Review Submission Generic Message  (Juan David Orduz)
 Scenario:
 The user attempts to submit a restaurant review without an internet connection.
 
@@ -48,3 +48,21 @@ The core of this functionality is implemented through a connectivity check funct
 ![image](https://github.com/user-attachments/assets/329b3472-3db9-4c8d-82c2-c50d499d5ab7)
 
 This approach helps reduce user frustration by providing immediate and specific feedback for connectivity issues, distinguishing between user input errors and network problems.
+
+## Scenario #3 Viewing History of Visited Restaurants No Internet During Load Attempt (Juan David Orduz)
+Scenario: The user tries to view the history of visited restaurants while the device is not connected to the internet.
+
+Strategy: To maintain an intuitive user experience and avoid confusion when data retrieval is attempted without an active connection, the following approach is implemented:
+
+   * 1. Internet Connectivity Check: Before fetching the user's history, the app runs a check to verify network availability. This prevents the history screen from attempting to load data and displaying an empty or error-prone list.
+
+   * 2. User Notification: If no network is detected, the app immediately informs the user with a clear, specific message: “No hay conexión a Internet. Intenta más tarde.” This proactive notification reassures the user that the problem lies with connectivity and not with the app's performance.
+
+   * 3. Streamlined Experience: By implementing this early check, the app ensures that the user does not experience frustration from a blank or laggy screen due to failed data fetching attempts.
+
+![image](https://github.com/user-attachments/assets/e3d1ee04-2e84-45de-80a0-d5f326e65767)
+
+The following code section from HistoryActivity.kt showcases how network availability is checked, and the user is informed of connectivity issues:
+
+![image](https://github.com/user-attachments/assets/b59dd169-7d36-406a-ac1f-0b46dbaa2752)
+
