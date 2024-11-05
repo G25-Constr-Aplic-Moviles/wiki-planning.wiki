@@ -66,7 +66,7 @@ The following code section from HistoryActivity.kt showcases how network availab
 
 ![image](https://github.com/user-attachments/assets/b59dd169-7d36-406a-ac1f-0b46dbaa2752)
 
-## Scenario #4 No Internet During Attempt to Load Reviews for a Restaurant (Ana Martínez)
+## Scenario #4 No Internet During Attempt to Load Reviews for a Restaurant (Juan David Orduz)
 Scenario: The user attempts to view the list of reviews for a restaurant when their device is not connected to the internet. (Juan David Orduz)
 
 Strategy: To ensure a smooth experience and reduce user confusion when attempting to access restaurant reviews offline, the app takes a comprehensive approach to handle connectivity issues:
