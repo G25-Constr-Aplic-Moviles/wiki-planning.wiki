@@ -229,3 +229,7 @@ This is a online first then offline cache strategy which serves mostly as a fail
 ![image](https://github.com/user-attachments/assets/e13c1071-7fc4-4434-bacb-8880f6a7873d)
 
 The way it works its that on map creation, a snapshot is taken before even the markers are placed and this snapshot is used for offline scenarios.This snapshot is relative to the user location, since the feature asks before anything GPS permission, so its guarenteed to have a reasonable degree of recency.
+
+# [Contributions](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Flutter)
+
+# [Ethics video](https://www.youtube.com/watch?v=C4ejr1pN0zM)
