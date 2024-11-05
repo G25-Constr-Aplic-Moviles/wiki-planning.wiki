@@ -12,6 +12,8 @@
 * BQ answered on dashboard
 * Local Storage Strategy for Authentication token
 * Cache Strategy for Restaurants List
+* Local Storage Strategy for Authentication token
+* Cache Strategy for Restaurants List
 
 # Santiago Antolinez
 * Read review feature
