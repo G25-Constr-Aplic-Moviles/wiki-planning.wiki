@@ -66,3 +66,20 @@ The following code section from HistoryActivity.kt showcases how network availab
 
 ![image](https://github.com/user-attachments/assets/b59dd169-7d36-406a-ac1f-0b46dbaa2752)
 
+## Scenario #4 No Internet During Attempt to Load Reviews for a Restaurant (Ana Martínez)
+Scenario: The user attempts to view the list of reviews for a restaurant when their device is not connected to the internet. (Juan David Orduz)
+
+Strategy: To ensure a smooth experience and reduce user confusion when attempting to access restaurant reviews offline, the app takes a comprehensive approach to handle connectivity issues:
+
+   * 1. Internet Connectivity Check: Before making any network requests to fetch restaurant reviews, the app verifies whether the device has an active internet connection. This preemptive step helps prevent unnecessary attempts to load data when offline.
+
+   * 2. User Notification: If no internet connection is detected, the app displays a clear and specific message: “No hay conexión a Internet. Intenta más tarde.” This feedback ensures the user understands that the issue is due to connectivity and not a problem with the app or its data.
+
+   * 3. Error Prevention: By halting the process early if there is no connection, the app avoids displaying incomplete or empty review sections, enhancing the user experience and preventing confusion.
+
+![image](https://github.com/user-attachments/assets/2b707ec5-ad0f-4f67-89e2-359b0d44d3a3)
+
+The following snippet from ReviewActivity.kt demonstrates how network availability is checked before attempting to load reviews:
+
+![image](https://github.com/user-attachments/assets/2c769f34-29ee-4329-ad5c-7a4f8502a6bd)
+
