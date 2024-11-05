@@ -16,3 +16,5 @@ This wiki should be used to reference evidence of the team's weekly work. this p
 ## [Sprint 2](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Sprint-2)
 
 ## [Sprint-2-Contributions](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Sprint-2-‐-Contributions)
+
+## [Sprint-3](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Sprint-3)
