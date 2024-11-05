@@ -94,3 +94,11 @@ The idea is to cache nearby restaurant data so that it can be displayed even if 
 Implementation
 
 The way its done is by using a **online first then offline permanent cache strategy**. If possible,we fetch the location from the restaurant service as usual and we store it locally in a json file along the process of loading the markers themselves. Then,for any connectivity issues we have as fallback the cached marker data so it doesnt interrupt functionality.The benefits of doing online first is that we can guarentee updated data in our cached info.
+
+#### map image cache
+
+This is a online first then offline cache strategy which serves mostly as a failsafe for the map render. This is important because the map is created from an external service so it is prone to failure in scenarios where internet connection might falter.
+
+![image](https://github.com/user-attachments/assets/e13c1071-7fc4-4434-bacb-8880f6a7873d)
+
+The way it works its that on map creation, a snapshot is taken before even the markers are placed and this snapshot is used for offline scenarios.This snapshot is relative to the user location, since the feature asks before anything GPS permission, so its guarenteed to have a reasonable degree of recency.
