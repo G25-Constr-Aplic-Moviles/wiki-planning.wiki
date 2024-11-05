@@ -39,6 +39,76 @@
 
 ### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
+The `SessionManager` class implements a basic session management strategy for our Android app using **SharedPreferences**. This approach enables **persistent user sessions**, so that users don’t have to re-authenticate each time they open the app. Instead, the app checks if a valid authentication token exists and, if so, automatically logs the user in. If the token is expired, the user is prompted with a message indicating the session has expired, requiring them to log in again.
+
+#### Code Overview: SessionManager
+
+The `SessionManager` class is implemented as an `object`, making it a **singleton** in Kotlin. So that can be accessed globally. This is useful for managing a single, consistent session across the application.
+
+#### Components
+
+1. **PREF_NAME**: Defines the name of the SharedPreferences file (`GastroAndesPrefs`).
+
+2. **KEY_AUTH_TOKEN**: A key used to store and retrieve the authentication token from SharedPreferences.
+
+3. **sharedPreferences**: A reference to the SharedPreferences instance used to interact with stored data.
+
+#### Methods
+
+1. **`init(context: Context)`**:
+   - Initializes the `SessionManager` with the app’s context. It must be called before using other methods.
+   - `getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE)` returns a SharedPreferences instance.
+   - `MODE_PRIVATE` restricts file access to the app only.
+
+2. **`saveAuthToken(token: String)`**:
+   - Stores the authentication token in SharedPreferences.
+   - `sharedPreferences.edit()` creates a SharedPreferences editor for write operations.
+   - `putString(KEY_AUTH_TOKEN, token)` sets the `authToken` key with the provided token.
+   - `.apply()` saves the token asynchronously, without blocking the main thread.
+
+3. **`getAuthToken(): String?`**:
+   - Retrieves the stored authentication token.
+   - Returns `null` if no token is saved, allowing the app to detect if a token exists for automatic login.
+
+4. **`clearAuthToken()`**:
+   - Removes the authentication token from SharedPreferences.
+   - `remove(KEY_AUTH_TOKEN).apply()` deletes the token asynchronously.
+
+#### How Automatic Login Works
+
+The token stored in SharedPreferences enables automatic login without requiring the user to re-enter credentials. Here’s how the process works:
+
+1. **App Initialization**:
+   - When the app launches, it calls `SessionManager.getAuthToken()` to check for an existing token.
+   - If `getAuthToken()` returns `null`, there’s no saved token, so the app shows the login screen.
+
+2. **Token Validation**:
+   - If a token exists, the app validates it by making a request to the backend API with the token in the request header.
+   - If the token is valid, the user is logged in automatically.
+
+3. **Expired or Invalid Token**:
+   - If the backend indicates that the token is expired, the app shows the message **"Sesión expirada, por favor inicia sesión."**
+   - The app calls `SessionManager.clearAuthToken()` to remove the expired token from SharedPreferences.
+   - The user is redirected to the login screen to re-authenticate.
+
+4. **Login and Token Storage**:
+   - Upon successful login, the backend provides a new token.
+   - The app saves this token using `SessionManager.saveAuthToken(token)`, allowing future sessions to start with automatic login until the token expires or is cleared.
+
+#### Benefits of this Strategy
+
+1. **Seamless User Experience**: Users don’t have to log in every time they open the app, as long as the token remains valid.
+2. **Session Persistence**: The authentication token persists across app restarts, even after closing the app.
+3. **Automatic Token Validation**: Token validity is checked each time the app launches.
+4. **Simple Implementation**: SharedPreferences is lightweight and efficient for storing small data like an authentication token.
+
+#### Code´s Snippets and App´s Messages
+
+![image](https://github.com/user-attachments/assets/02c067c6-3399-4395-85e2-cf5c17dd4b9c)
+
+![image](https://github.com/user-attachments/assets/5be019cb-3775-43b3-9586-5cb799edeebc)
+
+
 ### 2. Flutter
 
 ## e. Specify what is your multi-threading strategy(ies)
