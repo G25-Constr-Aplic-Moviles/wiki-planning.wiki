@@ -20,7 +20,7 @@
 |-------------|-------------|-------------|
 | How often do the students read the reviews put by the users? |  Type 3 | Juan David Orduz         | 
 |What are the top 5 highest rated restaurants?   |  Type 4 | Henry Santiago Antolinez | 
-|      |   | Sebastián Murcia Gómez   | 
+|  How many restaurants are there per type of cuisine?    | Type 2  | Sebastián Murcia Gómez   | 
 |  How often do users use the "Route to a restaurant" feature?    | Type 3  | Santiago Rodriguez Cruz  | 
 | What is the most visited restaurant by all the users? | Type 4 | Juan David Martínez | 
 
