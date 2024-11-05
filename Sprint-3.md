@@ -79,7 +79,39 @@ Non-Blocking and Concurrency-Friendly: Each suspend function can perform long-ru
 |-----------|
 |This code snippet shows the ApiService interface, where various suspend functions define asynchronous network requests|
 
-### 2. Flutter
+### 2. Flutter (Juan David Martínez, Sebastián Murcia, Santiago Rodríguez)
+
+As Flutter does not have multi-threading tools because of its nature, we used concurrency strategies for solving problems related to it.
+
+#### **Register and login service:**
+
+When the user wants to register to our app or wants to login to the application, we implemmented async functions that can handle the responses from the server and validations that we do to the values that are received from the login or register form.
+
+For instance, here is the code related to the login page:
+
+_services/user_service.dart_
+
+![image](https://github.com/user-attachments/assets/bf657923-79af-48a6-8db9-31ae7400d1f1)
+
+As you can see we use the "await" reserved word to indicate that we need to wait for a response from the server when the POST request is made. Depending on the response retrieved a token is assigned to the user or not.
+
+Also, when we want to do validations inside our code we use the async functions in order to not block the app while is doing them. This strategy is used both in the login and register. Here is an example of the register page:   
+
+_viewmodels/RegisterViewModel.dart_
+
+![image](https://github.com/user-attachments/assets/7f0f4470-f276-461c-aca4-b5d471582c94)
+
+Here we define a "register" function that returns a Future<> type data that indicates a promise and the "async" reserved word. This help us to execute that code in an asynchronus way and let the app to execute without blocking it.
+
+#### **Usage of microservices endpoints:**   
+
+We have a few microservices running in cloud and responses from them are not immediate so we need to wait for their response and not block our app so that is why we use async functions.
+
+_services/api_service.dart_
+
+![image](https://github.com/user-attachments/assets/c8df1235-464e-443b-a219-97ac9669cf5a)
+
+We implemmented a service that call all the required endpoints exposed by the microservices and are called in an asynchronus way as showed in the previous image. It shows two calls made with async functions "fetchRestaurants" and "fetchRecommendedRestaurants" which await for the responses from the endpoints. 
 
 ## f. Specify what is your caching strategy(ies)
 
