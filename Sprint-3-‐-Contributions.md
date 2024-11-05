@@ -26,6 +26,17 @@
 * BQ answered on dashboard (What are the top 5 highest rated restaurants?)
 
 # Juan Martinez
+* Navigation Bar
+* Restaurant detail view-model-viewmodel
+* Restaurant menu 
+* Api_service for the microservices
+* Smart feature personalized restaurant recommendations 
+* Show in dashboard top restaurants visited by all the users
+* Concurrency strategies for the api_service
+* Add button to mark as visited a restaurant
+* ECS for the mark as visited in restaurant when there is no internet
+* ECS for the mark as visited in restaurant when the server is not working
+
 # Santiago Rodriguez
 * Created feature Route to restaurant
 * Warning prompts when offline
