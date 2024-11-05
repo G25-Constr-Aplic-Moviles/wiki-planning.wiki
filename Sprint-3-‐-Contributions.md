@@ -28,7 +28,11 @@
 
 # Juan Martinez
 # Santiago Rodriguez
-
+* Created feature Route to restaurant
+* Warning prompts when offline
+* Use of cache strategies for nearby restaurants and route to restaurant
+* EC scenarios management for nearby restaurants and route to restaurant
+* AP integration to answer BQ for route to restaurant
 
 # Sebastián Murcia
 * Logout fixed: Clean all the credentials.
