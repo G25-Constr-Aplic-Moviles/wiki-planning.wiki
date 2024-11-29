@@ -108,3 +108,82 @@ The app employs **SharedPreferences**, **in-memory LiveData**, and **Intent extr
 ![image](https://github.com/user-attachments/assets/c6f34e4b-9452-4633-93fb-e47753a43205)
 
 ![image](https://github.com/user-attachments/assets/1f95dfb1-8247-4bf7-a5f9-9ae3b9a5dda0)
+
+
+### e. Specify what is your multi-threading strategy(ies)
+#### 1. Kotlin (GastroAndes)
+
+##### **Image Loading**
+
+The `loadImageFromUrl()` function employs a multithreading strategy using Kotlin coroutines, leveraging `Dispatchers.IO` for network operations and `Dispatchers.Main` for UI updates. This ensures that image loading from external URLs happens in the background, preventing blocking of the main (UI) thread and enhancing responsiveness.
+
+   * **CoroutineScope and Dispatchers.IO:**  
+     Network requests for fetching images are executed on a background thread optimized for input/output operations. This ensures efficient handling of long-running tasks like downloading images.
+
+   * **withContext(Dispatchers.Main):**  
+     After the image is fetched, the coroutine switches to the main thread to update the `ImageView` with the downloaded bitmap, adhering to Android's restriction for UI updates.
+
+|![image](https://github.com/user-attachments/assets/93438aaf-7788-43d4-9cc0-8ab7a7cf4dcb)|
+|-----------|
+|This code snippet shows the `loadImageFromUrl()` function, which fetches images asynchronously using coroutines.|
+
+###### Main steps that explain the multithreading strategy:
+1. **Launch Coroutine:**  
+   A coroutine is launched using `lifecycleScope.launch(Dispatchers.IO)` in activities or adapters to handle the image-fetching task asynchronously.
+
+2. **Network Request in Background:**  
+   The HTTP connection (`HttpURLConnection`) downloads the image in the background using `Dispatchers.IO`.
+
+3. **Switch to Main Thread for UI Update:**  
+   Once the image is fetched and decoded, `withContext(Dispatchers.Main)` is used to update the `ImageView` on the main thread.
+
+---
+
+##### **Menu Data Loading**
+
+The `loadMenuItems()` function in the `RestaurantMenuViewModel` uses a multithreading strategy with `viewModelScope` and `Dispatchers.IO`. This ensures that fetching menu data from the backend API occurs asynchronously without blocking the UI thread.
+
+   * **viewModelScope and Dispatchers.IO:**  
+     The `viewModelScope` manages the coroutine lifecycle, and `Dispatchers.IO` ensures that the network operation runs on a thread optimized for I/O tasks.
+
+   * **Error Handling in Background:**  
+     If the API call fails, the coroutine updates the `LiveData` with an empty list, preventing UI crashes and allowing graceful error handling.
+
+|![image](https://github.com/user-attachments/assets/7f1932ef-4cb6-4e0d-8875-f99ffa398cb1)|
+|-----------|
+|This code snippet shows the `loadMenuItems()` function that fetches menu data from the backend API asynchronously.|
+
+###### Main steps that explain the multithreading strategy:
+1. **Launch Coroutine in viewModelScope:**  
+   A coroutine is started in `viewModelScope` to fetch menu data from the backend API.
+
+2. **Perform Network Request:**  
+   The data is retrieved using Retrofit in the background thread provided by `Dispatchers.IO`.
+
+3. **Update LiveData:**  
+   The fetched menu items are stored in `MutableLiveData`, allowing automatic UI updates via observers.
+
+---
+
+##### **Sorting Menu Items**
+
+The `sortMenuItemsByPrice()` function in the `RestaurantMenuViewModel` uses in-memory sorting of menu items on a background thread. While it operates on already-loaded data, it avoids blocking the main thread by leveraging coroutines for computational efficiency.
+
+   * **CoroutineScope:**  
+     Sorting operations are performed asynchronously within the coroutine to maintain UI responsiveness during sorting.
+
+   * **LiveData Updates:**  
+     Once the sorting is complete, the `MutableLiveData` is updated, triggering UI changes without manual intervention.
+
+|![image](https://github.com/user-attachments/assets/94ca9e99-b574-49ca-af70-405b73fb1587)|
+|-----------|
+|This code snippet demonstrates the `sortMenuItemsByPrice()` function that sorts menu data asynchronously.|
+
+###### Main steps that explain the multithreading strategy:
+1. **Launch Coroutine:**  
+   Sorting operations are performed asynchronously to avoid blocking UI interactions.
+
+2. **Update Data:**  
+   The sorted menu list is assigned to `MutableLiveData`, ensuring that the UI reflects the changes immediately.
+
+### f. Specify what is your caching strategy(ies).
