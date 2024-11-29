@@ -46,7 +46,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 
 The **local storage strategy** for the GastroAndes app in this Sprint 4 integrates multiple mechanisms to manage session data, temporary in-memory data, and persistent information for a smooth and efficient user experience. Specifically to store the data of the restaurant Items of a restaurant
 
-##### Code Overview: Local Storage Strategies in GastroAndes
+##### Local Storage Strategies in GastroAndes
 
 The app employs **SharedPreferences**, **in-memory LiveData**, and **Intent extras** to store and pass data across activities and during the app’s lifecycle. Additionally, **on-demand image fetching** without caching is used for visual assets.
 
