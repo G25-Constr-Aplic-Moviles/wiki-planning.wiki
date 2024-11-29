@@ -44,7 +44,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 
 #### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
-The **local storage strategy** for the GastroAndes app in this Sprint 4 integrates multiple mechanisms to manage session data, temporary in-memory data, and persistent information for a smooth and efficient user experience.
+The **local storage strategy** for the GastroAndes app in this Sprint 4 integrates multiple mechanisms to manage session data, temporary in-memory data, and persistent information for a smooth and efficient user experience. Specifically to store the data of the restaurant Items of a restaurant
 
 ##### Code Overview: Local Storage Strategies in GastroAndes
 
