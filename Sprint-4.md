@@ -1,1 +1,110 @@
-pagina inicial sprint 4
+# Sprint 4
+
+## [Max 10 points] Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data
+
+The value proposition of GastrAandes is to provide a personalized and convenient dining experience for users while offering restaurants an effective marketing platform. The app simplifies the process of discovering dining options with features like secure authentication, nearby restaurant suggestions, detailed listings, user reviews, and personalized recommendations based on preferences. These features enhance user satisfaction and foster community engagement.
+
+GastrAandes addresses key business questions, such as understanding user behavior, identifying popular restaurants, and analyzing feature engagement, to continuously improve its offerings. The freemium revenue model ensures accessibility, with additional revenue from premium features, promoted listings, and affiliate partnerships. Data collected, including user interactions, locations, and reviews, refines recommendations and informs restaurant trends.
+
+By combining these elements, GastrAandes delivers value to users through tailored experiences and to restaurants by increasing visibility and customer reach, creating a mutually beneficial ecosystem.
+
+
+## List all the functionalitiesand design detailsthat you implemented for this sprit
+
+### a. List all the features that you will deliverin this sprint
+* **User log In:** Allow the user to log in the GastrAandes app.
+* **User register:** Allow the user to register in the GastroAndres app with valid name, valid email and valid password.
+* **Restaurant list:** Allow the user to view a list of restaurants that are registered in the application.
+* **Navbar:** Allow the user to visit the main page (restaurant list), visit history and logout with a navbar
+* **Nearby restaurants (context aware)**: Allow the user to see the nearby restaurants (less than a kilometer range) and his actual location
+* **Restaurant detail**: See the detail of a restaurant and allow the user to mark it as visited
+* **User history**: Allow the user to see the restaurant he has visited whitin a date range and restaurant filter
+* **Personalized recommendations**: Allow the user to see specific restaurants that he might like based on historic preferences ( Flutter )
+* **Token persistance:** Token persistence so the user don't have to log in every time you enter the application
+* **Create reviews:** Allow the user to create reviews on specific restaurants (Kotlin)
+* **See user reviews:** Allow the user to read the reviews other users have done on specific restaurants (Kotlin)
+* **Restaurant menu list:** Allow the user to view a list of the dishes a restaurant has to offer (Kotlin - Flutter)
+* **Dish detail:** See the detail of a restaurant´s dish, icluding it´s name, price, description and a image (Kotlin - Flutter)
+
+### b. Specify what are your BQs for this sprint
+| Business question |  type of question | Student |
+|-------------|-------------|-------------|
+| What is the loading time for the detail of a menu item? |  Type 1 | Juan David Orduz         | 
+| What is the most expensive dish in a restaurant?  |  Type 2 | Henry Santiago Antolinez | 
+|   | | Sebastián Murcia Gómez  | 
+|   | | Santiago Rodriguez Cruz | 
+|   | | Juan David Martínez | 
+
+### c. Specify what is your eventual connectivity strategy(ies)
+[Detailed explanation of each ECn for kotlin (Juan David Orduz, Henry Santiago Antolinez)](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Kotlin)
+
+[Detailed Explanation of ECns for Flutter](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Flutter)
+
+### d. Specify what is your local storage strategy(ies)
+
+#### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
+
+The **local storage strategy** for the GastroAndes app in this Sprint 4 integrates multiple mechanisms to manage session data, temporary in-memory data, and persistent information for a smooth and efficient user experience.
+
+##### Code Overview: Local Storage Strategies in GastroAndes
+
+The app employs **SharedPreferences**, **in-memory LiveData**, and **Intent extras** to store and pass data across activities and during the app’s lifecycle. Additionally, **on-demand image fetching** without caching is used for visual assets.
+
+
+##### Components
+
+1. **SharedPreferences for Persistent Data**:
+   - **DishDetailActivity** uses SharedPreferences (`GastroAndesPrefs`) to store the selected dish details (`SELECTED_DISH_KEY`). This approach ensures persistence, allowing users to retrieve the last viewed dish even after restarting the app.
+   - This mechanism acts as lightweight storage for specific data, ensuring quick access without backend calls.
+
+2. **In-Memory Data Using LiveData**:
+   - The `RestaurantMenuViewModel` manages a list of menu items in `MutableLiveData`. The data is retained in memory throughout the activity lifecycle, supporting instant updates to the UI when sorting or filtering is applied.
+   - This strategy avoids redundant API calls by caching menu data temporarily, improving performance.
+
+3. **Intent Extras for Temporary Data**:
+   - Activities such as `RestaurantMenuActivity` and `DishDetailActivity` pass restaurant or dish-specific information (e.g., name, price, and image URL) through intent extras. This approach is suitable for short-lived data that doesn’t need persistence beyond navigation.
+
+4. **Dynamic Image Fetching Without Caching**:
+   - Both `RestaurantMenuActivity` and `RestaurantMenuAdapter` fetch images from URLs on demand using coroutines. While this ensures the latest data is displayed, it lacks a caching strategy, leading to potential performance drawbacks.
+
+
+##### Methods
+
+1. SharedPreferences Storage in `DishDetailActivity`
+- **Storing Data**:
+  - The selected dish is serialized using Gson and stored in `SharedPreferences` under `SELECTED_DISH_KEY`.
+- **Retrieving Data**:
+  - If SharedPreferences contains data, it is deserialized and displayed. If not, data is fetched from intent extras.
+- **Fallback**:
+  - This dual strategy ensures robustness by handling cases where SharedPreferences might not have valid data.
+
+2. LiveData in `RestaurantMenuViewModel`
+- The `menuItems` property caches menu data for immediate access during filtering or sorting operations.
+- This improves responsiveness and minimizes backend requests during a single session.
+
+3. Intent Data Passing
+- Intent extras facilitate seamless transitions between activities while carrying necessary data.
+
+4. On-Demand Image Loading
+- Images are fetched using coroutines in both activities and adapters. The lack of caching implies that every reload requires a fresh fetch, which may degrade user experience in low-bandwidth scenarios.
+
+
+##### Benefits of this Strategy
+
+1. **SharedPreferences for Persistence**:
+   - Ensures selected dish details are available across app sessions.
+   - Lightweight and efficient for storing small data.
+
+2. **LiveData for In-Memory Caching**:
+   - Enables fast, real-time updates to the UI for better user interaction.
+
+3. **Intent Data for Navigation**:
+   - Simplifies temporary data transfer between activities without persistence overhead.
+
+4. **Image Fetching for Freshness**:
+   - Ensures the latest visual data is displayed but lacks offline capabilities.
+
+##### Code´s Snippets
+![image](https://github.com/user-attachments/assets/c6f34e4b-9452-4633-93fb-e47753a43205)
+
+![image](https://github.com/user-attachments/assets/1f95dfb1-8247-4bf7-a5f9-9ae3b9a5dda0)
