@@ -186,4 +186,4 @@ The `sortMenuItemsByPrice()` function in the `RestaurantMenuViewModel` uses in-m
 2. **Update Data:**  
    The sorted menu list is assigned to `MutableLiveData`, ensuring that the UI reflects the changes immediately.
 
-### f. Specify what is your caching strategy(ies).
+### f. Specify what is your caching strategy(ies). only suggested on one platform. as kotlin is a group of 2 the local strategy will be explained by the flutter group
