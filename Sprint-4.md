@@ -9,7 +9,7 @@ GastrAandes addresses key business questions, such as understanding user behavio
 By combining these elements, GastrAandes delivers value to users through tailored experiences and to restaurants by increasing visibility and customer reach, creating a mutually beneficial ecosystem.
 
 
-## List all the functionalitiesand design detailsthat you implemented for this sprit
+## List all the functionalities and design detailsthat you implemented for this sprint
 
 ### a. List all the features that you will deliverin this sprint
 * **User log In:** Allow the user to log in the GastrAandes app.
