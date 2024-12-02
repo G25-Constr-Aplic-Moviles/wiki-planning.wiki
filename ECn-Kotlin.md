@@ -141,3 +141,32 @@ Here are the key code snippets that make this functionality work :
 ![image](https://github.com/user-attachments/assets/117bee8c-0915-41ac-9126-19acb28dbf98)
 
 To address the issue of a Generic Message (GM) in the app's registration feature, error handling is configured to provide specific, actionable feedback to users during connectivity issues. Instead of displaying a single, vague error message, the app identifies various error types, such as no internet connection, server unavailability, or slow network. For example, if there’s no connection, the app shows “Por favor, verifica tu conexión a Internet e inténtalo nuevamente más tarde”, clearly explaining the issue, offering guidance, and suggesting next steps for users attempting to register.
+
+## Scenario #8 Restaurant detail
+
+Scenario:
+The user attempts to enter a detail of a item in a restaurant
+
+Strategy:
+To ensure a smooth experience, the app implements the usage of local memory to semi persist the info of each detail
+
+![Imagen de WhatsApp 2024-12-02 a las 16 13 57_f815b3eb](https://github.com/user-attachments/assets/523dc013-a404-4218-a404-1db25d2ee2a7)
+
+![image](https://github.com/user-attachments/assets/e536f4e8-0bdf-477c-8d90-67ff099833a3)
+
+as it can be seen in the image even if theres not internet connection the detail of a menu item shows. this helps the user to keep searching something to eat even if theres not connection.
+
+![Imagen de WhatsApp 2024-12-02 a las 16 13 57_e161c169](https://github.com/user-attachments/assets/4cf9c51b-352d-45dd-8e23-0f37ba4eac84)
+
+On the other side any other think like access to other features display a message that do not allow the user to enter
+
+Here are the key code snippets that make this functionality work :
+
+![image](https://github.com/user-attachments/assets/2ffd2978-3ee6-4dc1-b994-7405468f000c)
+
+what we are doing here is to add the info of the Item in the shared preferences. this allows the info to be saved
+
+![image](https://github.com/user-attachments/assets/6074a2f3-0756-4307-af66-d3e51de6da85)
+
+On the activity of the menu item we get the dish info if theres not connection as it was seen above. all together makes the life of the user easy as he can keep using features event if there is not internet
+
