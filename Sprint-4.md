@@ -10,6 +10,8 @@ By combining these elements, GastrAandes delivers value to users through tailore
 
 ## [Max 40 points] Design, implement and justify micro-optimization strategies within the app. For this you have to first evaluate the performance using the profiling tool before  the  micro-optimization  implementation,  then  implement  the  optimization, finally use the profiling tool again to test the modified feature
 
+[ micro-optimizations Kotlin ](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Micro-optimizations-Kotlin)
+
 ## List all the functionalities and design details that you implemented for this sprint
 
 ### a. List all the features that you will deliverin this sprint
