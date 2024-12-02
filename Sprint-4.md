@@ -32,7 +32,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 ### b. Specify what are your BQs for this sprint
 | Business question |  type of question | Student |
 |-------------|-------------|-------------|
-| What is the loading time for the detail of a menu item? |  Type 1 | Juan David Orduz         | 
+| What is the average loading time for the detail of a menu item? |  Type 1 | Juan David Orduz         | 
 | What is the most expensive dish in a restaurant?  |  Type 2 | Henry Santiago Antolinez | 
 |   | | Sebastián Murcia Gómez  | 
 |   | | Santiago Rodriguez Cruz | 
