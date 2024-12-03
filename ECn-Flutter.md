@@ -168,7 +168,9 @@ The code ensures that the restaurant data is only fetched when there is an inter
 #Sprint 4 Strategies
 
 Discounts on Restaurants:ECns are handled either with cache or in lack of both cache and internet a message error is displayed and the user is redirected to a view without ECn risk.
+
 Menu Details: ECns are handled with cache and feature regaining on reconnection:If there's no cache and no internet, a warning is displayed and the app will automatically update with recent data when connection is restored.ECn propagation handled by blocking interaction with restaurant cards to restaurant detail
+
 Likes/Dislike on menu items:Network only approach. Displays warning and functionality is blocked until internet is back.
 
 
