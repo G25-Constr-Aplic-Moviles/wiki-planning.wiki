@@ -28,6 +28,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 * **See user reviews:** Allow the user to read the reviews other users have done on specific restaurants (Kotlin)
 * **Restaurant menu list:** Allow the user to view a list of the dishes a restaurant has to offer (Kotlin - Flutter)
 * **Dish detail:** See the detail of a restaurant´s dish, icluding it´s name, price, description and a image (Kotlin - Flutter)
+* **Restaurant Discounts:** See which restaurants have a type of discount(Flutter)
 
 ## b. Specify what are your BQs for this sprint
 | Business question |  type of question | Student |
