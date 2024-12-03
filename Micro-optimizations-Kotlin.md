@@ -1,4 +1,4 @@
-## 1. Use memory friendly data structures
+## 1. Use memory friendly data structures (reviews feature)
 In our code we are using memory friendly data structures such as the array map, since sprint 3 to solve an ECn were we store the info of a review to have it on cache in case there is no internet we were using HashMaps that are not memory friendly. Thats why we are changing it to an arrayMaap
 
 ### Why is this a Micro-Optimization?
