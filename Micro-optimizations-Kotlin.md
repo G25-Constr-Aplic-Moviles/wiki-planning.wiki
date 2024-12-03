@@ -104,3 +104,63 @@ Slower Access Times (for smaller datasets):
 4. Optimized for Small Datasets: ArrayMap is optimized for use cases where we have relatively small number of key-value pairs. Our app is operating on a small map size, ArrayMap will often perform better in terms of both speed and memory.
 
 
+## 2. HTTP Requests Optimization (History Feature)
+The history feature in GastroAndes is essential for users to review past dining experiences and make informed choices. Previously, it was too slow due to sequential API calls for restaurant details, causing long wait times and high network usage. Optimizing with concurrent requests and caching has made it faster and more efficient.
+
+### Why is this a Micro-Optimization?
+In this case it is a micro-optimization because it focuses on improving a specific aspect of the app (the speed and efficiency of the history feature) without fundamentally changing its functionality or architecture. While it enhances performance for a subset of operations, in this case reducing redundant API calls and improving loading times, it doesn't address larger-scale optimizations like overall API design, database performance, or app-wide architectural changes. Also, even though for this approach was necessary to implement a new data structure, this data structure is an ArrayMap which is memory friendly.
+
+
+### Before
+
+#### Memory
+The memory usage analysis correlates directly with the previous code, where redundant API calls in the for loop are a key contributor to high allocations, particularly for byte[] (3,394) and String objects (5,256). Each call to RetrofitInstance.api.getRestauranteDetail retrieves data for a restaurant and creates new objects (e.g., parsing responses into strings). Additionally, repeatedly adding restaurant names to restaurantNames creates unnecessary memory pressure. This inefficiency is amplified when multiple history entries reference the same restaurant, as no caching is applied to avoid duplicate API calls. Optimizing with ArrayMap and concurrency eliminates these redundancies, reducing both memory usage and load times.
+
+Memory Analysis:
+
+![image](https://github.com/user-attachments/assets/22f395e3-00f3-44d5-8f8e-6dfadc076591)
+
+Code Snippet:
+
+![image](https://github.com/user-attachments/assets/d3ca4655-36ca-4f8a-bd3e-3faae0969c28)
+
+
+#### CPU usage 
+The CPU usage analysis reveals a significant 15-second gap between the view loading and the start of history fetching. This delay indicates that performing all the individual network requests to fetch restaurant details takes a considerable amount of time, as these requests are processed sequentially. This inefficiency in handling API calls directly impacts the app's responsiveness.
+
+CPU Analysis:
+
+![image](https://github.com/user-attachments/assets/ca5f7cd4-dc4f-4e46-b671-7b24fb6a4be2)
+
+
+### After
+
+#### Memory
+The memory usage analysis for the optimized code shows a reduction in app heap allocations to 33,604 and a significant drop in byte[] allocations to 2,041. This improvement demonstrates the impact of using caching (ArrayMap) and concurrent API requests. The reduced byte[] allocations indicate fewer repetitive network responses are being processed, as data is now reused from the cache when available. Similarly, the overall memory profile is smoother, with total memory usage at 180.3 MB, slightly lower than before. These changes confirm that the optimizations have reduced redundant object creation and improved memory efficiency, leading to better app performance.
+
+Memory Analysis:
+
+![image](https://github.com/user-attachments/assets/46cf1c2d-108b-43af-b46e-4c1c4fb17fde)
+
+Code Snippet:
+
+![image](https://github.com/user-attachments/assets/a0d1828e-8404-485f-894c-1a43bd2cbe80)
+
+
+#### CPU usage 
+The CPU usage analysis after optimization shows a significant improvement, with the gap between the view loading and the history fetching reduced to around 2-3 seconds compared to the previous 15-second delay. This demonstrates that concurrent API calls and caching with ArrayMap have successfully minimized the time taken to process restaurant details. The shorter gap highlights how the optimized implementation allows the fetching process to start much sooner, reducing main thread idling and improving responsiveness. These changes result in faster execution while lowering the overall CPU workload during the HistoryActivity.
+
+CPU Analysis:
+![image](https://github.com/user-attachments/assets/42f6830f-5324-4bac-9ced-c0aa6f229590)
+
+
+#### Main Changes
+The optimization improved the performance of the HistoryActivity by addressing inefficiencies in API requests and data handling. Previously, each entry in the user's history triggered a separate API call to fetch restaurant details, even for duplicate restaurant IDs. This sequential approach caused long delays and redundant network usage. By introducing an ArrayMap to cache restaurant details, the app now avoids duplicate API calls, reusing previously fetched data to minimize overhead.
+
+Concurrent API requests were implemented using coroutines, allowing multiple restaurant details to be fetched simultaneously. This reduced the time spent waiting for network responses, shrinking the gap between loading the view and fetching the history from ~15 seconds to ~2-3 seconds. The use of Dispatchers.IO for background tasks and Dispatchers.Main for UI updates ensured smooth app responsiveness, preventing the main thread from being blocked during heavy processing.
+
+Reduced API calls by caching restaurant details.
+Parallelized network requests, significantly improving speed.
+Lowered memory usage, with byte[] allocations reduced from 3,394 to 2,041.
+Improved responsiveness, with the history fetching starting much sooner after the view loads.
+These changes optimized the app for better scalability and a more seamless user experience, reducing delays and memory usage while ensuring smooth performance.
