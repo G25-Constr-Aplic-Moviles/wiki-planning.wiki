@@ -12,6 +12,8 @@ By combining these elements, GastrAandes delivers value to users through tailore
 
 [ micro-optimizations Kotlin ](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Micro-optimizations-Kotlin)
 
+[ micro-optimizations flutter ](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/Micro-optimizations-flutter)
+
 ## List all the functionalities and design details that you implemented for this sprint
 
 ### a. List all the features that you will deliverin this sprint
