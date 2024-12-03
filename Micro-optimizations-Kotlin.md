@@ -1,3 +1,46 @@
+At this point we defined different scenarios to analyze the app performance.
+
+To comprehend this, we need to establish a format to understand how to make a correct interpretation of the data:
+
+In GPU rendering we have horizontal bars with different colors, to understand what do they mean we have the following data:
+
+* Green (16ms frame - 60 FPS): Indicates optimal performance. Frames in this range maintain smooth animations and interactions.
+
+* Yellow (21ms frame - 47 FPS): Represents a slight performance drop. The application is struggling to render frames consistently, which may result in noticeable stutter.
+
+* Red (31ms frame - 32 FPS): Indicates poor performance. Frames take too long to render, resulting in significant lag or choppiness in the user experience.
+
+On the other hand, overdrawing occurs when the application draws the same pixels multiple times in a single frame. This is common in layered UI designs and can negatively impact performance, especially on devices with limited GPU power.
+
+![image](https://github.com/user-attachments/assets/0a3aec0d-0932-4f1c-b572-4f48667d3a80)
+
+1X (Blue): Pixels drawn once – optimal.
+
+2X (Green): Pixels drawn twice – acceptable.
+
+3X (Light Red): Pixels drawn three times – problematic.
+
+4X+ (Dark Red): Pixels drawn four or more times – highly problematic and should be avoided.
+
+## Overview
+
+here we present an analysis of the overdrawing and rendering of our main app scenarios
+
+### Restaurant main view
+
+Overdraw is caused by multiple overlapping elements such as banners, advertisements, pop-ups (e.g., the download dialog), and layered UI components. The red zones in overdraw indicate areas of inefficiency, where rendering is repeated unnecessarily, increasing GPU load and reducing performance. in the case of this view we can see there are good components in a mayority. this suggests the good usage of UI components over our app
+
+
+![image](https://github.com/user-attachments/assets/4e5596c8-5b20-4244-95ad-185a25a3dd81)
+
+### Restaurant detail
+
+ Green bars indicate smooth rendering in some parts, suggesting optimal performance for static UI elements. However, there is frequent yellow (21 ms) and red (31 ms) bars point to rendering delays and significant lag, likely caused by dynamic elements like advertisements, progress indicators, or heavy webpage assets.
+
+![image](https://github.com/user-attachments/assets/d4ef279d-4c4c-4f38-9e9c-9144db116874)
+
+On this part we want to address one some of our biggest mistakes and in that order of ideas design multple micro optimization solutions. let see some of those scenarios: 
+
 ## 1. Use memory friendly data structures (reviews feature)
 In our code we are using memory friendly data structures such as the array map, since sprint 3 to solve an ECn were we store the info of a review to have it on cache in case there is no internet we were using HashMaps that are not memory friendly. Thats why we are changing it to an arrayMaap
 
