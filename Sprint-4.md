@@ -28,7 +28,6 @@ By combining these elements, GastrAandes delivers value to users through tailore
 * **See user reviews:** Allow the user to read the reviews other users have done on specific restaurants (Kotlin)
 * **Restaurant menu list:** Allow the user to view a list of the dishes a restaurant has to offer (Kotlin - Flutter)
 * **Dish detail:** See the detail of a restaurant´s dish, icluding it´s name, price, description and a image (Kotlin - Flutter)
-* **Like/Dislikes system:** For a specific dish the user can like or dislike it and see the percentage of the likes. 
 
 ## b. Specify what are your BQs for this sprint
 | Business question |  type of question | Student |
@@ -36,8 +35,8 @@ By combining these elements, GastrAandes delivers value to users through tailore
 | What is the average loading time for the detail of a menu item? |  Type 1 | Juan David Orduz         | 
 | What is the most expensive dish in a restaurant?  |  Type 2 | Henry Santiago Antolinez | 
 |   | | Sebastián Murcia Gómez  | 
-| Which restaurant categories most frequently go into discounts?  | Type 4 | Santiago Rodriguez Cruz | 
-| Which dish is the most recommended for the users? | Type 4 | Juan David Martínez | 
+| Which restaurant categories most frequently go into discounts?  | Type 4| Santiago Rodriguez Cruz | 
+|   | | Juan David Martínez | 
 
 ## c. Specify what is your eventual connectivity strategy(ies)
 [Detailed explanation of each ECn for kotlin (Juan David Orduz, Henry Santiago Antolinez)](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Kotlin)
@@ -191,6 +190,18 @@ The `sortMenuItemsByPrice()` function in the `RestaurantMenuViewModel` uses in-m
    The sorted menu list is assigned to `MutableLiveData`, ensuring that the UI reflects the changes immediately.
 
 ## f. Specify what is your caching strategy(ies). only suggested on one platform. as kotlin is a group of 2 the local strategy will be explained by the flutter group
+
+For the feature of discounts in restaurants. We implemented a Network first,fallback on cache strategy.
+
+Strategy Flow
+
+* Network Request: An HTTP request is attempted to the API to obtain the restaurants with a specific type of discount.
+* If the Request is Successful: The data received from the API is stored in the cache (Shared Preferences) to be reused in the future.
+* If the Request Fails: It checks if there is cached data. If there is not, an error message is displayed and the user is allowed to try again.
+
+![image](https://github.com/user-attachments/assets/053ddd2e-7559-4b0e-9815-06bc2cbf4609)
+
+
 
 ## Ethic video
 
