@@ -28,6 +28,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 * **See user reviews:** Allow the user to read the reviews other users have done on specific restaurants (Kotlin)
 * **Restaurant menu list:** Allow the user to view a list of the dishes a restaurant has to offer (Kotlin - Flutter)
 * **Dish detail:** See the detail of a restaurant´s dish, icluding it´s name, price, description and a image (Kotlin - Flutter)
+* **Like/Dislikes system:** For a specific dish the user can like or dislike it and see the percentage of the likes. 
 
 ## b. Specify what are your BQs for this sprint
 | Business question |  type of question | Student |
@@ -35,8 +36,8 @@ By combining these elements, GastrAandes delivers value to users through tailore
 | What is the average loading time for the detail of a menu item? |  Type 1 | Juan David Orduz         | 
 | What is the most expensive dish in a restaurant?  |  Type 2 | Henry Santiago Antolinez | 
 |   | | Sebastián Murcia Gómez  | 
-| Which restaurant categories most frequently go into discounts?  | Type 4| Santiago Rodriguez Cruz | 
-|   | | Juan David Martínez | 
+| Which restaurant categories most frequently go into discounts?  | Type 4 | Santiago Rodriguez Cruz | 
+| Which dish is the most recommended for the users? | Type 4 | Juan David Martínez | 
 
 ## c. Specify what is your eventual connectivity strategy(ies)
 [Detailed explanation of each ECn for kotlin (Juan David Orduz, Henry Santiago Antolinez)](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Kotlin)
