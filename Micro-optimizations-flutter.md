@@ -1,4 +1,4 @@
-For the flutter app we used the dart devtools profiler to search for any micro optimizations we could do to improve the application. Fortunately we found no performances errors, redundant calling network requests, memory leakage nor CPU over usage.
+For the flutter app we used the dart devtools profiler to search for any micro optimizations we could do to improve the application. Fortunately, we found no performances errors, redundant calling network requests, memory leakage nor CPU over usage.
 
 For example, related to the GPU rendering for the main home page (which is the main page where all the things are loaded) both UI and Raster thread executed efficiently for the page rendering.
 
