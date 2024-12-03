@@ -165,7 +165,7 @@ The code ensures that the restaurant data is only fetched when there is an inter
 ![restaurantError](https://github.com/user-attachments/assets/b455f0dc-ebda-47e8-97af-d4cabc8c6cd1)
 
 
-#Sprint 4 Strategies
+# Sprint 4 Strategies
 
 Discounts on Restaurants:ECns are handled either with cache or in lack of both cache and internet a message error is displayed and the user is redirected to a view without ECn risk.
 
