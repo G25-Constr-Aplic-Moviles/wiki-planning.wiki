@@ -35,7 +35,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 | What is the average loading time for the detail of a menu item? |  Type 1 | Juan David Orduz         | 
 | What is the most expensive dish in a restaurant?  |  Type 2 | Henry Santiago Antolinez | 
 |   | | Sebastián Murcia Gómez  | 
-|   | | Santiago Rodriguez Cruz | 
+| Which restaurant categories most frequently go into discounts?  | Type 4| Santiago Rodriguez Cruz | 
 |   | | Juan David Martínez | 
 
 ## c. Specify what is your eventual connectivity strategy(ies)
