@@ -30,6 +30,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 * **Dish detail:** See the detail of a restaurant´s dish, icluding it´s name, price, description and a image (Kotlin - Flutter) (Sprint 4)
 * **Restaurant Discounts:** See which restaurants have a type of discount(Flutter) (Sprint 4)
 * **Dish list** List all the dishes in the system (Sprint 4)
+* **Likes/Dislikes system:** For a selected dish the user can like or dislike the dish and can see the reccomendation percentage of it.
 
 ## b. Specify what are your BQs for this sprint
 | Business question |  type of question | Student |
