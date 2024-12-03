@@ -29,7 +29,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 * **Restaurant menu list:** Allow the user to view a list of the dishes a restaurant has to offer (Kotlin - Flutter)
 * **Dish detail:** See the detail of a restaurant´s dish, icluding it´s name, price, description and a image (Kotlin - Flutter)
 
-### b. Specify what are your BQs for this sprint
+## b. Specify what are your BQs for this sprint
 | Business question |  type of question | Student |
 |-------------|-------------|-------------|
 | What is the average loading time for the detail of a menu item? |  Type 1 | Juan David Orduz         | 
@@ -38,12 +38,12 @@ By combining these elements, GastrAandes delivers value to users through tailore
 |   | | Santiago Rodriguez Cruz | 
 |   | | Juan David Martínez | 
 
-### c. Specify what is your eventual connectivity strategy(ies)
+## c. Specify what is your eventual connectivity strategy(ies)
 [Detailed explanation of each ECn for kotlin (Juan David Orduz, Henry Santiago Antolinez)](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Kotlin)
 
 [Detailed Explanation of ECns for Flutter](https://github.com/G25-Constr-Aplic-Moviles/wiki-planning/wiki/ECn-Flutter)
 
-### d. Specify what is your local storage strategy(ies)
+## d. Specify what is your local storage strategy(ies)
 
 #### 1. Kotlin (Juan David Orduz, Henry Santiago Antolinez)
 
@@ -113,7 +113,7 @@ The app employs **SharedPreferences**, **in-memory LiveData**, and **Intent extr
 ![image](https://github.com/user-attachments/assets/1f95dfb1-8247-4bf7-a5f9-9ae3b9a5dda0)
 
 
-### e. Specify what is your multi-threading strategy(ies)
+## e. Specify what is your multi-threading strategy(ies)
 #### 1. Kotlin (GastroAndes)
 
 ##### **Image Loading**
@@ -189,4 +189,8 @@ The `sortMenuItemsByPrice()` function in the `RestaurantMenuViewModel` uses in-m
 2. **Update Data:**  
    The sorted menu list is assigned to `MutableLiveData`, ensuring that the UI reflects the changes immediately.
 
-### f. Specify what is your caching strategy(ies). only suggested on one platform. as kotlin is a group of 2 the local strategy will be explained by the flutter group
+## f. Specify what is your caching strategy(ies). only suggested on one platform. as kotlin is a group of 2 the local strategy will be explained by the flutter group
+
+## Ethic video
+
+https://youtu.be/S6B1vPd28vw
