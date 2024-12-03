@@ -194,3 +194,9 @@ The `sortMenuItemsByPrice()` function in the `RestaurantMenuViewModel` uses in-m
 ## Ethic video
 
 https://youtu.be/S6B1vPd28vw
+
+## BONUS 
+
+good group habits
+
+https://youtu.be/FPB2avrdoCs
