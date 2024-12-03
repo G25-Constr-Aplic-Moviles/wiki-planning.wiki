@@ -14,6 +14,8 @@ And just in case we tried a scenario were we thought we could find some CPU over
 
 ![WhatsApp Image 2024-12-02 at 11 30 17 PM](https://github.com/user-attachments/assets/62a48d97-e54a-4b84-957f-49f56ec06af6)
 
+This image shows the time that each method takes time of the CPU and as you can see the methods takes the same amount of time approximately so no method is taking too long the CPU usage.
+
 
 
 
