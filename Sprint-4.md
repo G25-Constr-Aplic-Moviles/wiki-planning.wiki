@@ -15,20 +15,21 @@ By combining these elements, GastrAandes delivers value to users through tailore
 ## List all the functionalities and design details that you implemented for this sprint
 
 ### a. List all the features that you will deliverin this sprint
-* **User log In:** Allow the user to log in the GastrAandes app.
-* **User register:** Allow the user to register in the GastroAndres app with valid name, valid email and valid password.
-* **Restaurant list:** Allow the user to view a list of restaurants that are registered in the application.
-* **Navbar:** Allow the user to visit the main page (restaurant list), visit history and logout with a navbar
-* **Nearby restaurants (context aware)**: Allow the user to see the nearby restaurants (less than a kilometer range) and his actual location
-* **Restaurant detail**: See the detail of a restaurant and allow the user to mark it as visited
-* **User history**: Allow the user to see the restaurant he has visited whitin a date range and restaurant filter
-* **Personalized recommendations**: Allow the user to see specific restaurants that he might like based on historic preferences ( Flutter )
-* **Token persistance:** Token persistence so the user don't have to log in every time you enter the application
-* **Create reviews:** Allow the user to create reviews on specific restaurants (Kotlin)
-* **See user reviews:** Allow the user to read the reviews other users have done on specific restaurants (Kotlin)
-* **Restaurant menu list:** Allow the user to view a list of the dishes a restaurant has to offer (Kotlin - Flutter)
-* **Dish detail:** See the detail of a restaurant´s dish, icluding it´s name, price, description and a image (Kotlin - Flutter)
-* **Restaurant Discounts:** See which restaurants have a type of discount(Flutter)
+* **User log In:** Allow the user to log in the GastrAandes app. (Sprint 2)
+* **User register:** Allow the user to register in the GastroAndres app with valid name, valid email and valid password. (Sprint 2)
+* **Restaurant list:** Allow the user to view a list of restaurants that are registered in the application. (Sprint 2)
+* **Navbar:** Allow the user to visit the main page (restaurant list), visit history and logout with a navbar (Sprint 3)
+* **Nearby restaurants (context aware)**: Allow the user to see the nearby restaurants (less than a kilometer range) and his actual location (Sprint 3)
+* **Restaurant detail**: See the detail of a restaurant and allow the user to mark it as visited (Sprint 2)
+* **User history**: Allow the user to see the restaurant he has visited whitin a date range and restaurant filter (Sprint 3)
+* **Personalized recommendations**: Allow the user to see specific restaurants that he might like based on historic preferences ( Flutter ) (Sprint 3)
+* **Token persistance:** Token persistence so the user don't have to log in every time you enter the application (Sprint 2)
+* **Create reviews:** Allow the user to create reviews on specific restaurants (Kotlin) (Sprint 3)
+* **See user reviews:** Allow the user to read the reviews other users have done on specific restaurants (Kotlin) (Sprint 3)
+* **Restaurant menu list:** Allow the user to view a list of the dishes a restaurant has to offer (Kotlin - Flutter) (Sprint 3)
+* **Dish detail:** See the detail of a restaurant´s dish, icluding it´s name, price, description and a image (Kotlin - Flutter) (Sprint 4)
+* **Restaurant Discounts:** See which restaurants have a type of discount(Flutter) (Sprint 4)
+* **Dish list** List all the dishes in the system (Sprint 4)
 
 ## b. Specify what are your BQs for this sprint
 | Business question |  type of question | Student |
