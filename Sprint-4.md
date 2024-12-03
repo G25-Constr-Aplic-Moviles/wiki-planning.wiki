@@ -34,7 +34,7 @@ By combining these elements, GastrAandes delivers value to users through tailore
 |-------------|-------------|-------------|
 | What is the average loading time for the detail of a menu item? |  Type 1 | Juan David Orduz         | 
 | What is the most expensive dish in a restaurant?  |  Type 2 | Henry Santiago Antolinez | 
-|   | | Sebastián Murcia Gómez  | 
+| What are the 5 most expensive dishes? What are the 5 cheapest dishes? What are the dishes of the restaurant with the most dishes?  | Type 2 | Sebastián Murcia Gómez  | 
 | Which restaurant categories most frequently go into discounts?  | Type 4| Santiago Rodriguez Cruz | 
 |   | | Juan David Martínez | 
 
