@@ -113,6 +113,18 @@ The app employs **SharedPreferences**, **in-memory LiveData**, and **Intent extr
 ![image](https://github.com/user-attachments/assets/1f95dfb1-8247-4bf7-a5f9-9ae3b9a5dda0)
 
 
+#### Flutter
+
+The mechanisms used for local storage were:
+
+* **Shared Preferences:** Using this system the login user id, token and expiration of the token were saved, this in order to automatically log in when the token is current. The records shown in the list of restaurants and dishes of the restaurants were also saved.
+
+![image](https://github.com/user-attachments/assets/2046d043-e64e-42ef-aadc-7e87ecaf4952)
+
+The previous image shows one of the uses of shared preferences. In this case, the _cacheMenus function saves the information of the different dishes that were obtained, this in order to contribute to the cache strategy implemented for the feature of listing dishes.
+
+The principle is the same for all other shared preferences implementations: You get the data and the instance of shared preferences and add the structured data using that instance.
+
 ## e. Specify what is your multi-threading strategy(ies)
 #### 1. Kotlin (GastroAndes)
 
